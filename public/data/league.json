@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:38:01.537Z",
+  "updatedAt": "2026-11-29T07:39:35.260Z",
   "week": 12,
   "teams": [
     {
@@ -22,7 +22,7 @@
       "teamId": 2,
       "name": "Pickle Runners",
       "owner": "Patience U.",
-      "projTotal": 124.8,
+      "projTotal": 124.76,
       "actualTotal": 63.3,
       "isAustin": false
     },
@@ -30,7 +30,7 @@
       "teamId": 4,
       "name": "Burrow it deeper",
       "owner": "Max F.",
-      "projTotal": 121.92,
+      "projTotal": 122.06,
       "actualTotal": 11,
       "isAustin": false
     },
@@ -38,7 +38,7 @@
       "teamId": 1,
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
-      "projTotal": 121.02,
+      "projTotal": 121.04,
       "actualTotal": 48.5,
       "isAustin": false
     },
@@ -70,7 +70,7 @@
       "teamId": 13,
       "name": "No Diddy Giddy",
       "owner": "Jaiden A.",
-      "projTotal": 110.53,
+      "projTotal": 110.54,
       "actualTotal": 23.8,
       "isAustin": false
     },
@@ -78,7 +78,7 @@
       "teamId": 15,
       "name": "The Juice",
       "owner": "Sam C.",
-      "projTotal": 110.48,
+      "projTotal": 110.46,
       "actualTotal": 9.24,
       "isAustin": false
     },
@@ -94,7 +94,7 @@
       "teamId": 6,
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
-      "projTotal": 105.61,
+      "projTotal": 105.64,
       "actualTotal": 10.9,
       "isAustin": false
     },
@@ -110,7 +110,7 @@
       "teamId": 3,
       "name": "JehOda's Witness",
       "owner": "Dylan E.",
-      "projTotal": 104.1,
+      "projTotal": 103.98,
       "actualTotal": 23.4,
       "isAustin": false
     }
