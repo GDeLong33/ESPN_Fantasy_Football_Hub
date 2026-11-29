@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-11-28T21:11:26.417Z",
+  "snapshotAt": "2026-11-29T03:53:01.293Z",
   "rosters": {
     "1": [
       {
@@ -138,7 +138,7 @@
         "pos": "RB",
         "nfl": "JAX",
         "status": "ACTIVE",
-        "owned": 43,
+        "owned": 45,
         "seasonPts": 60,
         "starter": true
       },
@@ -422,7 +422,7 @@
         "pos": "WR",
         "nfl": "NYJ",
         "status": "OUT",
-        "owned": 36,
+        "owned": 35,
         "seasonPts": 62.6,
         "starter": false
       },
@@ -643,7 +643,7 @@
         "name": "J.K. Dobbins",
         "pos": "RB",
         "nfl": "DEN",
-        "status": "SUSPENSION",
+        "status": "ACTIVE",
         "owned": 53,
         "seasonPts": 62.5,
         "starter": false
@@ -654,7 +654,7 @@
         "pos": "WR",
         "nfl": "JAX",
         "status": "ACTIVE",
-        "owned": 10,
+        "owned": 11,
         "seasonPts": 56.4,
         "starter": true
       }
@@ -828,7 +828,7 @@
         "pos": "WR",
         "nfl": "NE",
         "status": "INJURY_RESERVE",
-        "owned": 80,
+        "owned": 79,
         "seasonPts": 23.8,
         "starter": false
       },
@@ -918,7 +918,7 @@
         "pos": "QB",
         "nfl": "BAL",
         "status": "INJURY_RESERVE",
-        "owned": 74,
+        "owned": 73,
         "seasonPts": 79.1,
         "starter": false
       },
@@ -1100,7 +1100,7 @@
         "pos": "RB",
         "nfl": "TB",
         "status": "ACTIVE",
-        "owned": 60,
+        "owned": 59,
         "seasonPts": 73.5,
         "starter": false
       },
@@ -1130,7 +1130,7 @@
         "pos": "WR",
         "nfl": "HOU",
         "status": "ACTIVE",
-        "owned": 37,
+        "owned": 36,
         "seasonPts": 85.4,
         "starter": false
       },
@@ -1282,7 +1282,7 @@
         "pos": "QB",
         "nfl": "CLE",
         "status": "ACTIVE",
-        "owned": 48,
+        "owned": 49,
         "seasonPts": 139.3,
         "starter": true
       },
@@ -1386,7 +1386,7 @@
         "status": "ACTIVE",
         "owned": 99,
         "seasonPts": 172.6,
-        "starter": false
+        "starter": true
       },
       {
         "id": 4869645,
@@ -1474,9 +1474,9 @@
         "pos": "WR",
         "nfl": "JAX",
         "status": "ACTIVE",
-        "owned": 78,
+        "owned": 79,
         "seasonPts": 94.5,
-        "starter": true
+        "starter": false
       },
       {
         "id": 4699354,
@@ -1636,7 +1636,7 @@
         "pos": "RB",
         "nfl": "LV",
         "status": "ACTIVE",
-        "owned": 17,
+        "owned": 16,
         "seasonPts": 45.5,
         "starter": false
       },
@@ -1808,7 +1808,7 @@
         "pos": "QB",
         "nfl": "LAC",
         "status": "OUT",
-        "owned": 35,
+        "owned": 34,
         "seasonPts": 119.3,
         "starter": false
       }
