@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:38:01.537Z",
+  "updatedAt": "2026-11-29T17:57:29.314Z",
   "week": 12,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
@@ -10,7 +10,7 @@
       "name": "Deshaun Watson",
       "pos": "QB",
       "team": "CLE",
-      "projPts": 19.91,
+      "projPts": 19.04,
       "actualPts": null
     },
     {
@@ -37,7 +37,7 @@
       "name": "KC Concepcion",
       "pos": "WR",
       "team": "CLE",
-      "projPts": 12.8,
+      "projPts": 12.37,
       "actualPts": null
     },
     {
@@ -64,7 +64,7 @@
       "name": "Zach Charbonnet",
       "pos": "RB",
       "team": "SEA",
-      "projPts": 11.67,
+      "projPts": 11.56,
       "actualPts": null
     },
     {
@@ -82,10 +82,10 @@
       "name": "Andre Szmyt",
       "pos": "K",
       "team": "CLE",
-      "projPts": 10.93,
+      "projPts": 9.64,
       "actualPts": null
     }
   ],
-  "projTotal": 105.41,
+  "projTotal": 102.71,
   "actualTotal": 35
 }
