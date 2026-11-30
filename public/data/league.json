@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:25:54.217Z",
+  "updatedAt": "2026-11-30T13:56:33.560Z",
   "week": 12,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Any Given Sunday",
       "owner": "Clayton T.",
       "projTotal": 125.32,
-      "actualTotal": 114.64,
+      "actualTotal": 138.54,
       "isAustin": false
     },
     {
@@ -31,7 +31,7 @@
       "name": "Burrow it deeper",
       "owner": "Max F.",
       "projTotal": 119.66,
-      "actualTotal": 104.54,
+      "actualTotal": 107.54,
       "isAustin": false
     },
     {
@@ -39,7 +39,7 @@
       "name": "Doug's coin eaters",
       "owner": "Gavin D.",
       "projTotal": 119.08,
-      "actualTotal": 168.2,
+      "actualTotal": 168.4,
       "isAustin": false
     },
     {
@@ -55,7 +55,7 @@
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
       "projTotal": 111.77,
-      "actualTotal": 129.9,
+      "actualTotal": 148.1,
       "isAustin": false
     },
     {
@@ -71,7 +71,7 @@
       "name": "The Juice",
       "owner": "Sam C.",
       "projTotal": 110.15,
-      "actualTotal": 75.64,
+      "actualTotal": 89.44,
       "isAustin": false
     },
     {
@@ -79,7 +79,7 @@
       "name": "Zoey's Grand Canyon Hikers",
       "owner": "Jaylin M.",
       "projTotal": 110.07,
-      "actualTotal": 92.1,
+      "actualTotal": 95.5,
       "isAustin": false
     },
     {
@@ -95,7 +95,7 @@
       "name": "Gooners Guild of America",
       "owner": "Austin G.",
       "projTotal": 102.99,
-      "actualTotal": 59.9,
+      "actualTotal": 96.6,
       "isAustin": true
     },
     {
@@ -103,7 +103,7 @@
       "name": "JehOda's Witness",
       "owner": "Dylan E.",
       "projTotal": 102.83,
-      "actualTotal": 68.9,
+      "actualTotal": 89.46,
       "isAustin": false
     },
     {
