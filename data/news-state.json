@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-11-29T21:26:45.422Z",
+  "snapshotAt": "2026-11-30T04:40:01.396Z",
   "rosters": {
     "1": [
       {
@@ -7,7 +7,7 @@
         "name": "Brock Bowers",
         "pos": "TE",
         "nfl": "LV",
-        "status": "QUESTIONABLE",
+        "status": "OUT",
         "owned": 100,
         "seasonPts": 149.8,
         "starter": false
@@ -58,7 +58,7 @@
         "pos": "WR",
         "nfl": "CAR",
         "status": "ACTIVE",
-        "owned": 74,
+        "owned": 73,
         "seasonPts": 95,
         "starter": true
       },
@@ -78,8 +78,8 @@
         "pos": "TE",
         "nfl": "LV",
         "status": "ACTIVE",
-        "owned": 27,
-        "seasonPts": 87,
+        "owned": 29,
+        "seasonPts": 105.3,
         "starter": true
       },
       {
@@ -89,7 +89,7 @@
         "nfl": "SF",
         "status": "ACTIVE",
         "owned": 35,
-        "seasonPts": 54.8,
+        "seasonPts": 55.4,
         "starter": false
       },
       {
@@ -159,7 +159,7 @@
         "nfl": "LV",
         "status": "ACTIVE",
         "owned": 9,
-        "seasonPts": 43.5,
+        "seasonPts": 44.8,
         "starter": false
       },
       {
@@ -169,7 +169,7 @@
         "nfl": "SF",
         "status": "ACTIVE",
         "owned": 7,
-        "seasonPts": -0.4,
+        "seasonPts": 16.4,
         "starter": true
       }
     ],
@@ -271,7 +271,7 @@
         "nfl": "NE",
         "status": "ACTIVE",
         "owned": 45,
-        "seasonPts": 85.8,
+        "seasonPts": 93.1,
         "starter": false
       },
       {
@@ -281,7 +281,7 @@
         "nfl": "CLE",
         "status": null,
         "owned": 35,
-        "seasonPts": 57,
+        "seasonPts": 66,
         "starter": false
       },
       {
@@ -301,7 +301,7 @@
         "nfl": "LAC",
         "status": null,
         "owned": 22,
-        "seasonPts": 46,
+        "seasonPts": 37,
         "starter": true
       },
       {
@@ -331,7 +331,7 @@
         "nfl": "WSH",
         "status": "ACTIVE",
         "owned": 11,
-        "seasonPts": 36.7,
+        "seasonPts": 42.6,
         "starter": false
       }
     ],
@@ -403,7 +403,7 @@
         "nfl": "CLE",
         "status": "ACTIVE",
         "owned": 93,
-        "seasonPts": 108.2,
+        "seasonPts": 116.8,
         "starter": true
       },
       {
@@ -431,9 +431,9 @@
         "name": "Antonio Williams",
         "pos": "WR",
         "nfl": "WSH",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 58,
-        "seasonPts": 93.8,
+        "seasonPts": 101,
         "starter": true
       },
       {
@@ -453,7 +453,7 @@
         "nfl": "SEA",
         "status": "ACTIVE",
         "owned": 73,
-        "seasonPts": 42.9,
+        "seasonPts": 47.3,
         "starter": false
       },
       {
@@ -462,8 +462,8 @@
         "pos": "QB",
         "nfl": "LV",
         "status": "ACTIVE",
-        "owned": 35,
-        "seasonPts": 39,
+        "owned": 36,
+        "seasonPts": 51,
         "starter": true
       },
       {
@@ -515,7 +515,7 @@
         "nfl": "LAC",
         "status": "ACTIVE",
         "owned": 86,
-        "seasonPts": 72.3,
+        "seasonPts": 78.1,
         "starter": true
       },
       {
@@ -533,7 +533,7 @@
         "name": "Joe Burrow",
         "pos": "QB",
         "nfl": "CIN",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 100,
         "seasonPts": 271.3,
         "starter": true
@@ -543,9 +543,9 @@
         "name": "Deebo Samuel Sr.",
         "pos": "WR",
         "nfl": "SF",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 83,
-        "seasonPts": 94,
+        "seasonPts": 110.9,
         "starter": true
       },
       {
@@ -564,8 +564,8 @@
         "pos": "D/ST",
         "nfl": "SF",
         "status": null,
-        "owned": 67,
-        "seasonPts": 81,
+        "owned": 66,
+        "seasonPts": 97,
         "starter": true
       },
       {
@@ -574,7 +574,7 @@
         "pos": "TE",
         "nfl": "CAR",
         "status": "ACTIVE",
-        "owned": 27,
+        "owned": 28,
         "seasonPts": 88.5,
         "starter": false
       },
@@ -585,7 +585,7 @@
         "nfl": "SF",
         "status": "ACTIVE",
         "owned": 47,
-        "seasonPts": 99,
+        "seasonPts": 102.3,
         "starter": false
       },
       {
@@ -595,7 +595,7 @@
         "nfl": "NE",
         "status": "ACTIVE",
         "owned": 48,
-        "seasonPts": 97.8,
+        "seasonPts": 101.8,
         "starter": false
       },
       {
@@ -747,7 +747,7 @@
         "nfl": "WSH",
         "status": "ACTIVE",
         "owned": 89,
-        "seasonPts": 119.1,
+        "seasonPts": 132.7,
         "starter": true
       },
       {
@@ -815,9 +815,9 @@
         "name": "Kimani Vidal",
         "pos": "RB",
         "nfl": "LAC",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 11,
-        "seasonPts": 56.2,
+        "seasonPts": 61.5,
         "starter": false
       }
     ],
@@ -859,7 +859,7 @@
         "nfl": "WSH",
         "status": "ACTIVE",
         "owned": 65,
-        "seasonPts": 60.6,
+        "seasonPts": 76.3,
         "starter": true
       },
       {
@@ -867,7 +867,7 @@
         "name": "Denzel Boston",
         "pos": "WR",
         "nfl": "CLE",
-        "status": "QUESTIONABLE",
+        "status": "OUT",
         "owned": 73,
         "seasonPts": 105.3,
         "starter": false
@@ -899,7 +899,7 @@
         "nfl": "CLE",
         "status": "ACTIVE",
         "owned": 33,
-        "seasonPts": 39.1,
+        "seasonPts": 45.2,
         "starter": false
       },
       {
@@ -991,7 +991,7 @@
         "nfl": "SEA",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 263.2,
+        "seasonPts": 290,
         "starter": true
       },
       {
@@ -1011,7 +1011,7 @@
         "nfl": "CLE",
         "status": "ACTIVE",
         "owned": 92,
-        "seasonPts": 118.4,
+        "seasonPts": 129.3,
         "starter": true
       },
       {
@@ -1071,7 +1071,7 @@
         "nfl": "SF",
         "status": "ACTIVE",
         "owned": 93,
-        "seasonPts": 111.9,
+        "seasonPts": 117.8,
         "starter": true
       },
       {
@@ -1081,7 +1081,7 @@
         "nfl": "LV",
         "status": "ACTIVE",
         "owned": 32,
-        "seasonPts": 102,
+        "seasonPts": 115,
         "starter": true
       },
       {
@@ -1111,7 +1111,7 @@
         "nfl": "WSH",
         "status": null,
         "owned": 62,
-        "seasonPts": 49,
+        "seasonPts": 69,
         "starter": true
       },
       {
@@ -1163,7 +1163,7 @@
         "nfl": "CLE",
         "status": "ACTIVE",
         "owned": 72,
-        "seasonPts": 100.1,
+        "seasonPts": 111.4,
         "starter": true
       },
       {
@@ -1253,7 +1253,7 @@
         "nfl": "SEA",
         "status": "ACTIVE",
         "owned": 80,
-        "seasonPts": 24.9,
+        "seasonPts": 34.9,
         "starter": true
       },
       {
@@ -1281,9 +1281,9 @@
         "name": "Deshaun Watson",
         "pos": "QB",
         "nfl": "CLE",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 52,
-        "seasonPts": 139.3,
+        "seasonPts": 156.7,
         "starter": true
       },
       {
@@ -1293,7 +1293,7 @@
         "nfl": "CLE",
         "status": "ACTIVE",
         "owned": 10,
-        "seasonPts": 89,
+        "seasonPts": 97,
         "starter": true
       },
       {
@@ -1325,7 +1325,7 @@
         "nfl": "SF",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 227.2,
+        "seasonPts": 246.3,
         "starter": true
       },
       {
@@ -1405,7 +1405,7 @@
         "nfl": "WSH",
         "status": "ACTIVE",
         "owned": 65,
-        "seasonPts": 61.9,
+        "seasonPts": 68.7,
         "starter": true
       },
       {
@@ -1485,7 +1485,7 @@
         "nfl": "ARI",
         "status": "ACTIVE",
         "owned": 0,
-        "seasonPts": 11.6,
+        "seasonPts": 17.5,
         "starter": false
       }
     ],
@@ -1497,7 +1497,7 @@
         "nfl": "ARI",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 186.3,
+        "seasonPts": 205,
         "starter": true
       },
       {
@@ -1507,7 +1507,7 @@
         "nfl": "LAC",
         "status": "ACTIVE",
         "owned": 92,
-        "seasonPts": 98,
+        "seasonPts": 115.9,
         "starter": true
       },
       {
@@ -1567,7 +1567,7 @@
         "nfl": "NE",
         "status": "ACTIVE",
         "owned": 89,
-        "seasonPts": 116.2,
+        "seasonPts": 157.2,
         "starter": false
       },
       {
@@ -1616,8 +1616,8 @@
         "pos": "TE",
         "nfl": "SEA",
         "status": "ACTIVE",
-        "owned": 10,
-        "seasonPts": 67.7,
+        "owned": 11,
+        "seasonPts": 73.3,
         "starter": false
       },
       {
@@ -1637,7 +1637,7 @@
         "nfl": "LV",
         "status": "ACTIVE",
         "owned": 16,
-        "seasonPts": 45.5,
+        "seasonPts": 47.4,
         "starter": false
       },
       {
@@ -1647,7 +1647,7 @@
         "nfl": "LAC",
         "status": "ACTIVE",
         "owned": 59,
-        "seasonPts": 79,
+        "seasonPts": 83,
         "starter": true
       }
     ],
@@ -1687,7 +1687,7 @@
         "name": "Cam Skattebo",
         "pos": "RB",
         "nfl": "NYG",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 96,
         "seasonPts": 110.7,
         "starter": true
@@ -1759,7 +1759,7 @@
         "nfl": "LV",
         "status": "ACTIVE",
         "owned": 48,
-        "seasonPts": 118.2,
+        "seasonPts": 121.6,
         "starter": true
       },
       {
@@ -1779,7 +1779,7 @@
         "nfl": "NE",
         "status": "ACTIVE",
         "owned": 3,
-        "seasonPts": 52.1,
+        "seasonPts": 62,
         "starter": false
       },
       {
@@ -1850,8 +1850,8 @@
         "pos": "RB",
         "nfl": "WSH",
         "status": "ACTIVE",
-        "owned": 54,
-        "seasonPts": 75.9,
+        "owned": 53,
+        "seasonPts": 78.5,
         "starter": false
       },
       {
@@ -1971,7 +1971,7 @@
         "nfl": "ARI",
         "status": "ACTIVE",
         "owned": 50,
-        "seasonPts": 94.4,
+        "seasonPts": 111,
         "starter": true
       }
     ],
@@ -2023,7 +2023,7 @@
         "nfl": "SF",
         "status": "ACTIVE",
         "owned": 99,
-        "seasonPts": 146.1,
+        "seasonPts": 159.6,
         "starter": true
       },
       {
@@ -2063,7 +2063,7 @@
         "nfl": "SEA",
         "status": null,
         "owned": 85,
-        "seasonPts": 89,
+        "seasonPts": 92,
         "starter": true
       },
       {
@@ -2113,7 +2113,7 @@
         "nfl": "WSH",
         "status": "ACTIVE",
         "owned": 96,
-        "seasonPts": 153,
+        "seasonPts": 160.1,
         "starter": true
       },
       {
@@ -2145,7 +2145,7 @@
         "nfl": "LV",
         "status": "ACTIVE",
         "owned": 99,
-        "seasonPts": 177.6,
+        "seasonPts": 191.4,
         "starter": true
       },
       {
@@ -2223,7 +2223,7 @@
         "name": "Malik Washington",
         "pos": "WR",
         "nfl": "MIA",
-        "status": "OUT",
+        "status": "QUESTIONABLE",
         "owned": 30,
         "seasonPts": 99.6,
         "starter": false
@@ -2295,7 +2295,7 @@
         "nfl": "NE",
         "status": null,
         "owned": 33,
-        "seasonPts": 54,
+        "seasonPts": 55,
         "starter": true
       }
     ]
@@ -2370,7 +2370,9 @@
     "injury:4882093:OUT:12",
     "injury:4432620:OUT:12",
     "injury:4361741:OUT:12",
-    "injury:4239993:OUT:12"
+    "injury:4239993:OUT:12",
+    "injury:4432665:OUT:12",
+    "injury:4832800:OUT:12"
   ],
   "pending": []
 }
