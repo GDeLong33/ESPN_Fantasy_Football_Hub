@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-11-30T04:40:01.396Z",
+  "snapshotAt": "2026-12-01T04:03:18.638Z",
   "rosters": {
     "1": [
       {
@@ -59,7 +59,7 @@
         "nfl": "CAR",
         "status": "ACTIVE",
         "owned": 73,
-        "seasonPts": 95,
+        "seasonPts": 123.2,
         "starter": true
       },
       {
@@ -209,7 +209,7 @@
         "name": "Colston Loveland",
         "pos": "TE",
         "nfl": "CHI",
-        "status": "DOUBTFUL",
+        "status": "OUT",
         "owned": 97,
         "seasonPts": 94.7,
         "starter": true
@@ -260,7 +260,7 @@
         "pos": "QB",
         "nfl": "KC",
         "status": "ACTIVE",
-        "owned": 95,
+        "owned": 96,
         "seasonPts": 209.5,
         "starter": false
       },
@@ -341,7 +341,7 @@
         "name": "Kenneth Walker III",
         "pos": "RB",
         "nfl": "KC",
-        "status": "OUT",
+        "status": "ACTIVE",
         "owned": 100,
         "seasonPts": 196.4,
         "starter": false
@@ -393,7 +393,7 @@
         "nfl": "CAR",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 150.1,
+        "seasonPts": 163.8,
         "starter": true
       },
       {
@@ -412,7 +412,7 @@
         "pos": "WR",
         "nfl": "NO",
         "status": "ACTIVE",
-        "owned": 66,
+        "owned": 67,
         "seasonPts": 32.8,
         "starter": true
       },
@@ -431,7 +431,7 @@
         "name": "Antonio Williams",
         "pos": "WR",
         "nfl": "WSH",
-        "status": "QUESTIONABLE",
+        "status": "DOUBTFUL",
         "owned": 58,
         "seasonPts": 101,
         "starter": true
@@ -525,7 +525,7 @@
         "nfl": "TB",
         "status": "ACTIVE",
         "owned": 99,
-        "seasonPts": 178.1,
+        "seasonPts": 205.9,
         "starter": true
       },
       {
@@ -564,7 +564,7 @@
         "pos": "D/ST",
         "nfl": "SF",
         "status": null,
-        "owned": 66,
+        "owned": 67,
         "seasonPts": 97,
         "starter": true
       },
@@ -575,7 +575,7 @@
         "nfl": "CAR",
         "status": "ACTIVE",
         "owned": 28,
-        "seasonPts": 88.5,
+        "seasonPts": 90.9,
         "starter": false
       },
       {
@@ -807,7 +807,7 @@
         "nfl": "TB",
         "status": null,
         "owned": 42,
-        "seasonPts": 92,
+        "seasonPts": 88,
         "starter": false
       },
       {
@@ -815,7 +815,7 @@
         "name": "Kimani Vidal",
         "pos": "RB",
         "nfl": "LAC",
-        "status": "QUESTIONABLE",
+        "status": "DOUBTFUL",
         "owned": 11,
         "seasonPts": 61.5,
         "starter": false
@@ -828,7 +828,7 @@
         "pos": "WR",
         "nfl": "NE",
         "status": "INJURY_RESERVE",
-        "owned": 77,
+        "owned": 76,
         "seasonPts": 23.8,
         "starter": false
       },
@@ -887,7 +887,7 @@
         "name": "Tyler Shough",
         "pos": "QB",
         "nfl": "NO",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 60,
         "seasonPts": 183.1,
         "starter": true
@@ -1101,7 +1101,7 @@
         "nfl": "TB",
         "status": "ACTIVE",
         "owned": 59,
-        "seasonPts": 73.5,
+        "seasonPts": 79.8,
         "starter": false
       },
       {
@@ -1202,7 +1202,7 @@
         "pos": "WR",
         "nfl": "CHI",
         "status": "ACTIVE",
-        "owned": 94,
+        "owned": 95,
         "seasonPts": 147.1,
         "starter": true
       },
@@ -1281,7 +1281,7 @@
         "name": "Deshaun Watson",
         "pos": "QB",
         "nfl": "CLE",
-        "status": "QUESTIONABLE",
+        "status": "OUT",
         "owned": 52,
         "seasonPts": 156.7,
         "starter": true
@@ -1297,16 +1297,6 @@
         "starter": true
       },
       {
-        "id": -16029,
-        "name": "Panthers D/ST",
-        "pos": "D/ST",
-        "nfl": "CAR",
-        "status": null,
-        "owned": 14,
-        "seasonPts": 43,
-        "starter": false
-      },
-      {
         "id": 4688380,
         "name": "Cam Ward",
         "pos": "QB",
@@ -1314,6 +1304,16 @@
         "status": "ACTIVE",
         "owned": 26,
         "seasonPts": 166.3,
+        "starter": false
+      },
+      {
+        "id": 4243331,
+        "name": "Cade Otton",
+        "pos": "TE",
+        "nfl": "TB",
+        "status": "ACTIVE",
+        "owned": 4,
+        "seasonPts": 53.6,
         "starter": false
       }
     ],
@@ -1365,7 +1365,7 @@
         "nfl": "CAR",
         "status": "ACTIVE",
         "owned": 71,
-        "seasonPts": 170.6,
+        "seasonPts": 190.8,
         "starter": false
       },
       {
@@ -1483,7 +1483,7 @@
         "name": "Harrison Wallace III",
         "pos": "WR",
         "nfl": "ARI",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 0,
         "seasonPts": 17.5,
         "starter": false
@@ -1547,7 +1547,7 @@
         "nfl": "CAR",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 206.8,
+        "seasonPts": 250.8,
         "starter": true
       },
       {
@@ -1596,7 +1596,7 @@
         "pos": "QB",
         "nfl": "GB",
         "status": "ACTIVE",
-        "owned": 88,
+        "owned": 89,
         "seasonPts": 204.4,
         "starter": true
       },
@@ -1951,7 +1951,7 @@
         "nfl": "TB",
         "status": "ACTIVE",
         "owned": 90,
-        "seasonPts": 81.8,
+        "seasonPts": 98.7,
         "starter": true
       },
       {
@@ -1991,7 +1991,7 @@
         "name": "Kyren Williams",
         "pos": "RB",
         "nfl": "LAR",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 99,
         "seasonPts": 180.8,
         "starter": true
@@ -2223,7 +2223,7 @@
         "name": "Malik Washington",
         "pos": "WR",
         "nfl": "MIA",
-        "status": "QUESTIONABLE",
+        "status": "OUT",
         "owned": 30,
         "seasonPts": 99.6,
         "starter": false
@@ -2254,7 +2254,7 @@
         "pos": "D/ST",
         "nfl": "KC",
         "status": null,
-        "owned": 65,
+        "owned": 66,
         "seasonPts": 78,
         "starter": false
       },
