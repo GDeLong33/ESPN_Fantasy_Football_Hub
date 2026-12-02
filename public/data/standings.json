@@ -1,46 +1,56 @@
 {
-  "updatedAt": "2026-11-24T13:55:16.821Z",
+  "updatedAt": "2026-12-02T02:57:38.625Z",
   "season": 2026,
-  "week": 12,
+  "week": 13,
   "teams": [
     {
       "teamId": 1,
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0,
-      "pointsFor": 1374.72,
+      "pointsFor": 1551.02,
       "isAustin": false
     },
     {
       "teamId": 14,
       "name": "Its gonna be Maye",
       "owner": "Jaxson C.",
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
-      "pointsFor": 1332.06,
+      "pointsFor": 1437.36,
       "isAustin": false
     },
     {
       "teamId": 11,
       "name": "Professional Cowgirls",
       "owner": "Jaycey M.",
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
-      "pointsFor": 1289.28,
+      "pointsFor": 1432.2,
       "isAustin": false
     },
     {
       "teamId": 8,
       "name": "Any Given Sunday",
       "owner": "Clayton T.",
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
-      "pointsFor": 1274.92,
+      "pointsFor": 1413.46,
+      "isAustin": false
+    },
+    {
+      "teamId": 10,
+      "name": "Doug's coin eaters",
+      "owner": "Gavin D.",
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "pointsFor": 1421.8,
       "isAustin": false
     },
     {
@@ -48,19 +58,9 @@
       "name": "No Diddy Giddy",
       "owner": "Jaiden A.",
       "wins": 7,
-      "losses": 4,
-      "ties": 0,
-      "pointsFor": 1167.88,
-      "isAustin": false
-    },
-    {
-      "teamId": 10,
-      "name": "Doug's coin eaters",
-      "owner": "Gavin D.",
-      "wins": 6,
       "losses": 5,
       "ties": 0,
-      "pointsFor": 1253.4,
+      "pointsFor": 1286.52,
       "isAustin": false
     },
     {
@@ -68,9 +68,9 @@
       "name": "Zoey's Grand Canyon Hikers",
       "owner": "Jaylin M.",
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pointsFor": 1245.48,
+      "pointsFor": 1340.98,
       "isAustin": false
     },
     {
@@ -78,9 +78,9 @@
       "name": "Burrow it deeper",
       "owner": "Max F.",
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pointsFor": 1179.76,
+      "pointsFor": 1317,
       "isAustin": false
     },
     {
@@ -88,9 +88,9 @@
       "name": "The Juice",
       "owner": "Sam C.",
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pointsFor": 1167.64,
+      "pointsFor": 1257.08,
       "isAustin": false
     },
     {
@@ -98,9 +98,9 @@
       "name": "Antonio's Team",
       "owner": "Antonio G.",
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pointsFor": 1154.16,
+      "pointsFor": 1242.38,
       "isAustin": false
     },
     {
@@ -108,39 +108,39 @@
       "name": "JehOda's Witness",
       "owner": "Dylan E.",
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pointsFor": 1135.18,
-      "isAustin": false
-    },
-    {
-      "teamId": 2,
-      "name": "Pickle Runners",
-      "owner": "Patience U.",
-      "wins": 3,
-      "losses": 8,
-      "ties": 0,
-      "pointsFor": 1248.06,
+      "pointsFor": 1238.34,
       "isAustin": false
     },
     {
       "teamId": 9,
       "name": "Gooners Guild of America",
       "owner": "Austin G.",
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "ties": 0,
-      "pointsFor": 1030.84,
+      "pointsFor": 1127.44,
       "isAustin": true
+    },
+    {
+      "teamId": 2,
+      "name": "Pickle Runners",
+      "owner": "Patience U.",
+      "wins": 3,
+      "losses": 9,
+      "ties": 0,
+      "pointsFor": 1372.38,
+      "isAustin": false
     },
     {
       "teamId": 6,
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
-      "wins": 2,
+      "wins": 3,
       "losses": 9,
       "ties": 0,
-      "pointsFor": 1179.84,
+      "pointsFor": 1275.26,
       "isAustin": false
     }
   ]

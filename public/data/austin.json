@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-30T13:56:33.560Z",
-  "week": 12,
+  "updatedAt": "2026-12-02T02:57:38.625Z",
+  "week": 13,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
   "lineup": [
     {
       "slot": "QB",
-      "playerId": 3122840,
-      "name": "Deshaun Watson",
+      "playerId": 4688380,
+      "name": "Cam Ward",
       "pos": "QB",
-      "team": "CLE",
-      "projPts": 19.04,
-      "actualPts": 17.4
+      "team": "TEN",
+      "projPts": 15.69,
+      "actualPts": null
     },
     {
       "slot": "RB",
@@ -19,8 +19,8 @@
       "name": "David Montgomery",
       "pos": "RB",
       "team": "HOU",
-      "projPts": 11.26,
-      "actualPts": 6.9
+      "projPts": 8.87,
+      "actualPts": null
     },
     {
       "slot": "RB",
@@ -28,8 +28,8 @@
       "name": "James Cook III",
       "pos": "RB",
       "team": "BUF",
-      "projPts": 14.17,
-      "actualPts": 19.5
+      "projPts": 18.17,
+      "actualPts": null
     },
     {
       "slot": "WR",
@@ -37,8 +37,8 @@
       "name": "KC Concepcion",
       "pos": "WR",
       "team": "CLE",
-      "projPts": 12.37,
-      "actualPts": 11.3
+      "projPts": 10.14,
+      "actualPts": null
     },
     {
       "slot": "WR",
@@ -46,17 +46,17 @@
       "name": "Luther Burden III",
       "pos": "WR",
       "team": "CHI",
-      "projPts": 13.05,
-      "actualPts": 7.5
+      "projPts": 12.36,
+      "actualPts": null
     },
     {
       "slot": "TE",
-      "playerId": 4808766,
-      "name": "Mason Taylor",
+      "playerId": 4243331,
+      "name": "Cade Otton",
       "pos": "TE",
-      "team": "NYJ",
-      "projPts": 6.13,
-      "actualPts": 8
+      "team": "TB",
+      "projPts": 8.05,
+      "actualPts": null
     },
     {
       "slot": "FLEX",
@@ -64,8 +64,8 @@
       "name": "Zach Charbonnet",
       "pos": "RB",
       "team": "SEA",
-      "projPts": 11.56,
-      "actualPts": 10
+      "projPts": 15.84,
+      "actualPts": null
     },
     {
       "slot": "D/ST",
@@ -73,19 +73,19 @@
       "name": "Broncos D/ST",
       "pos": "D/ST",
       "team": "DEN",
-      "projPts": 5.77,
-      "actualPts": 8
+      "projPts": 7.61,
+      "actualPts": null
     },
     {
       "slot": "K",
-      "playerId": 4258620,
-      "name": "Andre Szmyt",
+      "playerId": 17372,
+      "name": "Chris Boswell",
       "pos": "K",
-      "team": "CLE",
-      "projPts": 9.64,
-      "actualPts": 8
+      "team": "PIT",
+      "projPts": 9.78,
+      "actualPts": null
     }
   ],
-  "projTotal": 102.99,
-  "actualTotal": 96.6
+  "projTotal": 106.51,
+  "actualTotal": 0
 }
