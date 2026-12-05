@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:35:10.716Z",
+  "updatedAt": "2026-12-05T07:59:20.278Z",
   "week": 13,
   "teams": [
     {
@@ -51,6 +51,14 @@
       "isAustin": false
     },
     {
+      "teamId": 5,
+      "name": "Antonio's Team",
+      "owner": "Antonio G.",
+      "projTotal": 111.55,
+      "actualTotal": 6.4,
+      "isAustin": false
+    },
+    {
       "teamId": 6,
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
@@ -94,16 +102,8 @@
       "teamId": 15,
       "name": "The Juice",
       "owner": "Sam C.",
-      "projTotal": 104.74,
+      "projTotal": 101.46,
       "actualTotal": 17.2,
-      "isAustin": false
-    },
-    {
-      "teamId": 5,
-      "name": "Antonio's Team",
-      "owner": "Antonio G.",
-      "projTotal": 103.11,
-      "actualTotal": 6.4,
       "isAustin": false
     },
     {
