@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-04T21:45:25.449Z",
+  "snapshotAt": "2026-12-05T04:37:17.146Z",
   "rosters": {
     "1": [
       {
@@ -27,7 +27,7 @@
         "name": "Brock Purdy",
         "pos": "QB",
         "nfl": "SF",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 98,
         "seasonPts": 225.2,
         "starter": true
@@ -108,7 +108,7 @@
         "pos": "D/ST",
         "nfl": "NYJ",
         "status": null,
-        "owned": 18,
+        "owned": 17,
         "seasonPts": 65,
         "starter": false
       },
@@ -128,7 +128,7 @@
         "pos": "RB",
         "nfl": "JAX",
         "status": "ACTIVE",
-        "owned": 65,
+        "owned": 66,
         "seasonPts": 81.8,
         "starter": true
       },
@@ -137,7 +137,7 @@
         "name": "Tank Dell",
         "pos": "WR",
         "nfl": "HOU",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 50,
         "seasonPts": 47.2,
         "starter": true
@@ -157,7 +157,7 @@
         "name": "Greg Dulcich",
         "pos": "TE",
         "nfl": "MIA",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 8,
         "seasonPts": 74,
         "starter": true
@@ -329,7 +329,7 @@
         "name": "Austin Ekeler",
         "pos": "RB",
         "nfl": "WSH",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 16,
         "seasonPts": 42.6,
         "starter": true
@@ -412,7 +412,7 @@
         "pos": "WR",
         "nfl": "NO",
         "status": "ACTIVE",
-        "owned": 60,
+        "owned": 59,
         "seasonPts": 32.8,
         "starter": false
       },
@@ -432,7 +432,7 @@
         "pos": "WR",
         "nfl": "WSH",
         "status": "OUT",
-        "owned": 33,
+        "owned": 32,
         "seasonPts": 101,
         "starter": false
       },
@@ -584,7 +584,7 @@
         "pos": "WR",
         "nfl": "SF",
         "status": "ACTIVE",
-        "owned": 42,
+        "owned": 43,
         "seasonPts": 102.3,
         "starter": true
       },
@@ -624,7 +624,7 @@
         "pos": "TE",
         "nfl": "BAL",
         "status": "ACTIVE",
-        "owned": 51,
+        "owned": 50,
         "seasonPts": 82.3,
         "starter": false
       },
@@ -688,7 +688,7 @@
         "status": "ACTIVE",
         "owned": 94,
         "seasonPts": 90.3,
-        "starter": true
+        "starter": false
       },
       {
         "id": 4426388,
@@ -766,7 +766,7 @@
         "pos": "K",
         "nfl": "DET",
         "status": "ACTIVE",
-        "owned": 63,
+        "owned": 64,
         "seasonPts": 102,
         "starter": true
       },
@@ -786,7 +786,7 @@
         "pos": "TE",
         "nfl": "HOU",
         "status": "ACTIVE",
-        "owned": 30,
+        "owned": 31,
         "seasonPts": 93.2,
         "starter": false
       },
@@ -819,6 +819,16 @@
         "owned": 8,
         "seasonPts": 61.5,
         "starter": false
+      },
+      {
+        "id": 2576336,
+        "name": "Ameer Abdullah",
+        "pos": "RB",
+        "nfl": "JAX",
+        "status": "ACTIVE",
+        "owned": 9,
+        "seasonPts": 19.5,
+        "starter": true
       }
     ],
     "6": [
@@ -840,15 +850,15 @@
         "status": "QUESTIONABLE",
         "owned": 99,
         "seasonPts": 183.7,
-        "starter": false
+        "starter": true
       },
       {
         "id": 3121023,
         "name": "Dallas Goedert",
         "pos": "TE",
         "nfl": "PHI",
-        "status": "DOUBTFUL",
-        "owned": 65,
+        "status": "OUT",
+        "owned": 64,
         "seasonPts": 80.7,
         "starter": false
       },
@@ -858,7 +868,7 @@
         "pos": "RB",
         "nfl": "WSH",
         "status": "ACTIVE",
-        "owned": 73,
+        "owned": 74,
         "seasonPts": 76.3,
         "starter": true
       },
@@ -888,7 +898,7 @@
         "pos": "QB",
         "nfl": "NO",
         "status": "OUT",
-        "owned": 42,
+        "owned": 41,
         "seasonPts": 183.1,
         "starter": false
       },
@@ -900,7 +910,7 @@
         "status": "ACTIVE",
         "owned": 33,
         "seasonPts": 45.2,
-        "starter": true
+        "starter": false
       },
       {
         "id": -16002,
@@ -908,7 +918,7 @@
         "pos": "D/ST",
         "nfl": "BUF",
         "status": null,
-        "owned": 73,
+        "owned": 74,
         "seasonPts": 67,
         "starter": true
       },
@@ -978,7 +988,7 @@
         "pos": "QB",
         "nfl": "PHI",
         "status": "ACTIVE",
-        "owned": 43,
+        "owned": 44,
         "seasonPts": 50.2,
         "starter": true
       },
@@ -1090,7 +1100,7 @@
         "pos": "K",
         "nfl": "LV",
         "status": "ACTIVE",
-        "owned": 22,
+        "owned": 21,
         "seasonPts": 115,
         "starter": false
       },
@@ -1140,7 +1150,7 @@
         "pos": "K",
         "nfl": "WSH",
         "status": "ACTIVE",
-        "owned": 56,
+        "owned": 57,
         "seasonPts": 106,
         "starter": true
       },
@@ -1221,7 +1231,7 @@
         "name": "David Montgomery",
         "pos": "RB",
         "nfl": "HOU",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 83,
         "seasonPts": 67.8,
         "starter": true
@@ -1322,7 +1332,7 @@
         "pos": "QB",
         "nfl": "CLE",
         "status": "ACTIVE",
-        "owned": 6,
+        "owned": 7,
         "seasonPts": 22.8,
         "starter": false
       }
@@ -1494,7 +1504,7 @@
         "pos": "WR",
         "nfl": "NYG",
         "status": "ACTIVE",
-        "owned": 42,
+        "owned": 45,
         "seasonPts": 91.5,
         "starter": true
       }
@@ -1626,7 +1636,7 @@
         "pos": "TE",
         "nfl": "SEA",
         "status": "ACTIVE",
-        "owned": 41,
+        "owned": 42,
         "seasonPts": 73.3,
         "starter": false
       },
@@ -1860,7 +1870,7 @@
         "pos": "TE",
         "nfl": "JAX",
         "status": "OUT",
-        "owned": 50,
+        "owned": 49,
         "seasonPts": 95.9,
         "starter": false
       },
@@ -1880,7 +1890,7 @@
         "pos": "D/ST",
         "nfl": "GB",
         "status": null,
-        "owned": 49,
+        "owned": 50,
         "seasonPts": 73,
         "starter": false
       },
@@ -2012,7 +2022,7 @@
         "pos": "QB",
         "nfl": "NE",
         "status": "OUT",
-        "owned": 66,
+        "owned": 65,
         "seasonPts": 182.2,
         "starter": false
       },
@@ -2082,7 +2092,7 @@
         "pos": "WR",
         "nfl": "NYJ",
         "status": "ACTIVE",
-        "owned": 41,
+        "owned": 40,
         "seasonPts": 77.9,
         "starter": false
       },
@@ -2216,7 +2226,7 @@
         "status": "ACTIVE",
         "owned": 95,
         "seasonPts": 126,
-        "starter": true
+        "starter": false
       },
       {
         "id": 14880,
@@ -2286,7 +2296,7 @@
         "status": "ACTIVE",
         "owned": 5,
         "seasonPts": 74,
-        "starter": false
+        "starter": true
       },
       {
         "id": 4430871,
@@ -2304,7 +2314,7 @@
         "pos": "RB",
         "nfl": "NYG",
         "status": "ACTIVE",
-        "owned": 20,
+        "owned": 24,
         "seasonPts": 44.6,
         "starter": false
       }
@@ -2389,24 +2399,8 @@
     "rumor:13:9:1",
     "injury:3126486:OUT:13",
     "injury:4882093:OUT:13",
-    "injury:4696981:OUT:13"
+    "injury:4696981:OUT:13",
+    "injury:4432620:OUT:13"
   ],
-  "pending": [
-    {
-      "kind": "injury",
-      "id": "injury:4432620:OUT:13",
-      "priority": 1,
-      "teamId": 12,
-      "player": {
-        "id": 4432620,
-        "name": "Parker Washington",
-        "pos": "WR",
-        "nfl": "JAX",
-        "status": "OUT",
-        "owned": 96,
-        "seasonPts": 156.1,
-        "starter": false
-      }
-    }
-  ]
+  "pending": []
 }
