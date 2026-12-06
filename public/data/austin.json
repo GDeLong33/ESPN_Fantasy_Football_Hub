@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:48:48.884Z",
+  "updatedAt": "2026-12-06T17:58:21.856Z",
   "week": 13,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
@@ -19,7 +19,7 @@
       "name": "David Montgomery",
       "pos": "RB",
       "team": "HOU",
-      "projPts": 8.87,
+      "projPts": 8.97,
       "actualPts": null
     },
     {
@@ -37,7 +37,7 @@
       "name": "KC Concepcion",
       "pos": "WR",
       "team": "CLE",
-      "projPts": 10.12,
+      "projPts": 9.24,
       "actualPts": null
     },
     {
@@ -82,10 +82,10 @@
       "name": "Chris Boswell",
       "pos": "K",
       "team": "PIT",
-      "projPts": 9.78,
+      "projPts": 8.15,
       "actualPts": null
     }
   ],
-  "projTotal": 105.34,
+  "projTotal": 102.93,
   "actualTotal": 0
 }
