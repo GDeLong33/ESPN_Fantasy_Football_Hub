@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-05T21:24:50.354Z",
+  "snapshotAt": "2026-12-06T04:10:09.730Z",
   "rosters": {
     "1": [
       {
@@ -27,7 +27,7 @@
         "name": "Brock Purdy",
         "pos": "QB",
         "nfl": "SF",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 98,
         "seasonPts": 225.2,
         "starter": true
@@ -37,19 +37,9 @@
         "name": "RJ Harvey",
         "pos": "RB",
         "nfl": "DEN",
-        "status": "INJURY_RESERVE",
-        "owned": 52,
+        "status": "QUESTIONABLE",
+        "owned": 53,
         "seasonPts": 67.4,
-        "starter": false
-      },
-      {
-        "id": 4038815,
-        "name": "Rico Dowdle",
-        "pos": "RB",
-        "nfl": "PIT",
-        "status": "ACTIVE",
-        "owned": 64,
-        "seasonPts": 63.8,
         "starter": false
       },
       {
@@ -128,7 +118,7 @@
         "pos": "RB",
         "nfl": "JAX",
         "status": "ACTIVE",
-        "owned": 66,
+        "owned": 67,
         "seasonPts": 81.8,
         "starter": true
       },
@@ -140,7 +130,7 @@
         "status": "QUESTIONABLE",
         "owned": 50,
         "seasonPts": 47.2,
-        "starter": true
+        "starter": false
       },
       {
         "id": 4367209,
@@ -171,6 +161,16 @@
         "owned": 29,
         "seasonPts": 84.9,
         "starter": false
+      },
+      {
+        "id": 4040655,
+        "name": "Darnell Mooney",
+        "pos": "WR",
+        "nfl": "NYG",
+        "status": "ACTIVE",
+        "owned": 1,
+        "seasonPts": 35.5,
+        "starter": true
       }
     ],
     "2": [
@@ -210,7 +210,7 @@
         "pos": "TE",
         "nfl": "CHI",
         "status": "OUT",
-        "owned": 89,
+        "owned": 88,
         "seasonPts": 94.7,
         "starter": false
       },
@@ -300,7 +300,7 @@
         "pos": "D/ST",
         "nfl": "LAC",
         "status": null,
-        "owned": 15,
+        "owned": 14,
         "seasonPts": 37,
         "starter": true
       },
@@ -330,7 +330,7 @@
         "pos": "RB",
         "nfl": "WSH",
         "status": "ACTIVE",
-        "owned": 16,
+        "owned": 17,
         "seasonPts": 42.6,
         "starter": true
       }
@@ -432,7 +432,7 @@
         "pos": "WR",
         "nfl": "WSH",
         "status": "OUT",
-        "owned": 32,
+        "owned": 31,
         "seasonPts": 101,
         "starter": false
       },
@@ -584,7 +584,7 @@
         "pos": "WR",
         "nfl": "SF",
         "status": "ACTIVE",
-        "owned": 43,
+        "owned": 44,
         "seasonPts": 102.3,
         "starter": true
       },
@@ -594,7 +594,7 @@
         "pos": "WR",
         "nfl": "NE",
         "status": "ACTIVE",
-        "owned": 42,
+        "owned": 41,
         "seasonPts": 101.8,
         "starter": false
       },
@@ -614,7 +614,7 @@
         "pos": "D/ST",
         "nfl": "CHI",
         "status": null,
-        "owned": 47,
+        "owned": 46,
         "seasonPts": 80,
         "starter": false
       },
@@ -654,7 +654,7 @@
         "pos": "QB",
         "nfl": "SEA",
         "status": "ACTIVE",
-        "owned": 54,
+        "owned": 55,
         "seasonPts": 107.4,
         "starter": true
       }
@@ -776,7 +776,7 @@
         "pos": "D/ST",
         "nfl": "JAX",
         "status": null,
-        "owned": 68,
+        "owned": 67,
         "seasonPts": 77,
         "starter": true
       },
@@ -838,7 +838,7 @@
         "pos": "WR",
         "nfl": "NE",
         "status": "INJURY_RESERVE",
-        "owned": 70,
+        "owned": 69,
         "seasonPts": 23.8,
         "starter": false
       },
@@ -878,7 +878,7 @@
         "pos": "WR",
         "nfl": "CLE",
         "status": "QUESTIONABLE",
-        "owned": 69,
+        "owned": 68,
         "seasonPts": 105.3,
         "starter": false
       },
@@ -898,7 +898,7 @@
         "pos": "QB",
         "nfl": "NO",
         "status": "OUT",
-        "owned": 41,
+        "owned": 40,
         "seasonPts": 183.1,
         "starter": false
       },
@@ -908,7 +908,7 @@
         "pos": "RB",
         "nfl": "CLE",
         "status": "ACTIVE",
-        "owned": 32,
+        "owned": 33,
         "seasonPts": 45.2,
         "starter": false
       },
@@ -1050,7 +1050,7 @@
         "pos": "TE",
         "nfl": "NYJ",
         "status": "ACTIVE",
-        "owned": 14,
+        "owned": 13,
         "seasonPts": 65,
         "starter": false
       },
@@ -1140,7 +1140,7 @@
         "pos": "WR",
         "nfl": "NO",
         "status": "ACTIVE",
-        "owned": 36,
+        "owned": 37,
         "seasonPts": 119.2,
         "starter": false
       },
@@ -1504,7 +1504,7 @@
         "pos": "WR",
         "nfl": "NYG",
         "status": "ACTIVE",
-        "owned": 48,
+        "owned": 50,
         "seasonPts": 91.5,
         "starter": true
       }
@@ -1596,7 +1596,7 @@
         "pos": "WR",
         "nfl": "BUF",
         "status": "ACTIVE",
-        "owned": 67,
+        "owned": 68,
         "seasonPts": 105.3,
         "starter": false
       },
@@ -1636,7 +1636,7 @@
         "pos": "TE",
         "nfl": "SEA",
         "status": "ACTIVE",
-        "owned": 43,
+        "owned": 44,
         "seasonPts": 73.3,
         "starter": false
       },
@@ -1666,7 +1666,7 @@
         "pos": "K",
         "nfl": "LAC",
         "status": "ACTIVE",
-        "owned": 55,
+        "owned": 54,
         "seasonPts": 83,
         "starter": true
       }
@@ -1738,7 +1738,7 @@
         "pos": "RB",
         "nfl": "HOU",
         "status": "ACTIVE",
-        "owned": 60,
+        "owned": 59,
         "seasonPts": 87.2,
         "starter": true
       },
@@ -1817,7 +1817,7 @@
         "name": "Cooper Kupp",
         "pos": "WR",
         "nfl": "SEA",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 16,
         "seasonPts": 82,
         "starter": true
@@ -1870,7 +1870,7 @@
         "pos": "TE",
         "nfl": "JAX",
         "status": "OUT",
-        "owned": 48,
+        "owned": 47,
         "seasonPts": 95.9,
         "starter": false
       },
@@ -1890,7 +1890,7 @@
         "pos": "D/ST",
         "nfl": "GB",
         "status": null,
-        "owned": 50,
+        "owned": 51,
         "seasonPts": 73,
         "starter": false
       },
@@ -1950,7 +1950,7 @@
         "pos": "WR",
         "nfl": "DEN",
         "status": "ACTIVE",
-        "owned": 7,
+        "owned": 6,
         "seasonPts": 61.9,
         "starter": false
       },
@@ -1960,7 +1960,7 @@
         "pos": "WR",
         "nfl": "TB",
         "status": "ACTIVE",
-        "owned": 91,
+        "owned": 92,
         "seasonPts": 102.2,
         "starter": true
       },
@@ -2304,7 +2304,7 @@
         "pos": "RB",
         "nfl": "TB",
         "status": "ACTIVE",
-        "owned": 4,
+        "owned": 5,
         "seasonPts": 21.9,
         "starter": false
       },
@@ -2314,7 +2314,7 @@
         "pos": "RB",
         "nfl": "NYG",
         "status": "ACTIVE",
-        "owned": 29,
+        "owned": 34,
         "seasonPts": 44.6,
         "starter": false
       }
