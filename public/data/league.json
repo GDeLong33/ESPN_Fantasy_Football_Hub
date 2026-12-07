@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:21:31.547Z",
+  "updatedAt": "2026-12-07T13:46:27.117Z",
   "week": 13,
   "teams": [
     {
@@ -7,7 +7,7 @@
       "name": "Its gonna be Maye",
       "owner": "Jaxson C.",
       "projTotal": 124.23,
-      "actualTotal": 95.2,
+      "actualTotal": 94.3,
       "isAustin": false
     },
     {
@@ -15,7 +15,7 @@
       "name": "Professional Cowgirls",
       "owner": "Jaycey M.",
       "projTotal": 121.15,
-      "actualTotal": 105.36,
+      "actualTotal": 117.66,
       "isAustin": false
     },
     {
@@ -31,7 +31,7 @@
       "name": "No Diddy Giddy",
       "owner": "Jaiden A.",
       "projTotal": 114.15,
-      "actualTotal": 71.3,
+      "actualTotal": 85.42,
       "isAustin": false
     },
     {
@@ -47,7 +47,7 @@
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
       "projTotal": 112.39,
-      "actualTotal": 67.52,
+      "actualTotal": 70.52,
       "isAustin": false
     },
     {
@@ -55,7 +55,7 @@
       "name": "Antonio's Team",
       "owner": "Antonio G.",
       "projTotal": 111.05,
-      "actualTotal": 98.82,
+      "actualTotal": 99.22,
       "isAustin": false
     },
     {
@@ -71,7 +71,7 @@
       "name": "Pickle Runners",
       "owner": "Patience U.",
       "projTotal": 106.37,
-      "actualTotal": 74.46,
+      "actualTotal": 86.16,
       "isAustin": false
     },
     {
@@ -79,7 +79,7 @@
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
       "projTotal": 104.09,
-      "actualTotal": 87.3,
+      "actualTotal": 88.8,
       "isAustin": false
     },
     {
@@ -95,7 +95,7 @@
       "name": "Gooners Guild of America",
       "owner": "Austin G.",
       "projTotal": 102.95,
-      "actualTotal": 86.1,
+      "actualTotal": 101,
       "isAustin": true
     },
     {
@@ -103,7 +103,7 @@
       "name": "JehOda's Witness",
       "owner": "Dylan E.",
       "projTotal": 99.57,
-      "actualTotal": 90.12,
+      "actualTotal": 92.12,
       "isAustin": false
     },
     {
@@ -111,7 +111,7 @@
       "name": "Zoey's Grand Canyon Hikers",
       "owner": "Jaylin M.",
       "projTotal": 94.09,
-      "actualTotal": 63,
+      "actualTotal": 70.9,
       "isAustin": false
     }
   ]
