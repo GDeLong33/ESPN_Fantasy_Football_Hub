@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-02T02:57:38.625Z",
+  "updatedAt": "2026-12-08T18:43:41.420Z",
   "season": 2026,
-  "week": 13,
+  "week": 14,
   "teams": [
     {
       "teamId": 1,
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
       "wins": 9,
-      "losses": 3,
-      "ties": 0,
-      "pointsFor": 1551.02,
-      "isAustin": false
-    },
-    {
-      "teamId": 14,
-      "name": "Its gonna be Maye",
-      "owner": "Jaxson C.",
-      "wins": 8,
       "losses": 4,
       "ties": 0,
-      "pointsFor": 1437.36,
+      "pointsFor": 1627.14,
       "isAustin": false
     },
     {
       "teamId": 11,
       "name": "Professional Cowgirls",
       "owner": "Jaycey M.",
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "ties": 0,
-      "pointsFor": 1432.2,
+      "pointsFor": 1549.86,
+      "isAustin": false
+    },
+    {
+      "teamId": 14,
+      "name": "Its gonna be Maye",
+      "owner": "Jaxson C.",
+      "wins": 9,
+      "losses": 4,
+      "ties": 0,
+      "pointsFor": 1531.66,
       "isAustin": false
     },
     {
@@ -38,9 +38,19 @@
       "name": "Any Given Sunday",
       "owner": "Clayton T.",
       "wins": 8,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "pointsFor": 1413.46,
+      "pointsFor": 1501.98,
+      "isAustin": false
+    },
+    {
+      "teamId": 13,
+      "name": "No Diddy Giddy",
+      "owner": "Jaiden A.",
+      "wins": 8,
+      "losses": 5,
+      "ties": 0,
+      "pointsFor": 1392.84,
       "isAustin": false
     },
     {
@@ -48,19 +58,19 @@
       "name": "Doug's coin eaters",
       "owner": "Gavin D.",
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pointsFor": 1421.8,
+      "pointsFor": 1526.66,
       "isAustin": false
     },
     {
-      "teamId": 13,
-      "name": "No Diddy Giddy",
-      "owner": "Jaiden A.",
+      "teamId": 4,
+      "name": "Burrow it deeper",
+      "owner": "Max F.",
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pointsFor": 1286.52,
+      "pointsFor": 1423.68,
       "isAustin": false
     },
     {
@@ -68,29 +78,19 @@
       "name": "Zoey's Grand Canyon Hikers",
       "owner": "Jaylin M.",
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pointsFor": 1340.98,
-      "isAustin": false
-    },
-    {
-      "teamId": 4,
-      "name": "Burrow it deeper",
-      "owner": "Max F.",
-      "wins": 6,
-      "losses": 6,
-      "ties": 0,
-      "pointsFor": 1317,
+      "pointsFor": 1412.08,
       "isAustin": false
     },
     {
       "teamId": 15,
       "name": "The Juice",
       "owner": "Sam C.",
-      "wins": 5,
+      "wins": 6,
       "losses": 7,
       "ties": 0,
-      "pointsFor": 1257.08,
+      "pointsFor": 1389.36,
       "isAustin": false
     },
     {
@@ -98,9 +98,9 @@
       "name": "Antonio's Team",
       "owner": "Antonio G.",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pointsFor": 1242.38,
+      "pointsFor": 1341.6,
       "isAustin": false
     },
     {
@@ -108,29 +108,29 @@
       "name": "JehOda's Witness",
       "owner": "Dylan E.",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pointsFor": 1238.34,
+      "pointsFor": 1334.46,
       "isAustin": false
     },
     {
       "teamId": 9,
       "name": "Gooners Guild of America",
       "owner": "Austin G.",
-      "wins": 4,
+      "wins": 5,
       "losses": 8,
       "ties": 0,
-      "pointsFor": 1127.44,
+      "pointsFor": 1254.94,
       "isAustin": true
     },
     {
       "teamId": 2,
       "name": "Pickle Runners",
       "owner": "Patience U.",
-      "wins": 3,
+      "wins": 4,
       "losses": 9,
       "ties": 0,
-      "pointsFor": 1372.38,
+      "pointsFor": 1458.54,
       "isAustin": false
     },
     {
@@ -138,9 +138,9 @@
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
       "wins": 3,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "pointsFor": 1275.26,
+      "pointsFor": 1365.06,
       "isAustin": false
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T04:27:58.148Z",
-  "week": 13,
+  "updatedAt": "2026-12-08T18:43:41.420Z",
+  "week": 14,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
   "lineup": [
@@ -10,8 +10,8 @@
       "name": "Cam Ward",
       "pos": "QB",
       "team": "TEN",
-      "projPts": 14.93,
-      "actualPts": 26.1
+      "projPts": 16.4,
+      "actualPts": null
     },
     {
       "slot": "RB",
@@ -19,8 +19,8 @@
       "name": "David Montgomery",
       "pos": "RB",
       "team": "HOU",
-      "projPts": 8.97,
-      "actualPts": 7.9
+      "projPts": 10.25,
+      "actualPts": null
     },
     {
       "slot": "RB",
@@ -28,8 +28,8 @@
       "name": "James Cook III",
       "pos": "RB",
       "team": "BUF",
-      "projPts": 18.19,
-      "actualPts": 14.3
+      "projPts": 17.5,
+      "actualPts": null
     },
     {
       "slot": "WR",
@@ -37,8 +37,8 @@
       "name": "KC Concepcion",
       "pos": "WR",
       "team": "CLE",
-      "projPts": 9.24,
-      "actualPts": 17.4
+      "projPts": 11.69,
+      "actualPts": null
     },
     {
       "slot": "WR",
@@ -46,8 +46,8 @@
       "name": "Luther Burden III",
       "pos": "WR",
       "team": "CHI",
-      "projPts": 11.69,
-      "actualPts": 8.5
+      "projPts": 12.59,
+      "actualPts": null
     },
     {
       "slot": "TE",
@@ -55,8 +55,8 @@
       "name": "Cade Otton",
       "pos": "TE",
       "team": "TB",
-      "projPts": 8.07,
-      "actualPts": 9.8
+      "projPts": 7.65,
+      "actualPts": null
     },
     {
       "slot": "FLEX",
@@ -64,8 +64,8 @@
       "name": "Zach Charbonnet",
       "pos": "RB",
       "team": "SEA",
-      "projPts": 16.09,
-      "actualPts": 26.5
+      "projPts": 17.49,
+      "actualPts": null
     },
     {
       "slot": "D/ST",
@@ -73,8 +73,8 @@
       "name": "Broncos D/ST",
       "pos": "D/ST",
       "team": "DEN",
-      "projPts": 7.62,
-      "actualPts": 10
+      "projPts": 5.74,
+      "actualPts": null
     },
     {
       "slot": "K",
@@ -82,10 +82,10 @@
       "name": "Chris Boswell",
       "pos": "K",
       "team": "PIT",
-      "projPts": 8.15,
-      "actualPts": 7
+      "projPts": 8.73,
+      "actualPts": null
     }
   ],
-  "projTotal": 102.95,
-  "actualTotal": 127.5
+  "projTotal": 108.04,
+  "actualTotal": 0
 }
