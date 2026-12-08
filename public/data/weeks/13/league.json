@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:27:58.148Z",
+  "updatedAt": "2026-12-08T23:35:53.587Z",
   "week": 13,
   "teams": [
     {
@@ -47,7 +47,7 @@
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
       "projTotal": 112.39,
-      "actualTotal": 78.12,
+      "actualTotal": 76.12,
       "isAustin": false
     },
     {
@@ -111,7 +111,7 @@
       "name": "Zoey's Grand Canyon Hikers",
       "owner": "Jaylin M.",
       "projTotal": 94.09,
-      "actualTotal": 73.1,
+      "actualTotal": 71.1,
       "isAustin": false
     }
   ]
