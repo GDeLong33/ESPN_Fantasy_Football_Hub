@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:43:41.420Z",
+  "updatedAt": "2026-12-09T05:56:59.742Z",
   "week": 14,
   "teams": [
     {
@@ -15,6 +15,14 @@
       "name": "Its gonna be Maye",
       "owner": "Jaxson C.",
       "projTotal": 114.55,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 8,
+      "name": "Any Given Sunday",
+      "owner": "Clayton T.",
+      "projTotal": 113.83,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -91,18 +99,10 @@
       "isAustin": false
     },
     {
-      "teamId": 8,
-      "name": "Any Given Sunday",
-      "owner": "Clayton T.",
-      "projTotal": 94.68,
-      "actualTotal": 0,
-      "isAustin": false
-    },
-    {
       "teamId": 13,
       "name": "No Diddy Giddy",
       "owner": "Jaiden A.",
-      "projTotal": 86.67,
+      "projTotal": 86.6,
       "actualTotal": 0,
       "isAustin": false
     },
