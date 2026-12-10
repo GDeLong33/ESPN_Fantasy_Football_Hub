@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:18:07.808Z",
+  "updatedAt": "2026-12-10T14:34:14.125Z",
   "week": 14,
   "teams": [
     {
@@ -51,6 +51,14 @@
       "isAustin": false
     },
     {
+      "teamId": 9,
+      "name": "Gooners Guild of America",
+      "owner": "Austin G.",
+      "projTotal": 109.93,
+      "actualTotal": 0,
+      "isAustin": true
+    },
+    {
       "teamId": 6,
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
@@ -89,14 +97,6 @@
       "projTotal": 104.09,
       "actualTotal": 0,
       "isAustin": false
-    },
-    {
-      "teamId": 9,
-      "name": "Gooners Guild of America",
-      "owner": "Austin G.",
-      "projTotal": 97.76,
-      "actualTotal": 0,
-      "isAustin": true
     },
     {
       "teamId": 13,
