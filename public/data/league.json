@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:04:55.794Z",
+  "updatedAt": "2026-12-14T19:35:08.807Z",
   "week": 14,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Any Given Sunday",
       "owner": "Clayton T.",
       "projTotal": 121.74,
-      "actualTotal": 115.94,
+      "actualTotal": 141.34,
       "isAustin": false
     },
     {
@@ -31,7 +31,7 @@
       "name": "Burrow it deeper",
       "owner": "Max F.",
       "projTotal": 118.95,
-      "actualTotal": 82.88,
+      "actualTotal": 86.88,
       "isAustin": false
     },
     {
@@ -39,7 +39,7 @@
       "name": "Professional Cowgirls",
       "owner": "Jaycey M.",
       "projTotal": 115.92,
-      "actualTotal": 78.3,
+      "actualTotal": 145.68,
       "isAustin": false
     },
     {
@@ -55,7 +55,7 @@
       "name": "The Juice",
       "owner": "Sam C.",
       "projTotal": 112.62,
-      "actualTotal": 54.7,
+      "actualTotal": 97.64,
       "isAustin": false
     },
     {
@@ -71,7 +71,7 @@
       "name": "Gooners Guild of America",
       "owner": "Austin G.",
       "projTotal": 110.65,
-      "actualTotal": 102.8,
+      "actualTotal": 129.5,
       "isAustin": true
     },
     {
@@ -79,15 +79,15 @@
       "name": "Zoey's Grand Canyon Hikers",
       "owner": "Jaylin M.",
       "projTotal": 110.61,
-      "actualTotal": 117.38,
+      "actualTotal": 135.48,
       "isAustin": false
     },
     {
       "teamId": 6,
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
-      "projTotal": 109.65,
-      "actualTotal": 102.36,
+      "projTotal": 103.02,
+      "actualTotal": 96.36,
       "isAustin": false
     },
     {
@@ -111,7 +111,7 @@
       "name": "Pickle Runners",
       "owner": "Patience U.",
       "projTotal": 89.32,
-      "actualTotal": 72.82,
+      "actualTotal": 78.82,
       "isAustin": false
     }
   ]
