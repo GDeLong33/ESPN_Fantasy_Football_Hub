@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:09:23.187Z",
+  "updatedAt": "2026-12-14T01:04:55.794Z",
   "week": 14,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
@@ -11,7 +11,7 @@
       "pos": "QB",
       "team": "CLE",
       "projPts": 16.8,
-      "actualPts": null
+      "actualPts": 15.7
     },
     {
       "slot": "RB",
@@ -29,7 +29,7 @@
       "pos": "RB",
       "team": "SEA",
       "projPts": 17.48,
-      "actualPts": null
+      "actualPts": 16.9
     },
     {
       "slot": "WR",
@@ -38,7 +38,7 @@
       "pos": "WR",
       "team": "CLE",
       "projPts": 12.02,
-      "actualPts": null
+      "actualPts": 16.9
     },
     {
       "slot": "WR",
@@ -46,8 +46,8 @@
       "name": "Luther Burden III",
       "pos": "WR",
       "team": "CHI",
-      "projPts": 12.58,
-      "actualPts": null
+      "projPts": 12.77,
+      "actualPts": 14.1
     },
     {
       "slot": "TE",
@@ -55,8 +55,8 @@
       "name": "Cade Otton",
       "pos": "TE",
       "team": "TB",
-      "projPts": 7.67,
-      "actualPts": null
+      "projPts": 7.59,
+      "actualPts": 21.5
     },
     {
       "slot": "FLEX",
@@ -65,7 +65,7 @@
       "pos": "WR",
       "team": "KC",
       "projPts": 10.94,
-      "actualPts": null
+      "actualPts": 3.7
     },
     {
       "slot": "D/ST",
@@ -73,8 +73,8 @@
       "name": "Broncos D/ST",
       "pos": "D/ST",
       "team": "DEN",
-      "projPts": 5.74,
-      "actualPts": null
+      "projPts": 5.73,
+      "actualPts": 3
     },
     {
       "slot": "K",
@@ -83,9 +83,9 @@
       "pos": "K",
       "team": "CLE",
       "projPts": 9.82,
-      "actualPts": null
+      "actualPts": 11
     }
   ],
-  "projTotal": 110.55,
-  "actualTotal": 0
+  "projTotal": 110.65,
+  "actualTotal": 102.8
 }
