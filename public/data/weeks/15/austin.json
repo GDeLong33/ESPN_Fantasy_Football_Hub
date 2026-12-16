@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-15T15:28:59.918Z",
+  "updatedAt": "2026-12-16T08:40:52.361Z",
   "week": 15,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
   "lineup": [
     {
       "slot": "QB",
-      "playerId": 4432762,
-      "name": "Shedeur Sanders",
+      "playerId": 4688380,
+      "name": "Cam Ward",
       "pos": "QB",
-      "team": "CLE",
-      "projPts": 16.42,
+      "team": "TEN",
+      "projPts": 18.09,
       "actualPts": null
     },
     {
@@ -60,11 +60,11 @@
     },
     {
       "slot": "FLEX",
-      "playerId": 4688813,
-      "name": "Josh Downs",
-      "pos": "WR",
-      "team": "KC",
-      "projPts": 9.74,
+      "playerId": 4870808,
+      "name": "Jeremiyah Love",
+      "pos": "RB",
+      "team": "ARI",
+      "projPts": 11.01,
       "actualPts": null
     },
     {
@@ -78,14 +78,14 @@
     },
     {
       "slot": "K",
-      "playerId": 4258620,
-      "name": "Andre Szmyt",
+      "playerId": 17372,
+      "name": "Chris Boswell",
       "pos": "K",
-      "team": "CLE",
-      "projPts": 9.45,
+      "team": "PIT",
+      "projPts": 9.94,
       "actualPts": null
     }
   ],
-  "projTotal": 114.45,
+  "projTotal": 117.88,
   "actualTotal": 0
 }
