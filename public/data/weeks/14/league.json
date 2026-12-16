@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:35:08.807Z",
+  "updatedAt": "2026-12-16T05:58:26.742Z",
   "week": 14,
   "teams": [
     {
@@ -7,7 +7,7 @@
       "name": "Doug's coin eaters",
       "owner": "Gavin D.",
       "projTotal": 126.3,
-      "actualTotal": 89.28,
+      "actualTotal": 113.08,
       "isAustin": false
     },
     {
@@ -15,7 +15,7 @@
       "name": "Any Given Sunday",
       "owner": "Clayton T.",
       "projTotal": 121.74,
-      "actualTotal": 141.34,
+      "actualTotal": 145.34,
       "isAustin": false
     },
     {
@@ -23,7 +23,7 @@
       "name": "Antonio's Team",
       "owner": "Antonio G.",
       "projTotal": 120.8,
-      "actualTotal": 143.04,
+      "actualTotal": 153.04,
       "isAustin": false
     },
     {
@@ -111,7 +111,7 @@
       "name": "Pickle Runners",
       "owner": "Patience U.",
       "projTotal": 89.32,
-      "actualTotal": 78.82,
+      "actualTotal": 88.22,
       "isAustin": false
     }
   ]
