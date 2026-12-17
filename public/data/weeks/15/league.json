@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:30:08.327Z",
+  "updatedAt": "2026-12-17T01:48:46.905Z",
   "week": 15,
   "teams": [
     {
@@ -30,7 +30,7 @@
       "teamId": 8,
       "name": "Any Given Sunday",
       "owner": "Clayton T.",
-      "projTotal": 122.25,
+      "projTotal": 120.8,
       "actualTotal": 0,
       "isAustin": false
     },
