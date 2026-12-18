@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18T05:34:42.179Z",
+  "updatedAt": "2026-12-18T12:58:05.954Z",
   "week": 15,
   "teams": [
     {
       "teamId": 10,
       "name": "Doug's coin eaters",
       "owner": "Gavin D.",
-      "projTotal": 132.03,
+      "projTotal": 132.7,
       "actualTotal": 28.2,
       "isAustin": false
     },
@@ -22,7 +22,7 @@
       "teamId": 11,
       "name": "Professional Cowgirls",
       "owner": "Jaycey M.",
-      "projTotal": 123.38,
+      "projTotal": 123.39,
       "actualTotal": 8.6,
       "isAustin": false
     },
@@ -30,7 +30,7 @@
       "teamId": 14,
       "name": "Its gonna be Maye",
       "owner": "Jaxson C.",
-      "projTotal": 123.04,
+      "projTotal": 122.93,
       "actualTotal": 13.8,
       "isAustin": false
     },
@@ -78,7 +78,7 @@
       "teamId": 6,
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
-      "projTotal": 114.99,
+      "projTotal": 114.97,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -110,7 +110,7 @@
       "teamId": 4,
       "name": "Burrow it deeper",
       "owner": "Max F.",
-      "projTotal": 105.35,
+      "projTotal": 105.22,
       "actualTotal": 21.8,
       "isAustin": false
     }
