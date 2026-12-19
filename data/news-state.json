@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-18T18:22:31.732Z",
+  "snapshotAt": "2026-12-19T02:28:54.550Z",
   "rosters": {
     "1": [
       {
@@ -7,7 +7,7 @@
         "name": "Brock Bowers",
         "pos": "TE",
         "nfl": "LV",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 100,
         "seasonPts": 158.3,
         "starter": true
@@ -88,7 +88,7 @@
         "pos": "WR",
         "nfl": "NYG",
         "status": "ACTIVE",
-        "owned": 99,
+        "owned": 98,
         "seasonPts": 185.7,
         "starter": true
       },
@@ -127,7 +127,7 @@
         "name": "Tank Dell",
         "pos": "WR",
         "nfl": "HOU",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 40,
         "seasonPts": 59.7,
         "starter": false
@@ -137,7 +137,7 @@
         "name": "Greg Dulcich",
         "pos": "TE",
         "nfl": "MIA",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 5,
         "seasonPts": 85.4,
         "starter": false
@@ -157,7 +157,7 @@
         "name": "Darnell Mooney",
         "pos": "WR",
         "nfl": "NYG",
-        "status": "QUESTIONABLE",
+        "status": "OUT",
         "owned": 1,
         "seasonPts": 49.1,
         "starter": false
@@ -169,7 +169,7 @@
         "name": "Jahmyr Gibbs",
         "pos": "RB",
         "nfl": "DET",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 100,
         "seasonPts": 352.9,
         "starter": true
@@ -391,8 +391,8 @@
         "name": "Quinshon Judkins",
         "pos": "RB",
         "nfl": "CLE",
-        "status": "QUESTIONABLE",
-        "owned": 91,
+        "status": "OUT",
+        "owned": 90,
         "seasonPts": 127.2,
         "starter": false
       },
@@ -462,7 +462,7 @@
         "pos": "RB",
         "nfl": "TB",
         "status": "ACTIVE",
-        "owned": 67,
+        "owned": 68,
         "seasonPts": 24.3,
         "starter": true
       },
@@ -472,7 +472,7 @@
         "pos": "QB",
         "nfl": "IND",
         "status": "ACTIVE",
-        "owned": 50,
+        "owned": 51,
         "seasonPts": 44.8,
         "starter": true
       },
@@ -514,7 +514,7 @@
         "pos": "RB",
         "nfl": "TB",
         "status": "OUT",
-        "owned": 97,
+        "owned": 96,
         "seasonPts": 238.4,
         "starter": false
       },
@@ -564,7 +564,7 @@
         "pos": "TE",
         "nfl": "CAR",
         "status": "DOUBTFUL",
-        "owned": 20,
+        "owned": 19,
         "seasonPts": 103,
         "starter": false
       },
@@ -594,7 +594,7 @@
         "pos": "RB",
         "nfl": "SEA",
         "status": "ACTIVE",
-        "owned": 29,
+        "owned": 30,
         "seasonPts": 93.2,
         "starter": false
       },
@@ -614,7 +614,7 @@
         "pos": "TE",
         "nfl": "CAR",
         "status": "ACTIVE",
-        "owned": 15,
+        "owned": 17,
         "seasonPts": 103.7,
         "starter": true
       },
@@ -624,7 +624,7 @@
         "pos": "RB",
         "nfl": "TB",
         "status": "ACTIVE",
-        "owned": 7,
+        "owned": 8,
         "seasonPts": 7.7,
         "starter": true
       },
@@ -695,7 +695,7 @@
         "name": "Kyle Pitts Sr.",
         "pos": "TE",
         "nfl": "ATL",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 72,
         "seasonPts": 97.1,
         "starter": false
@@ -756,7 +756,7 @@
         "pos": "D/ST",
         "nfl": "JAX",
         "status": null,
-        "owned": 66,
+        "owned": 65,
         "seasonPts": 88,
         "starter": true
       },
@@ -878,7 +878,7 @@
         "pos": "RB",
         "nfl": "CLE",
         "status": "ACTIVE",
-        "owned": 49,
+        "owned": 50,
         "seasonPts": 71.4,
         "starter": false
       },
@@ -898,7 +898,7 @@
         "pos": "QB",
         "nfl": "BAL",
         "status": "INJURY_RESERVE",
-        "owned": 68,
+        "owned": 67,
         "seasonPts": 79.1,
         "starter": false
       },
@@ -937,7 +937,7 @@
         "name": "Bhayshul Tuten",
         "pos": "RB",
         "nfl": "JAX",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 94,
         "seasonPts": 169.7,
         "starter": true
@@ -1009,8 +1009,8 @@
         "name": "Harold Fannin Jr.",
         "pos": "TE",
         "nfl": "CLE",
-        "status": "QUESTIONABLE",
-        "owned": 93,
+        "status": "ACTIVE",
+        "owned": 94,
         "seasonPts": 156.9,
         "starter": true
       },
@@ -1120,7 +1120,7 @@
         "pos": "K",
         "nfl": "WSH",
         "status": "ACTIVE",
-        "owned": 44,
+        "owned": 45,
         "seasonPts": 126,
         "starter": false
       },
@@ -1129,8 +1129,8 @@
         "name": "Isiah Pacheco",
         "pos": "RB",
         "nfl": "DET",
-        "status": "QUESTIONABLE",
-        "owned": 24,
+        "status": "OUT",
+        "owned": 23,
         "seasonPts": 8.7,
         "starter": false
       },
@@ -1444,7 +1444,7 @@
         "pos": "WR",
         "nfl": "JAX",
         "status": "ACTIVE",
-        "owned": 82,
+        "owned": 81,
         "seasonPts": 147.6,
         "starter": false
       },
@@ -1586,7 +1586,7 @@
         "pos": "QB",
         "nfl": "GB",
         "status": "ACTIVE",
-        "owned": 92,
+        "owned": 93,
         "seasonPts": 257.5,
         "starter": true
       },
@@ -1657,7 +1657,7 @@
         "name": "Josh Jacobs",
         "pos": "RB",
         "nfl": "GB",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 93,
         "seasonPts": 72.6,
         "starter": true
@@ -1667,7 +1667,7 @@
         "name": "Zay Flowers",
         "pos": "WR",
         "nfl": "BAL",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 98,
         "seasonPts": 196.1,
         "starter": true
@@ -1820,7 +1820,7 @@
         "pos": "TE",
         "nfl": "GB",
         "status": "INJURY_RESERVE",
-        "owned": 60,
+        "owned": 59,
         "seasonPts": 109.1,
         "starter": false
       },
@@ -1842,7 +1842,7 @@
         "status": "ACTIVE",
         "owned": 41,
         "seasonPts": 95.9,
-        "starter": true
+        "starter": false
       },
       {
         "id": 4432577,
@@ -1902,7 +1902,7 @@
         "status": "ACTIVE",
         "owned": 7,
         "seasonPts": 55.8,
-        "starter": false
+        "starter": true
       },
       {
         "id": 4600981,
@@ -1922,7 +1922,7 @@
         "status": "ACTIVE",
         "owned": 91,
         "seasonPts": 121.8,
-        "starter": true
+        "starter": false
       },
       {
         "id": 4430807,
@@ -1960,9 +1960,9 @@
         "pos": "RB",
         "nfl": "CLE",
         "status": "ACTIVE",
-        "owned": 26,
+        "owned": 29,
         "seasonPts": 46.7,
-        "starter": false
+        "starter": true
       }
     ],
     "14": [
@@ -1992,7 +1992,7 @@
         "pos": "QB",
         "nfl": "NE",
         "status": "OUT",
-        "owned": 60,
+        "owned": 59,
         "seasonPts": 182.2,
         "starter": false
       },
@@ -2031,7 +2031,7 @@
         "name": "Alvin Kamara",
         "pos": "RB",
         "nfl": "NO",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 37,
         "seasonPts": 102.6,
         "starter": false
@@ -2042,7 +2042,7 @@
         "pos": "D/ST",
         "nfl": "SEA",
         "status": null,
-        "owned": 96,
+        "owned": 97,
         "seasonPts": 122,
         "starter": true
       },
@@ -2216,7 +2216,7 @@
         "status": "ACTIVE",
         "owned": 92,
         "seasonPts": 109.3,
-        "starter": true
+        "starter": false
       },
       {
         "id": -16012,
@@ -2246,7 +2246,7 @@
         "status": "ACTIVE",
         "owned": 26,
         "seasonPts": 71.2,
-        "starter": false
+        "starter": true
       },
       {
         "id": 4711533,
@@ -2376,7 +2376,8 @@
     "recap:2026:14",
     "injury:4360310:OUT:15",
     "injury:4596448:OUT:15",
-    "rumor:15:11:0"
+    "rumor:15:11:0",
+    "injury:4685702:OUT:15"
   ],
   "pending": []
 }
