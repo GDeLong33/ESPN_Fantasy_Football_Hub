@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-20T17:54:13.892Z",
+  "snapshotAt": "2026-12-21T02:27:15.440Z",
   "rosters": {
     "1": [
       {
@@ -9,7 +9,7 @@
         "nfl": "LV",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 158.3,
+        "seasonPts": 178.3,
         "starter": true
       },
       {
@@ -19,7 +19,7 @@
         "nfl": "DAL",
         "status": "ACTIVE",
         "owned": 99,
-        "seasonPts": 232.3,
+        "seasonPts": 242.1,
         "starter": true
       },
       {
@@ -39,7 +39,7 @@
         "nfl": "DEN",
         "status": "ACTIVE",
         "owned": 72,
-        "seasonPts": 100.1,
+        "seasonPts": 111.8,
         "starter": true
       },
       {
@@ -49,7 +49,7 @@
         "nfl": "CAR",
         "status": "ACTIVE",
         "owned": 83,
-        "seasonPts": 142.2,
+        "seasonPts": 147,
         "starter": true
       },
       {
@@ -59,7 +59,7 @@
         "nfl": "HOU",
         "status": "ACTIVE",
         "owned": 90,
-        "seasonPts": 140,
+        "seasonPts": 146,
         "starter": true
       },
       {
@@ -68,8 +68,8 @@
         "pos": "TE",
         "nfl": "LV",
         "status": "ACTIVE",
-        "owned": 20,
-        "seasonPts": 111,
+        "owned": 19,
+        "seasonPts": 114.8,
         "starter": false
       },
       {
@@ -89,7 +89,7 @@
         "nfl": "NYG",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 185.7,
+        "seasonPts": 207.1,
         "starter": true
       },
       {
@@ -99,7 +99,7 @@
         "nfl": "NYJ",
         "status": null,
         "owned": 33,
-        "seasonPts": 69,
+        "seasonPts": 79,
         "starter": true
       },
       {
@@ -109,7 +109,7 @@
         "nfl": "DEN",
         "status": "ACTIVE",
         "owned": 94,
-        "seasonPts": 140.2,
+        "seasonPts": 158.4,
         "starter": true
       },
       {
@@ -119,7 +119,7 @@
         "nfl": "JAX",
         "status": "ACTIVE",
         "owned": 30,
-        "seasonPts": 85,
+        "seasonPts": 86.5,
         "starter": false
       },
       {
@@ -129,7 +129,7 @@
         "nfl": "HOU",
         "status": "ACTIVE",
         "owned": 39,
-        "seasonPts": 59.7,
+        "seasonPts": 71.5,
         "starter": false
       },
       {
@@ -139,7 +139,7 @@
         "nfl": "MIA",
         "status": "ACTIVE",
         "owned": 5,
-        "seasonPts": 85.4,
+        "seasonPts": 90.6,
         "starter": false
       },
       {
@@ -149,7 +149,7 @@
         "nfl": "TB",
         "status": "ACTIVE",
         "owned": 40,
-        "seasonPts": 132.5,
+        "seasonPts": 136.4,
         "starter": false
       },
       {
@@ -171,7 +171,7 @@
         "nfl": "DET",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 352.9,
+        "seasonPts": 366,
         "starter": true
       },
       {
@@ -181,7 +181,7 @@
         "nfl": "NYJ",
         "status": "ACTIVE",
         "owned": 96,
-        "seasonPts": 157.2,
+        "seasonPts": 174.9,
         "starter": true
       },
       {
@@ -191,7 +191,7 @@
         "nfl": "NO",
         "status": "ACTIVE",
         "owned": 99,
-        "seasonPts": 216,
+        "seasonPts": 235.4,
         "starter": true
       },
       {
@@ -211,7 +211,7 @@
         "nfl": "IND",
         "status": "ACTIVE",
         "owned": 92,
-        "seasonPts": 108.4,
+        "seasonPts": 120.9,
         "starter": true
       },
       {
@@ -231,7 +231,7 @@
         "nfl": "PIT",
         "status": "ACTIVE",
         "owned": 94,
-        "seasonPts": 181.5,
+        "seasonPts": 186.4,
         "starter": true
       },
       {
@@ -241,7 +241,7 @@
         "nfl": "JAX",
         "status": "ACTIVE",
         "owned": 22,
-        "seasonPts": 31.2,
+        "seasonPts": 32.8,
         "starter": false
       },
       {
@@ -271,7 +271,7 @@
         "nfl": "CLE",
         "status": null,
         "owned": 63,
-        "seasonPts": 85,
+        "seasonPts": 90,
         "starter": true
       },
       {
@@ -300,8 +300,8 @@
         "pos": "K",
         "nfl": "GB",
         "status": "ACTIVE",
-        "owned": 12,
-        "seasonPts": 105,
+        "owned": 13,
+        "seasonPts": 109,
         "starter": true
       },
       {
@@ -321,7 +321,7 @@
         "nfl": "WSH",
         "status": "ACTIVE",
         "owned": 15,
-        "seasonPts": 57.6,
+        "seasonPts": 60.1,
         "starter": true
       }
     ],
@@ -343,7 +343,7 @@
         "nfl": "DEN",
         "status": "ACTIVE",
         "owned": 79,
-        "seasonPts": 121.7,
+        "seasonPts": 132.1,
         "starter": true
       },
       {
@@ -353,7 +353,7 @@
         "nfl": "DET",
         "status": "ACTIVE",
         "owned": 95,
-        "seasonPts": 130.4,
+        "seasonPts": 133.1,
         "starter": true
       },
       {
@@ -363,7 +363,7 @@
         "nfl": "DAL",
         "status": "ACTIVE",
         "owned": 83,
-        "seasonPts": 115,
+        "seasonPts": 121,
         "starter": false
       },
       {
@@ -373,7 +373,7 @@
         "nfl": "MIN",
         "status": null,
         "owned": 90,
-        "seasonPts": 142,
+        "seasonPts": 148,
         "starter": false
       },
       {
@@ -383,7 +383,7 @@
         "nfl": "CAR",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 204.3,
+        "seasonPts": 238.4,
         "starter": true
       },
       {
@@ -403,7 +403,7 @@
         "nfl": "NO",
         "status": "ACTIVE",
         "owned": 45,
-        "seasonPts": 50.2,
+        "seasonPts": 58,
         "starter": false
       },
       {
@@ -413,7 +413,7 @@
         "nfl": "WSH",
         "status": "ACTIVE",
         "owned": 23,
-        "seasonPts": 101,
+        "seasonPts": 115.6,
         "starter": true
       },
       {
@@ -423,7 +423,7 @@
         "nfl": "DET",
         "status": null,
         "owned": 44,
-        "seasonPts": 71,
+        "seasonPts": 80,
         "starter": true
       },
       {
@@ -433,7 +433,7 @@
         "nfl": "LV",
         "status": "ACTIVE",
         "owned": 37,
-        "seasonPts": 61.3,
+        "seasonPts": 89.3,
         "starter": false
       },
       {
@@ -443,7 +443,7 @@
         "nfl": "BAL",
         "status": "ACTIVE",
         "owned": 41,
-        "seasonPts": 114.9,
+        "seasonPts": 127.9,
         "starter": false
       },
       {
@@ -463,7 +463,7 @@
         "nfl": "TB",
         "status": "ACTIVE",
         "owned": 71,
-        "seasonPts": 24.3,
+        "seasonPts": 45.6,
         "starter": true
       },
       {
@@ -472,8 +472,8 @@
         "pos": "QB",
         "nfl": "IND",
         "status": "ACTIVE",
-        "owned": 54,
-        "seasonPts": 44.8,
+        "owned": 55,
+        "seasonPts": 61.2,
         "starter": true
       },
       {
@@ -483,7 +483,7 @@
         "nfl": "TB",
         "status": "ACTIVE",
         "owned": 18,
-        "seasonPts": 95.2,
+        "seasonPts": 99.1,
         "starter": false
       }
     ],
@@ -495,7 +495,7 @@
         "nfl": "BAL",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 198.6,
+        "seasonPts": 212,
         "starter": true
       },
       {
@@ -525,7 +525,7 @@
         "nfl": "CIN",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 296.3,
+        "seasonPts": 312.4,
         "starter": true
       },
       {
@@ -543,7 +543,7 @@
         "name": "T.J. Hockenson",
         "pos": "TE",
         "nfl": "MIN",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 92,
         "seasonPts": 136.2,
         "starter": true
@@ -605,7 +605,7 @@
         "nfl": "HOU",
         "status": "ACTIVE",
         "owned": 53,
-        "seasonPts": 71.4,
+        "seasonPts": 87.2,
         "starter": false
       },
       {
@@ -614,8 +614,8 @@
         "pos": "TE",
         "nfl": "CAR",
         "status": "ACTIVE",
-        "owned": 22,
-        "seasonPts": 103.7,
+        "owned": 23,
+        "seasonPts": 120.7,
         "starter": true
       },
       {
@@ -625,7 +625,7 @@
         "nfl": "TB",
         "status": "ACTIVE",
         "owned": 9,
-        "seasonPts": 7.7,
+        "seasonPts": 15.9,
         "starter": true
       },
       {
@@ -637,6 +637,16 @@
         "owned": 25,
         "seasonPts": 24.6,
         "starter": false
+      },
+      {
+        "id": 4361432,
+        "name": "Romeo Doubs",
+        "pos": "WR",
+        "nfl": "NE",
+        "status": "ACTIVE",
+        "owned": 37,
+        "seasonPts": 71.4,
+        "starter": false
       }
     ],
     "5": [
@@ -647,7 +657,7 @@
         "nfl": "MIN",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 196.9,
+        "seasonPts": 201,
         "starter": true
       },
       {
@@ -655,9 +665,9 @@
         "name": "Chase Brown",
         "pos": "RB",
         "nfl": "CIN",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 97,
-        "seasonPts": 173.6,
+        "seasonPts": 184.7,
         "starter": true
       },
       {
@@ -667,7 +677,7 @@
         "nfl": "NYJ",
         "status": "ACTIVE",
         "owned": 93,
-        "seasonPts": 98.9,
+        "seasonPts": 104.8,
         "starter": true
       },
       {
@@ -677,7 +687,7 @@
         "nfl": "DET",
         "status": "ACTIVE",
         "owned": 93,
-        "seasonPts": 182.9,
+        "seasonPts": 191.5,
         "starter": true
       },
       {
@@ -687,7 +697,7 @@
         "nfl": "LAR",
         "status": "ACTIVE",
         "owned": 71,
-        "seasonPts": 181.5,
+        "seasonPts": 196.5,
         "starter": false
       },
       {
@@ -697,7 +707,7 @@
         "nfl": "ATL",
         "status": "ACTIVE",
         "owned": 71,
-        "seasonPts": 97.1,
+        "seasonPts": 114.8,
         "starter": false
       },
       {
@@ -727,7 +737,7 @@
         "nfl": "WSH",
         "status": "ACTIVE",
         "owned": 87,
-        "seasonPts": 147.5,
+        "seasonPts": 159.9,
         "starter": true
       },
       {
@@ -737,7 +747,7 @@
         "nfl": "DET",
         "status": "ACTIVE",
         "owned": 92,
-        "seasonPts": 245.1,
+        "seasonPts": 249.7,
         "starter": true
       },
       {
@@ -747,7 +757,7 @@
         "nfl": "DET",
         "status": "ACTIVE",
         "owned": 73,
-        "seasonPts": 118,
+        "seasonPts": 122,
         "starter": true
       },
       {
@@ -756,8 +766,8 @@
         "pos": "D/ST",
         "nfl": "JAX",
         "status": null,
-        "owned": 65,
-        "seasonPts": 88,
+        "owned": 64,
+        "seasonPts": 101,
         "starter": false
       },
       {
@@ -767,7 +777,7 @@
         "nfl": "HOU",
         "status": "ACTIVE",
         "owned": 26,
-        "seasonPts": 100.8,
+        "seasonPts": 109.4,
         "starter": false
       },
       {
@@ -787,7 +797,7 @@
         "nfl": "TB",
         "status": null,
         "owned": 70,
-        "seasonPts": 108,
+        "seasonPts": 113,
         "starter": true
       },
       {
@@ -819,7 +829,7 @@
         "nfl": "CIN",
         "status": "ACTIVE",
         "owned": 99,
-        "seasonPts": 191.3,
+        "seasonPts": 212.9,
         "starter": true
       },
       {
@@ -839,7 +849,7 @@
         "nfl": "WSH",
         "status": "ACTIVE",
         "owned": 78,
-        "seasonPts": 102.6,
+        "seasonPts": 104,
         "starter": false
       },
       {
@@ -849,7 +859,7 @@
         "nfl": "CLE",
         "status": "ACTIVE",
         "owned": 65,
-        "seasonPts": 111.4,
+        "seasonPts": 114,
         "starter": false
       },
       {
@@ -859,7 +869,7 @@
         "nfl": "NYJ",
         "status": "ACTIVE",
         "owned": 64,
-        "seasonPts": 136.7,
+        "seasonPts": 157.3,
         "starter": false
       },
       {
@@ -879,7 +889,7 @@
         "nfl": "CLE",
         "status": "ACTIVE",
         "owned": 50,
-        "seasonPts": 71.4,
+        "seasonPts": 79.6,
         "starter": false
       },
       {
@@ -907,7 +917,7 @@
         "name": "Drake London",
         "pos": "WR",
         "nfl": "ATL",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 99,
         "seasonPts": 204.7,
         "starter": true
@@ -919,7 +929,7 @@
         "nfl": "TEN",
         "status": "ACTIVE",
         "owned": 96,
-        "seasonPts": 202.1,
+        "seasonPts": 219.9,
         "starter": true
       },
       {
@@ -929,7 +939,7 @@
         "nfl": "HOU",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 166.8,
+        "seasonPts": 175.5,
         "starter": true
       },
       {
@@ -939,7 +949,7 @@
         "nfl": "JAX",
         "status": "ACTIVE",
         "owned": 94,
-        "seasonPts": 169.7,
+        "seasonPts": 183.6,
         "starter": true
       },
       {
@@ -949,7 +959,7 @@
         "nfl": "DEN",
         "status": "ACTIVE",
         "owned": 13,
-        "seasonPts": 106,
+        "seasonPts": 115,
         "starter": true
       },
       {
@@ -959,7 +969,7 @@
         "nfl": "PIT",
         "status": "ACTIVE",
         "owned": 41,
-        "seasonPts": 122.6,
+        "seasonPts": 132,
         "starter": true
       },
       {
@@ -1001,7 +1011,7 @@
         "nfl": "NO",
         "status": "ACTIVE",
         "owned": 88,
-        "seasonPts": 85.1,
+        "seasonPts": 99.5,
         "starter": true
       },
       {
@@ -1011,7 +1021,7 @@
         "nfl": "CLE",
         "status": "ACTIVE",
         "owned": 94,
-        "seasonPts": 156.9,
+        "seasonPts": 175.3,
         "starter": true
       },
       {
@@ -1021,7 +1031,7 @@
         "nfl": "DAL",
         "status": "ACTIVE",
         "owned": 94,
-        "seasonPts": 271.1,
+        "seasonPts": 299.2,
         "starter": true
       },
       {
@@ -1031,7 +1041,7 @@
         "nfl": "PIT",
         "status": null,
         "owned": 87,
-        "seasonPts": 111,
+        "seasonPts": 121,
         "starter": true
       },
       {
@@ -1041,7 +1051,7 @@
         "nfl": "NYJ",
         "status": "ACTIVE",
         "owned": 16,
-        "seasonPts": 182.8,
+        "seasonPts": 195.2,
         "starter": false
       },
       {
@@ -1071,7 +1081,7 @@
         "nfl": "LV",
         "status": "ACTIVE",
         "owned": 22,
-        "seasonPts": 128,
+        "seasonPts": 142,
         "starter": true
       },
       {
@@ -1081,7 +1091,7 @@
         "nfl": "GB",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 231.8,
+        "seasonPts": 240.2,
         "starter": true
       },
       {
@@ -1091,7 +1101,7 @@
         "nfl": "WSH",
         "status": null,
         "owned": 28,
-        "seasonPts": 72,
+        "seasonPts": 81,
         "starter": false
       },
       {
@@ -1120,8 +1130,8 @@
         "pos": "K",
         "nfl": "WSH",
         "status": "ACTIVE",
-        "owned": 47,
-        "seasonPts": 126,
+        "owned": 48,
+        "seasonPts": 128,
         "starter": false
       },
       {
@@ -1141,7 +1151,7 @@
         "nfl": "NYG",
         "status": "ACTIVE",
         "owned": 33,
-        "seasonPts": 95.9,
+        "seasonPts": 97.4,
         "starter": false
       }
     ],
@@ -1163,7 +1173,7 @@
         "nfl": "CLE",
         "status": "ACTIVE",
         "owned": 80,
-        "seasonPts": 145.7,
+        "seasonPts": 151.3,
         "starter": true
       },
       {
@@ -1183,7 +1193,7 @@
         "nfl": "DEN",
         "status": null,
         "owned": 90,
-        "seasonPts": 89,
+        "seasonPts": 94,
         "starter": true
       },
       {
@@ -1223,7 +1233,7 @@
         "nfl": "NO",
         "status": "ACTIVE",
         "owned": 24,
-        "seasonPts": 98,
+        "seasonPts": 109.5,
         "starter": false
       },
       {
@@ -1253,7 +1263,7 @@
         "nfl": "DAL",
         "status": "ACTIVE",
         "owned": 19,
-        "seasonPts": 112.3,
+        "seasonPts": 120.5,
         "starter": false
       },
       {
@@ -1263,7 +1273,7 @@
         "nfl": "NYJ",
         "status": "ACTIVE",
         "owned": 4,
-        "seasonPts": 74.6,
+        "seasonPts": 88.3,
         "starter": false
       },
       {
@@ -1273,7 +1283,7 @@
         "nfl": "CLE",
         "status": "ACTIVE",
         "owned": 11,
-        "seasonPts": 117,
+        "seasonPts": 124,
         "starter": true
       },
       {
@@ -1283,7 +1293,7 @@
         "nfl": "TEN",
         "status": "ACTIVE",
         "owned": 62,
-        "seasonPts": 213.9,
+        "seasonPts": 232.7,
         "starter": true
       },
       {
@@ -1293,7 +1303,7 @@
         "nfl": "TB",
         "status": "ACTIVE",
         "owned": 51,
-        "seasonPts": 88.2,
+        "seasonPts": 93.4,
         "starter": true
       },
       {
@@ -1303,7 +1313,7 @@
         "nfl": "CLE",
         "status": "ACTIVE",
         "owned": 30,
-        "seasonPts": 60.3,
+        "seasonPts": 64.8,
         "starter": false
       }
     ],
@@ -1344,8 +1354,8 @@
         "pos": "RB",
         "nfl": "LAR",
         "status": "ACTIVE",
-        "owned": 93,
-        "seasonPts": 169.1,
+        "owned": 94,
+        "seasonPts": 192.5,
         "starter": true
       },
       {
@@ -1355,7 +1365,7 @@
         "nfl": "CAR",
         "status": "ACTIVE",
         "owned": 76,
-        "seasonPts": 239.2,
+        "seasonPts": 269.7,
         "starter": false
       },
       {
@@ -1365,7 +1375,7 @@
         "nfl": "DAL",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 188.6,
+        "seasonPts": 202.6,
         "starter": true
       },
       {
@@ -1375,7 +1385,7 @@
         "nfl": "IND",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 229,
+        "seasonPts": 238.6,
         "starter": true
       },
       {
@@ -1385,7 +1395,7 @@
         "nfl": "MIA",
         "status": "ACTIVE",
         "owned": 41,
-        "seasonPts": 107,
+        "seasonPts": 110.6,
         "starter": false
       },
       {
@@ -1395,7 +1405,7 @@
         "nfl": "WSH",
         "status": "ACTIVE",
         "owned": 59,
-        "seasonPts": 76.1,
+        "seasonPts": 78,
         "starter": true
       },
       {
@@ -1415,7 +1425,7 @@
         "nfl": "LAR",
         "status": null,
         "owned": 61,
-        "seasonPts": 80,
+        "seasonPts": 87,
         "starter": false
       },
       {
@@ -1425,7 +1435,7 @@
         "nfl": "IND",
         "status": "ACTIVE",
         "owned": 5,
-        "seasonPts": 48.2,
+        "seasonPts": 59.7,
         "starter": false
       },
       {
@@ -1455,7 +1465,7 @@
         "nfl": "IND",
         "status": "ACTIVE",
         "owned": 73,
-        "seasonPts": 134,
+        "seasonPts": 136,
         "starter": true
       },
       {
@@ -1465,7 +1475,7 @@
         "nfl": "ARI",
         "status": "ACTIVE",
         "owned": 13,
-        "seasonPts": 38.9,
+        "seasonPts": 58.3,
         "starter": false
       },
       {
@@ -1475,7 +1485,7 @@
         "nfl": "BAL",
         "status": null,
         "owned": 38,
-        "seasonPts": 65,
+        "seasonPts": 75,
         "starter": true
       }
     ],
@@ -1487,7 +1497,7 @@
         "nfl": "ARI",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 218.4,
+        "seasonPts": 231.5,
         "starter": true
       },
       {
@@ -1527,7 +1537,7 @@
         "nfl": "DEN",
         "status": "ACTIVE",
         "owned": 71,
-        "seasonPts": 183.3,
+        "seasonPts": 204.4,
         "starter": false
       },
       {
@@ -1537,7 +1547,7 @@
         "nfl": "CAR",
         "status": "ACTIVE",
         "owned": 99,
-        "seasonPts": 303.5,
+        "seasonPts": 329.5,
         "starter": true
       },
       {
@@ -1547,7 +1557,7 @@
         "nfl": "GB",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 237.2,
+        "seasonPts": 254.8,
         "starter": true
       },
       {
@@ -1587,7 +1597,7 @@
         "nfl": "GB",
         "status": "ACTIVE",
         "owned": 93,
-        "seasonPts": 257.5,
+        "seasonPts": 284.8,
         "starter": true
       },
       {
@@ -1597,7 +1607,7 @@
         "nfl": "HOU",
         "status": null,
         "owned": 71,
-        "seasonPts": 71,
+        "seasonPts": 77,
         "starter": true
       },
       {
@@ -1627,7 +1637,7 @@
         "nfl": "LV",
         "status": "ACTIVE",
         "owned": 12,
-        "seasonPts": 53.2,
+        "seasonPts": 59.6,
         "starter": false
       },
       {
@@ -1649,7 +1659,7 @@
         "nfl": "DET",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 257,
+        "seasonPts": 263.4,
         "starter": true
       },
       {
@@ -1657,9 +1667,9 @@
         "name": "Josh Jacobs",
         "pos": "RB",
         "nfl": "GB",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 93,
-        "seasonPts": 72.6,
+        "seasonPts": 90.1,
         "starter": true
       },
       {
@@ -1669,7 +1679,7 @@
         "nfl": "BAL",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 196.1,
+        "seasonPts": 206.5,
         "starter": true
       },
       {
@@ -1679,7 +1689,7 @@
         "nfl": "NYG",
         "status": "ACTIVE",
         "owned": 90,
-        "seasonPts": 116.9,
+        "seasonPts": 136.1,
         "starter": true
       },
       {
@@ -1689,7 +1699,7 @@
         "nfl": "JAX",
         "status": "ACTIVE",
         "owned": 96,
-        "seasonPts": 156.1,
+        "seasonPts": 164.4,
         "starter": true
       },
       {
@@ -1699,7 +1709,7 @@
         "nfl": "NYG",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 203.3,
+        "seasonPts": 207.3,
         "starter": true
       },
       {
@@ -1709,7 +1719,7 @@
         "nfl": "HOU",
         "status": "ACTIVE",
         "owned": 63,
-        "seasonPts": 103.6,
+        "seasonPts": 108.2,
         "starter": false
       },
       {
@@ -1719,7 +1729,7 @@
         "nfl": "MIN",
         "status": "ACTIVE",
         "owned": 63,
-        "seasonPts": 73.5,
+        "seasonPts": 74.7,
         "starter": false
       },
       {
@@ -1739,7 +1749,7 @@
         "nfl": "LV",
         "status": "ACTIVE",
         "owned": 37,
-        "seasonPts": 141.3,
+        "seasonPts": 150.8,
         "starter": false
       },
       {
@@ -1758,8 +1768,8 @@
         "pos": "K",
         "nfl": "NYJ",
         "status": "ACTIVE",
-        "owned": 70,
-        "seasonPts": 140,
+        "owned": 71,
+        "seasonPts": 149,
         "starter": true
       },
       {
@@ -1769,7 +1779,7 @@
         "nfl": "NYG",
         "status": null,
         "owned": 15,
-        "seasonPts": 64,
+        "seasonPts": 77,
         "starter": true
       },
       {
@@ -1799,7 +1809,7 @@
         "nfl": "TEN",
         "status": "ACTIVE",
         "owned": 4,
-        "seasonPts": 106,
+        "seasonPts": 114,
         "starter": false
       }
     ],
@@ -1811,7 +1821,7 @@
         "nfl": "DAL",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 293.5,
+        "seasonPts": 297.6,
         "starter": true
       },
       {
@@ -1831,7 +1841,7 @@
         "nfl": "WSH",
         "status": "ACTIVE",
         "owned": 39,
-        "seasonPts": 82,
+        "seasonPts": 87.4,
         "starter": false
       },
       {
@@ -1841,7 +1851,7 @@
         "nfl": "JAX",
         "status": "ACTIVE",
         "owned": 40,
-        "seasonPts": 95.9,
+        "seasonPts": 99.9,
         "starter": false
       },
       {
@@ -1851,7 +1861,7 @@
         "nfl": "HOU",
         "status": "ACTIVE",
         "owned": 87,
-        "seasonPts": 254.6,
+        "seasonPts": 263.5,
         "starter": true
       },
       {
@@ -1861,7 +1871,7 @@
         "nfl": "GB",
         "status": null,
         "owned": 51,
-        "seasonPts": 83,
+        "seasonPts": 93,
         "starter": true
       },
       {
@@ -1871,7 +1881,7 @@
         "nfl": "CIN",
         "status": "ACTIVE",
         "owned": 25,
-        "seasonPts": 123,
+        "seasonPts": 133,
         "starter": true
       },
       {
@@ -1881,7 +1891,7 @@
         "nfl": "CIN",
         "status": null,
         "owned": 31,
-        "seasonPts": 82,
+        "seasonPts": 74,
         "starter": false
       },
       {
@@ -1891,7 +1901,7 @@
         "nfl": "TB",
         "status": "ACTIVE",
         "owned": 29,
-        "seasonPts": 115,
+        "seasonPts": 125,
         "starter": false
       },
       {
@@ -1901,7 +1911,7 @@
         "nfl": "LAR",
         "status": "ACTIVE",
         "owned": 7,
-        "seasonPts": 55.8,
+        "seasonPts": 70.9,
         "starter": true
       },
       {
@@ -1911,7 +1921,7 @@
         "nfl": "DEN",
         "status": "ACTIVE",
         "owned": 61,
-        "seasonPts": 111.3,
+        "seasonPts": 132.7,
         "starter": true
       },
       {
@@ -1921,7 +1931,7 @@
         "nfl": "TB",
         "status": "ACTIVE",
         "owned": 91,
-        "seasonPts": 121.8,
+        "seasonPts": 125.9,
         "starter": false
       },
       {
@@ -1929,9 +1939,9 @@
         "name": "Bijan Robinson",
         "pos": "RB",
         "nfl": "ATL",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 100,
-        "seasonPts": 253.6,
+        "seasonPts": 265.1,
         "starter": true
       },
       {
@@ -1941,7 +1951,7 @@
         "nfl": "ARI",
         "status": "ACTIVE",
         "owned": 66,
-        "seasonPts": 132.8,
+        "seasonPts": 139.2,
         "starter": true
       },
       {
@@ -1961,7 +1971,7 @@
         "nfl": "CLE",
         "status": "ACTIVE",
         "owned": 37,
-        "seasonPts": 46.7,
+        "seasonPts": 58.9,
         "starter": true
       }
     ],
@@ -1973,7 +1983,7 @@
         "nfl": "CIN",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 248.6,
+        "seasonPts": 275.7,
         "starter": true
       },
       {
@@ -1983,7 +1993,7 @@
         "nfl": "LAR",
         "status": "ACTIVE",
         "owned": 96,
-        "seasonPts": 186.8,
+        "seasonPts": 200.7,
         "starter": true
       },
       {
@@ -2013,7 +2023,7 @@
         "nfl": "MIN",
         "status": "ACTIVE",
         "owned": 64,
-        "seasonPts": 70,
+        "seasonPts": 81.7,
         "starter": false
       },
       {
@@ -2023,7 +2033,7 @@
         "nfl": "MIN",
         "status": "ACTIVE",
         "owned": 84,
-        "seasonPts": 147.2,
+        "seasonPts": 148.8,
         "starter": true
       },
       {
@@ -2033,7 +2043,7 @@
         "nfl": "NO",
         "status": "ACTIVE",
         "owned": 36,
-        "seasonPts": 102.6,
+        "seasonPts": 104.5,
         "starter": false
       },
       {
@@ -2053,7 +2063,7 @@
         "nfl": "NYJ",
         "status": "ACTIVE",
         "owned": 38,
-        "seasonPts": 85,
+        "seasonPts": 91.9,
         "starter": true
       },
       {
@@ -2063,7 +2073,7 @@
         "nfl": "MIN",
         "status": "ACTIVE",
         "owned": 86,
-        "seasonPts": 127,
+        "seasonPts": 128,
         "starter": true
       },
       {
@@ -2093,7 +2103,7 @@
         "nfl": "WSH",
         "status": "ACTIVE",
         "owned": 92,
-        "seasonPts": 175.2,
+        "seasonPts": 189,
         "starter": true
       },
       {
@@ -2103,7 +2113,7 @@
         "nfl": "PIT",
         "status": "ACTIVE",
         "owned": 25,
-        "seasonPts": 91.5,
+        "seasonPts": 102.1,
         "starter": false
       },
       {
@@ -2123,7 +2133,7 @@
         "nfl": "NO",
         "status": "ACTIVE",
         "owned": 13,
-        "seasonPts": 38.2,
+        "seasonPts": 59.5,
         "starter": false
       }
     ],
@@ -2135,7 +2145,7 @@
         "nfl": "LV",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 203.9,
+        "seasonPts": 226.4,
         "starter": true
       },
       {
@@ -2163,9 +2173,9 @@
         "name": "Carnell Tate",
         "pos": "WR",
         "nfl": "TEN",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 94,
-        "seasonPts": 167.1,
+        "seasonPts": 172.2,
         "starter": true
       },
       {
@@ -2175,7 +2185,7 @@
         "nfl": "PIT",
         "status": "ACTIVE",
         "owned": 84,
-        "seasonPts": 129.1,
+        "seasonPts": 141.8,
         "starter": true
       },
       {
@@ -2195,7 +2205,7 @@
         "nfl": "JAX",
         "status": "ACTIVE",
         "owned": 93,
-        "seasonPts": 138,
+        "seasonPts": 150,
         "starter": true
       },
       {
@@ -2205,7 +2215,7 @@
         "nfl": "MIN",
         "status": "ACTIVE",
         "owned": 65,
-        "seasonPts": 230.5,
+        "seasonPts": 236.7,
         "starter": false
       },
       {
@@ -2235,7 +2245,7 @@
         "nfl": "DEN",
         "status": "ACTIVE",
         "owned": 52,
-        "seasonPts": 70.5,
+        "seasonPts": 74.1,
         "starter": false
       },
       {
@@ -2245,7 +2255,7 @@
         "nfl": "LAR",
         "status": "ACTIVE",
         "owned": 27,
-        "seasonPts": 71.2,
+        "seasonPts": 88.1,
         "starter": true
       },
       {
@@ -2275,7 +2285,7 @@
         "nfl": "LV",
         "status": null,
         "owned": 10,
-        "seasonPts": 54,
+        "seasonPts": 56,
         "starter": false
       },
       {
@@ -2285,7 +2295,7 @@
         "nfl": "MIA",
         "status": "ACTIVE",
         "owned": 2,
-        "seasonPts": 20.8,
+        "seasonPts": 21.5,
         "starter": true
       }
     ]
