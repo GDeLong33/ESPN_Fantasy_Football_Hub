@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:28:55.233Z",
+  "updatedAt": "2026-12-21T10:50:11.027Z",
   "week": 15,
   "teams": [
     {
@@ -15,7 +15,7 @@
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
       "projTotal": 126.49,
-      "actualTotal": 118.48,
+      "actualTotal": 124.48,
       "isAustin": false
     },
     {
@@ -31,7 +31,7 @@
       "name": "Its gonna be Maye",
       "owner": "Jaxson C.",
       "projTotal": 122.93,
-      "actualTotal": 97.98,
+      "actualTotal": 114.28,
       "isAustin": false
     },
     {
@@ -47,7 +47,7 @@
       "name": "Pickle Runners",
       "owner": "Patience U.",
       "projTotal": 119.56,
-      "actualTotal": 66,
+      "actualTotal": 96.2,
       "isAustin": false
     },
     {
@@ -55,7 +55,7 @@
       "name": "Zoey's Grand Canyon Hikers",
       "owner": "Jaylin M.",
       "projTotal": 118.21,
-      "actualTotal": 103.84,
+      "actualTotal": 110.24,
       "isAustin": false
     },
     {
@@ -71,7 +71,7 @@
       "name": "JehOda's Witness",
       "owner": "Dylan E.",
       "projTotal": 116.53,
-      "actualTotal": 96.8,
+      "actualTotal": 122.1,
       "isAustin": false
     },
     {
@@ -79,7 +79,7 @@
       "name": "Antonio's Team",
       "owner": "Antonio G.",
       "projTotal": 115.84,
-      "actualTotal": 34.4,
+      "actualTotal": 85.18,
       "isAustin": false
     },
     {
@@ -103,14 +103,14 @@
       "name": "Burrow it deeper",
       "owner": "Max F.",
       "projTotal": 110.82,
-      "actualTotal": 85.58,
+      "actualTotal": 100.78,
       "isAustin": false
     },
     {
       "teamId": 15,
       "name": "The Juice",
       "owner": "Sam C.",
-      "projTotal": 110.73,
+      "projTotal": 102.39,
       "actualTotal": 104.04,
       "isAustin": false
     }
