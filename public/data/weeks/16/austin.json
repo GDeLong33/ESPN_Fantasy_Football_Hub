@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:26:55.331Z",
+  "updatedAt": "2026-12-22T19:25:54.372Z",
   "week": 16,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
@@ -46,7 +46,7 @@
       "name": "Luther Burden III",
       "pos": "WR",
       "team": "CHI",
-      "projPts": 13.82,
+      "projPts": 13.25,
       "actualPts": null
     },
     {
@@ -64,7 +64,7 @@
       "name": "Josh Downs",
       "pos": "WR",
       "team": "KC",
-      "projPts": 9.5,
+      "projPts": 8.45,
       "actualPts": null
     },
     {
@@ -86,6 +86,6 @@
       "actualPts": null
     }
   ],
-  "projTotal": 108.22,
+  "projTotal": 106.6,
   "actualTotal": 0
 }
