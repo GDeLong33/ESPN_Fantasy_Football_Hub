@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-21T21:46:50.226Z",
+  "snapshotAt": "2026-12-22T04:03:08.137Z",
   "rosters": {
     "1": [
       {
@@ -127,7 +127,7 @@
         "name": "Tank Dell",
         "pos": "WR",
         "nfl": "HOU",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 39,
         "seasonPts": 71.5,
         "starter": false
@@ -251,7 +251,7 @@
         "nfl": "KC",
         "status": "ACTIVE",
         "owned": 94,
-        "seasonPts": 236.6,
+        "seasonPts": 241.7,
         "starter": true
       },
       {
@@ -261,7 +261,7 @@
         "nfl": "NE",
         "status": "ACTIVE",
         "owned": 47,
-        "seasonPts": 111.7,
+        "seasonPts": 118.8,
         "starter": false
       },
       {
@@ -333,7 +333,7 @@
         "nfl": "KC",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 225.9,
+        "seasonPts": 250.7,
         "starter": true
       },
       {
@@ -453,7 +453,7 @@
         "nfl": "KC",
         "status": "ACTIVE",
         "owned": 12,
-        "seasonPts": 18,
+        "seasonPts": 27,
         "starter": true
       },
       {
@@ -645,7 +645,7 @@
         "nfl": "NE",
         "status": "ACTIVE",
         "owned": 37,
-        "seasonPts": 71.4,
+        "seasonPts": 77.1,
         "starter": false
       }
     ],
@@ -727,7 +727,7 @@
         "nfl": "KC",
         "status": "ACTIVE",
         "owned": 96,
-        "seasonPts": 170.2,
+        "seasonPts": 181.4,
         "starter": true
       },
       {
@@ -1111,7 +1111,7 @@
         "nfl": "KC",
         "status": "ACTIVE",
         "owned": 70,
-        "seasonPts": 146.2,
+        "seasonPts": 148.1,
         "starter": false
       },
       {
@@ -1129,7 +1129,7 @@
         "name": "Drew Stevens",
         "pos": "K",
         "nfl": "WSH",
-        "status": "OUT",
+        "status": "INJURY_RESERVE",
         "owned": 48,
         "seasonPts": 128,
         "starter": false
@@ -1223,7 +1223,7 @@
         "nfl": "KC",
         "status": "ACTIVE",
         "owned": 77,
-        "seasonPts": 122.9,
+        "seasonPts": 124.5,
         "starter": true
       },
       {
@@ -1333,7 +1333,7 @@
         "name": "DeVonta Smith",
         "pos": "WR",
         "nfl": "PHI",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 97,
         "seasonPts": 157,
         "starter": true
@@ -1567,7 +1567,7 @@
         "nfl": "NE",
         "status": "ACTIVE",
         "owned": 91,
-        "seasonPts": 180.3,
+        "seasonPts": 193.8,
         "starter": false
       },
       {
@@ -1587,7 +1587,7 @@
         "nfl": "KC",
         "status": "ACTIVE",
         "owned": 48,
-        "seasonPts": 87.1,
+        "seasonPts": 89.3,
         "starter": false
       },
       {
@@ -1961,7 +1961,7 @@
         "nfl": "NE",
         "status": "ACTIVE",
         "owned": 13,
-        "seasonPts": 83.1,
+        "seasonPts": 90.2,
         "starter": false
       },
       {
@@ -2225,7 +2225,7 @@
         "nfl": "KC",
         "status": "ACTIVE",
         "owned": 92,
-        "seasonPts": 109.3,
+        "seasonPts": 112,
         "starter": false
       },
       {
@@ -2235,7 +2235,7 @@
         "nfl": "KC",
         "status": null,
         "owned": 78,
-        "seasonPts": 90,
+        "seasonPts": 99,
         "starter": false
       },
       {
