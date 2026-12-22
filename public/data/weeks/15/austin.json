@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:28:55.233Z",
+  "updatedAt": "2026-12-22T02:43:31.798Z",
   "week": 15,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
@@ -65,7 +65,7 @@
       "pos": "WR",
       "team": "KC",
       "projPts": 9.74,
-      "actualPts": null
+      "actualPts": 1.6
     },
     {
       "slot": "D/ST",
@@ -87,5 +87,5 @@
     }
   ],
   "projTotal": 116.78,
-  "actualTotal": 81.96
+  "actualTotal": 83.56
 }
