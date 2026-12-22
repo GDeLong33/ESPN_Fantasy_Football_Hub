@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-22T02:43:31.798Z",
-  "week": 15,
+  "updatedAt": "2026-12-22T10:26:55.331Z",
+  "week": 16,
   "teams": [
     {
       "teamId": 10,
       "name": "Doug's coin eaters",
       "owner": "Gavin D.",
-      "projTotal": 132.66,
-      "actualTotal": 141.54,
+      "projTotal": 125.1,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
       "teamId": 1,
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
-      "projTotal": 126.49,
-      "actualTotal": 124.48,
+      "projTotal": 122.67,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
       "teamId": 11,
       "name": "Professional Cowgirls",
       "owner": "Jaycey M.",
-      "projTotal": 124.72,
-      "actualTotal": 138.8,
-      "isAustin": false
-    },
-    {
-      "teamId": 14,
-      "name": "Its gonna be Maye",
-      "owner": "Jaxson C.",
-      "projTotal": 122.93,
-      "actualTotal": 114.28,
-      "isAustin": false
-    },
-    {
-      "teamId": 8,
-      "name": "Any Given Sunday",
-      "owner": "Clayton T.",
-      "projTotal": 120.98,
-      "actualTotal": 139.24,
-      "isAustin": false
-    },
-    {
-      "teamId": 2,
-      "name": "Pickle Runners",
-      "owner": "Patience U.",
-      "projTotal": 119.56,
-      "actualTotal": 98.78,
+      "projTotal": 122.67,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
       "teamId": 12,
       "name": "Zoey's Grand Canyon Hikers",
       "owner": "Jaylin M.",
-      "projTotal": 118.21,
-      "actualTotal": 110.24,
+      "projTotal": 121.74,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
-      "teamId": 9,
-      "name": "Gooners Guild of America",
-      "owner": "Austin G.",
-      "projTotal": 116.78,
-      "actualTotal": 83.56,
-      "isAustin": true
+      "teamId": 8,
+      "name": "Any Given Sunday",
+      "owner": "Clayton T.",
+      "projTotal": 121.66,
+      "actualTotal": 0,
+      "isAustin": false
     },
     {
       "teamId": 3,
       "name": "JehOda's Witness",
       "owner": "Dylan E.",
-      "projTotal": 116.53,
-      "actualTotal": 143.5,
-      "isAustin": false
-    },
-    {
-      "teamId": 5,
-      "name": "Antonio's Team",
-      "owner": "Antonio G.",
-      "projTotal": 115.84,
-      "actualTotal": 91.98,
+      "projTotal": 120.63,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
       "teamId": 6,
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
-      "projTotal": 114.53,
-      "actualTotal": 96.14,
+      "projTotal": 116.19,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
-      "teamId": 13,
-      "name": "No Diddy Giddy",
-      "owner": "Jaiden A.",
-      "projTotal": 114.37,
-      "actualTotal": 99.6,
+      "teamId": 2,
+      "name": "Pickle Runners",
+      "owner": "Patience U.",
+      "projTotal": 116.11,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 5,
+      "name": "Antonio's Team",
+      "owner": "Antonio G.",
+      "projTotal": 115.75,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 9,
+      "name": "Gooners Guild of America",
+      "owner": "Austin G.",
+      "projTotal": 108.22,
+      "actualTotal": 0,
+      "isAustin": true
+    },
+    {
+      "teamId": 14,
+      "name": "Its gonna be Maye",
+      "owner": "Jaxson C.",
+      "projTotal": 106.44,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
       "teamId": 4,
       "name": "Burrow it deeper",
       "owner": "Max F.",
-      "projTotal": 110.82,
-      "actualTotal": 100.78,
+      "projTotal": 101.27,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 13,
+      "name": "No Diddy Giddy",
+      "owner": "Jaiden A.",
+      "projTotal": 97.93,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
       "teamId": 15,
       "name": "The Juice",
       "owner": "Sam C.",
-      "projTotal": 102.39,
-      "actualTotal": 104.04,
+      "projTotal": 95.98,
+      "actualTotal": 0,
       "isAustin": false
     }
   ]

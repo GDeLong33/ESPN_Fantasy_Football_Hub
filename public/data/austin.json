@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T02:43:31.798Z",
-  "week": 15,
+  "updatedAt": "2026-12-22T10:26:55.331Z",
+  "week": 16,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
   "lineup": [
@@ -10,8 +10,8 @@
       "name": "Cam Ward",
       "pos": "QB",
       "team": "TEN",
-      "projPts": 18.09,
-      "actualPts": 18.76
+      "projPts": 20.84,
+      "actualPts": null
     },
     {
       "slot": "RB",
@@ -19,8 +19,8 @@
       "name": "James Cook III",
       "pos": "RB",
       "team": "BUF",
-      "projPts": 17.85,
-      "actualPts": 11.5
+      "projPts": 15.97,
+      "actualPts": null
     },
     {
       "slot": "RB",
@@ -28,8 +28,8 @@
       "name": "Zach Charbonnet",
       "pos": "RB",
       "team": "SEA",
-      "projPts": 19.77,
-      "actualPts": 7.7
+      "projPts": 15.66,
+      "actualPts": null
     },
     {
       "slot": "WR",
@@ -37,8 +37,8 @@
       "name": "KC Concepcion",
       "pos": "WR",
       "team": "CLE",
-      "projPts": 12.72,
-      "actualPts": 5.6
+      "projPts": 11.19,
+      "actualPts": null
     },
     {
       "slot": "WR",
@@ -46,8 +46,8 @@
       "name": "Luther Burden III",
       "pos": "WR",
       "team": "CHI",
-      "projPts": 12.36,
-      "actualPts": 21.2
+      "projPts": 13.82,
+      "actualPts": null
     },
     {
       "slot": "TE",
@@ -55,8 +55,8 @@
       "name": "Cade Otton",
       "pos": "TE",
       "team": "TB",
-      "projPts": 9.22,
-      "actualPts": 5.2
+      "projPts": 8.28,
+      "actualPts": null
     },
     {
       "slot": "FLEX",
@@ -64,8 +64,8 @@
       "name": "Josh Downs",
       "pos": "WR",
       "team": "KC",
-      "projPts": 9.74,
-      "actualPts": 1.6
+      "projPts": 9.5,
+      "actualPts": null
     },
     {
       "slot": "D/ST",
@@ -73,8 +73,8 @@
       "name": "Broncos D/ST",
       "pos": "D/ST",
       "team": "DEN",
-      "projPts": 7.58,
-      "actualPts": 5
+      "projPts": 4.01,
+      "actualPts": null
     },
     {
       "slot": "K",
@@ -82,10 +82,10 @@
       "name": "Andre Szmyt",
       "pos": "K",
       "team": "CLE",
-      "projPts": 9.45,
-      "actualPts": 7
+      "projPts": 8.95,
+      "actualPts": null
     }
   ],
-  "projTotal": 116.78,
-  "actualTotal": 83.56
+  "projTotal": 108.22,
+  "actualTotal": 0
 }
