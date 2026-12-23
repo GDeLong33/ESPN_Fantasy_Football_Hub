@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23T01:27:49.223Z",
+  "updatedAt": "2026-12-23T10:22:56.364Z",
   "week": 16,
   "teams": [
     {
       "teamId": 10,
       "name": "Doug's coin eaters",
       "owner": "Gavin D.",
-      "projTotal": 125.42,
+      "projTotal": 127.84,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -54,7 +54,7 @@
       "teamId": 6,
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
-      "projTotal": 114.91,
+      "projTotal": 118.53,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -67,20 +67,20 @@
       "isAustin": false
     },
     {
+      "teamId": 15,
+      "name": "The Juice",
+      "owner": "Sam C.",
+      "projTotal": 110.33,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
       "teamId": 9,
       "name": "Gooners Guild of America",
       "owner": "Austin G.",
       "projTotal": 107.63,
       "actualTotal": 0,
       "isAustin": true
-    },
-    {
-      "teamId": 15,
-      "name": "The Juice",
-      "owner": "Sam C.",
-      "projTotal": 107.61,
-      "actualTotal": 0,
-      "isAustin": false
     },
     {
       "teamId": 14,

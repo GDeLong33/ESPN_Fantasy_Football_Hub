@@ -1,26 +1,15 @@
 {
-  "updatedAt": "2026-12-23T01:27:49.223Z",
+  "updatedAt": "2026-12-23T10:22:56.364Z",
   "season": 2026,
   "week": 16,
   "players": [
-    {
-      "id": 4426339,
-      "name": "Spencer Rattler",
-      "pos": "QB",
-      "team": "NO",
-      "injury": null,
-      "ownedPct": 2.69,
-      "projPts": 17.45,
-      "opp": "vs ARI",
-      "oppRank": 27
-    },
     {
       "id": 4240391,
       "name": "Tommy DeVito",
       "pos": "QB",
       "team": "NE",
       "injury": null,
-      "ownedPct": 2.64,
+      "ownedPct": 3.11,
       "projPts": 16.42,
       "opp": "@ NYJ",
       "oppRank": 21
@@ -31,21 +20,10 @@
       "pos": "QB",
       "team": "MIA",
       "injury": null,
-      "ownedPct": 5.14,
+      "ownedPct": 5.1,
       "projPts": 15.19,
       "opp": "vs LAC",
       "oppRank": 14
-    },
-    {
-      "id": 3116389,
-      "name": "Samaje Perine",
-      "pos": "RB",
-      "team": "CIN",
-      "injury": "Q",
-      "ownedPct": 26.25,
-      "projPts": 15.15,
-      "opp": "@ IND",
-      "oppRank": 18
     },
     {
       "id": 4433970,
@@ -53,7 +31,7 @@
       "pos": "QB",
       "team": "NYG",
       "injury": null,
-      "ownedPct": 25.41,
+      "ownedPct": 25.14,
       "projPts": 14.69,
       "opp": "@ DET",
       "oppRank": 31
@@ -64,7 +42,7 @@
       "pos": "QB",
       "team": "PIT",
       "injury": null,
-      "ownedPct": 0.08,
+      "ownedPct": 0.38,
       "projPts": 13.95,
       "opp": "vs CAR",
       "oppRank": 18
@@ -75,7 +53,7 @@
       "pos": "QB",
       "team": "ARI",
       "injury": null,
-      "ownedPct": 0.58,
+      "ownedPct": 0.68,
       "projPts": 13.8,
       "opp": "@ NO",
       "oppRank": 17
@@ -86,7 +64,7 @@
       "pos": "QB",
       "team": "ATL",
       "injury": null,
-      "ownedPct": 6.52,
+      "ownedPct": 6.58,
       "projPts": 13.6,
       "opp": "vs TB",
       "oppRank": 5
@@ -97,21 +75,10 @@
       "pos": "QB",
       "team": "BAL",
       "injury": null,
-      "ownedPct": 8.74,
+      "ownedPct": 8.63,
       "projPts": 12.11,
       "opp": "vs CLE",
       "oppRank": 6
-    },
-    {
-      "id": 4883647,
-      "name": "Elic Ayomanor",
-      "pos": "WR",
-      "team": "TEN",
-      "injury": null,
-      "ownedPct": 9.99,
-      "projPts": 11.96,
-      "opp": "@ LV",
-      "oppRank": 28
     },
     {
       "id": 4685201,
@@ -119,32 +86,21 @@
       "pos": "QB",
       "team": "PHI",
       "injury": null,
-      "ownedPct": 0.7,
+      "ownedPct": 0.73,
       "projPts": 11.65,
       "opp": "vs HOU",
       "oppRank": 10
     },
     {
-      "id": 4431353,
-      "name": "Xavier Restrepo",
-      "pos": "WR",
-      "team": "TEN",
+      "id": 4571557,
+      "name": "Spencer Shrader",
+      "pos": "K",
+      "team": "IND",
       "injury": null,
-      "ownedPct": 0.88,
-      "projPts": 11.09,
-      "opp": "@ LV",
-      "oppRank": 28
-    },
-    {
-      "id": 4686728,
-      "name": "Gunnar Helm",
-      "pos": "TE",
-      "team": "TEN",
-      "injury": null,
-      "ownedPct": 2.2,
-      "projPts": 9.95,
-      "opp": "@ LV",
-      "oppRank": 27
+      "ownedPct": 70.71,
+      "projPts": 9.92,
+      "opp": "vs CIN",
+      "oppRank": 18
     },
     {
       "id": 4038815,
@@ -152,7 +108,7 @@
       "pos": "RB",
       "team": "PIT",
       "injury": null,
-      "ownedPct": 55.08,
+      "ownedPct": 55.16,
       "projPts": 9.65,
       "opp": "vs CAR",
       "oppRank": 30
@@ -163,7 +119,7 @@
       "pos": "WR",
       "team": "HOU",
       "injury": null,
-      "ownedPct": 25.51,
+      "ownedPct": 25.01,
       "projPts": 9.54,
       "opp": "@ PHI",
       "oppRank": 31
@@ -174,7 +130,7 @@
       "pos": "WR",
       "team": "GB",
       "injury": null,
-      "ownedPct": 0.68,
+      "ownedPct": 0.73,
       "projPts": 9.42,
       "opp": "@ CHI",
       "oppRank": 20
@@ -196,21 +152,10 @@
       "pos": "WR",
       "team": "ARI",
       "injury": null,
-      "ownedPct": 1.04,
+      "ownedPct": 2.06,
       "projPts": 9.22,
       "opp": "@ NO",
       "oppRank": 7
-    },
-    {
-      "id": 2473037,
-      "name": "Jason Myers",
-      "pos": "K",
-      "team": "SEA",
-      "injury": null,
-      "ownedPct": 52.99,
-      "projPts": 9.17,
-      "opp": "vs LAR",
-      "oppRank": 24
     },
     {
       "id": 3925357,
@@ -218,7 +163,7 @@
       "pos": "WR",
       "team": "TEN",
       "injury": null,
-      "ownedPct": 4.06,
+      "ownedPct": 4.07,
       "projPts": 8.65,
       "opp": "@ LV",
       "oppRank": 28
@@ -229,7 +174,7 @@
       "pos": "K",
       "team": "NO",
       "injury": null,
-      "ownedPct": 0.54,
+      "ownedPct": 0.57,
       "projPts": 8.61,
       "opp": "vs ARI",
       "oppRank": 22
@@ -240,7 +185,7 @@
       "pos": "K",
       "team": "NYG",
       "injury": null,
-      "ownedPct": 0.34,
+      "ownedPct": 0.35,
       "projPts": 8.48,
       "opp": "@ DET",
       "oppRank": 1
@@ -251,7 +196,7 @@
       "pos": "K",
       "team": "DAL",
       "injury": null,
-      "ownedPct": 83.23,
+      "ownedPct": 82.48,
       "projPts": 8.44,
       "opp": "vs JAX",
       "oppRank": 14
@@ -262,7 +207,7 @@
       "pos": "K",
       "team": "WSH",
       "injury": null,
-      "ownedPct": 0.35,
+      "ownedPct": 0.36,
       "projPts": 8.26,
       "opp": "@ MIN",
       "oppRank": 5
@@ -273,7 +218,7 @@
       "pos": "RB",
       "team": "HOU",
       "injury": null,
-      "ownedPct": 2.02,
+      "ownedPct": 2.06,
       "projPts": 8.24,
       "opp": "@ PHI",
       "oppRank": 15
@@ -284,7 +229,7 @@
       "pos": "WR",
       "team": "BAL",
       "injury": null,
-      "ownedPct": 3.62,
+      "ownedPct": 3.66,
       "projPts": 8.06,
       "opp": "vs CLE",
       "oppRank": 8
@@ -295,7 +240,7 @@
       "pos": "WR",
       "team": "MIA",
       "injury": null,
-      "ownedPct": 1.02,
+      "ownedPct": 1.01,
       "projPts": 8.01,
       "opp": "vs LAC",
       "oppRank": 16
@@ -306,21 +251,10 @@
       "pos": "WR",
       "team": "NYJ",
       "injury": null,
-      "ownedPct": 22.66,
+      "ownedPct": 21.92,
       "projPts": 7.94,
       "opp": "vs NE",
       "oppRank": 24
-    },
-    {
-      "id": -16018,
-      "name": "Saints D/ST",
-      "pos": "D/ST",
-      "team": "NO",
-      "injury": null,
-      "ownedPct": 3.78,
-      "projPts": 7.86,
-      "opp": "vs ARI",
-      "oppRank": 26
     },
     {
       "id": 4697745,
@@ -328,7 +262,7 @@
       "pos": "K",
       "team": "BAL",
       "injury": null,
-      "ownedPct": 13.99,
+      "ownedPct": 13.95,
       "projPts": 7.81,
       "opp": "vs CLE",
       "oppRank": 9
@@ -339,7 +273,7 @@
       "pos": "WR",
       "team": "IND",
       "injury": null,
-      "ownedPct": 0.67,
+      "ownedPct": 0.61,
       "projPts": 7.81,
       "opp": "vs CIN",
       "oppRank": 16
@@ -350,10 +284,21 @@
       "pos": "K",
       "team": "NE",
       "injury": null,
-      "ownedPct": 1.04,
+      "ownedPct": 1.21,
       "projPts": 7.71,
       "opp": "@ NYJ",
       "oppRank": 6
+    },
+    {
+      "id": 4367209,
+      "name": "Greg Dulcich",
+      "pos": "TE",
+      "team": "MIA",
+      "injury": null,
+      "ownedPct": 4.89,
+      "projPts": 7.68,
+      "opp": "vs LAC",
+      "oppRank": 13
     },
     {
       "id": 16339,
@@ -361,7 +306,7 @@
       "pos": "K",
       "team": "LAR",
       "injury": null,
-      "ownedPct": 4.38,
+      "ownedPct": 3.83,
       "projPts": 7.63,
       "opp": "@ SEA",
       "oppRank": 2
@@ -383,7 +328,7 @@
       "pos": "K",
       "team": "SF",
       "injury": null,
-      "ownedPct": 30.2,
+      "ownedPct": 30.1,
       "projPts": 7.5,
       "opp": "@ KC",
       "oppRank": 19
@@ -394,7 +339,7 @@
       "pos": "WR",
       "team": "NE",
       "injury": null,
-      "ownedPct": 35.18,
+      "ownedPct": 34.42,
       "projPts": 7.47,
       "opp": "@ NYJ",
       "oppRank": 6
@@ -405,7 +350,7 @@
       "pos": "RB",
       "team": "NYG",
       "injury": null,
-      "ownedPct": 4.02,
+      "ownedPct": 4.38,
       "projPts": 7.44,
       "opp": "@ DET",
       "oppRank": 14
@@ -416,7 +361,7 @@
       "pos": "K",
       "team": "ARI",
       "injury": null,
-      "ownedPct": 7.4,
+      "ownedPct": 7.33,
       "projPts": 7.43,
       "opp": "@ NO",
       "oppRank": 31
@@ -427,7 +372,7 @@
       "pos": "WR",
       "team": "IND",
       "injury": null,
-      "ownedPct": 0.61,
+      "ownedPct": 0.59,
       "projPts": 7.39,
       "opp": "vs CIN",
       "oppRank": 16
@@ -438,7 +383,7 @@
       "pos": "TE",
       "team": "NE",
       "injury": null,
-      "ownedPct": 4.64,
+      "ownedPct": 4.85,
       "projPts": 7.32,
       "opp": "@ NYJ",
       "oppRank": 21
@@ -449,7 +394,7 @@
       "pos": "K",
       "team": "CAR",
       "injury": null,
-      "ownedPct": 4.82,
+      "ownedPct": 4.83,
       "projPts": 7.18,
       "opp": "@ PIT",
       "oppRank": 26
@@ -460,7 +405,7 @@
       "pos": "WR",
       "team": "MIA",
       "injury": null,
-      "ownedPct": 0.24,
+      "ownedPct": 0.25,
       "projPts": 7.1,
       "opp": "vs LAC",
       "oppRank": 16
@@ -471,7 +416,7 @@
       "pos": "WR",
       "team": "LAC",
       "injury": "Q",
-      "ownedPct": 2.62,
+      "ownedPct": 2.59,
       "projPts": 6.88,
       "opp": "@ MIA",
       "oppRank": 10
@@ -482,7 +427,7 @@
       "pos": "WR",
       "team": "PHI",
       "injury": "Q",
-      "ownedPct": 5.78,
+      "ownedPct": 5.68,
       "projPts": 6.84,
       "opp": "vs HOU",
       "oppRank": 12
@@ -493,10 +438,21 @@
       "pos": "WR",
       "team": "ATL",
       "injury": null,
-      "ownedPct": 1.9,
+      "ownedPct": 2.04,
       "projPts": 6.79,
       "opp": "vs TB",
       "oppRank": 11
+    },
+    {
+      "id": 4360635,
+      "name": "Chig Okonkwo",
+      "pos": "TE",
+      "team": "WSH",
+      "injury": null,
+      "ownedPct": 54.65,
+      "projPts": 6.78,
+      "opp": "@ MIN",
+      "oppRank": 8
     },
     {
       "id": 4241985,
@@ -504,7 +460,7 @@
       "pos": "RB",
       "team": "JAX",
       "injury": null,
-      "ownedPct": 44,
+      "ownedPct": 43.79,
       "projPts": 6.7,
       "opp": "@ DAL",
       "oppRank": 32
@@ -515,7 +471,7 @@
       "pos": "D/ST",
       "team": "MIA",
       "injury": null,
-      "ownedPct": 1.56,
+      "ownedPct": 1.67,
       "projPts": 6.61,
       "opp": "vs LAC",
       "oppRank": 32
@@ -526,7 +482,7 @@
       "pos": "TE",
       "team": "LAC",
       "injury": null,
-      "ownedPct": 0.99,
+      "ownedPct": 1.01,
       "projPts": 6.38,
       "opp": "@ MIA",
       "oppRank": 17
@@ -537,7 +493,7 @@
       "pos": "RB",
       "team": "CIN",
       "injury": null,
-      "ownedPct": 0.16,
+      "ownedPct": 0.22,
       "projPts": 6.29,
       "opp": "@ IND",
       "oppRank": 18
@@ -548,7 +504,7 @@
       "pos": "WR",
       "team": "ATL",
       "injury": null,
-      "ownedPct": 0.99,
+      "ownedPct": 1.03,
       "projPts": 6.21,
       "opp": "vs TB",
       "oppRank": 11
@@ -559,7 +515,7 @@
       "pos": "WR",
       "team": "BUF",
       "injury": null,
-      "ownedPct": 10.01,
+      "ownedPct": 9.97,
       "projPts": 6.1,
       "opp": "@ DEN",
       "oppRank": 4
@@ -570,21 +526,10 @@
       "pos": "WR",
       "team": "ARI",
       "injury": null,
-      "ownedPct": 0.86,
+      "ownedPct": 0.84,
       "projPts": 6.09,
       "opp": "@ NO",
       "oppRank": 7
-    },
-    {
-      "id": -16029,
-      "name": "Panthers D/ST",
-      "pos": "D/ST",
-      "team": "CAR",
-      "injury": null,
-      "ownedPct": 15.18,
-      "projPts": 6.08,
-      "opp": "@ PIT",
-      "oppRank": 21
     },
     {
       "id": 5083315,
@@ -592,7 +537,7 @@
       "pos": "TE",
       "team": "NYJ",
       "injury": null,
-      "ownedPct": 12.4,
+      "ownedPct": 12.38,
       "projPts": 5.65,
       "opp": "vs NE",
       "oppRank": 9
@@ -603,7 +548,7 @@
       "pos": "D/ST",
       "team": "ARI",
       "injury": null,
-      "ownedPct": 1.7,
+      "ownedPct": 1.68,
       "projPts": 5.64,
       "opp": "@ NO",
       "oppRank": 23
@@ -614,7 +559,7 @@
       "pos": "TE",
       "team": "CHI",
       "injury": null,
-      "ownedPct": 3.46,
+      "ownedPct": 3.31,
       "projPts": 5.63,
       "opp": "vs GB",
       "oppRank": 3
@@ -625,10 +570,21 @@
       "pos": "RB",
       "team": "GB",
       "injury": null,
-      "ownedPct": 1.4,
+      "ownedPct": 1.44,
       "projPts": 5.61,
       "opp": "@ CHI",
       "oppRank": 16
+    },
+    {
+      "id": 3050478,
+      "name": "Jake Elliott",
+      "pos": "K",
+      "team": "PHI",
+      "injury": null,
+      "ownedPct": 4.87,
+      "projPts": 5.6,
+      "opp": "vs HOU",
+      "oppRank": 19
     },
     {
       "id": -16001,
@@ -636,7 +592,7 @@
       "pos": "D/ST",
       "team": "ATL",
       "injury": null,
-      "ownedPct": 1.43,
+      "ownedPct": 1.46,
       "projPts": 5.52,
       "opp": "vs TB",
       "oppRank": 28
@@ -647,7 +603,7 @@
       "pos": "TE",
       "team": "GB",
       "injury": null,
-      "ownedPct": 0.95,
+      "ownedPct": 0.81,
       "projPts": 5.5,
       "opp": "@ CHI",
       "oppRank": 5
@@ -669,7 +625,7 @@
       "pos": "RB",
       "team": "ATL",
       "injury": null,
-      "ownedPct": 11.91,
+      "ownedPct": 14.73,
       "projPts": 5.38,
       "opp": "vs TB",
       "oppRank": 7
@@ -680,7 +636,7 @@
       "pos": "RB",
       "team": "BUF",
       "injury": null,
-      "ownedPct": 2.83,
+      "ownedPct": 2.79,
       "projPts": 5.33,
       "opp": "@ DEN",
       "oppRank": 21
@@ -691,7 +647,7 @@
       "pos": "WR",
       "team": "JAX",
       "injury": null,
-      "ownedPct": 21.75,
+      "ownedPct": 20.82,
       "projPts": 5.27,
       "opp": "@ DAL",
       "oppRank": 30
@@ -702,7 +658,7 @@
       "pos": "WR",
       "team": "TB",
       "injury": null,
-      "ownedPct": 6.37,
+      "ownedPct": 6.35,
       "projPts": 5.23,
       "opp": "@ ATL",
       "oppRank": 23
@@ -713,7 +669,7 @@
       "pos": "WR",
       "team": "JAX",
       "injury": null,
-      "ownedPct": 30.28,
+      "ownedPct": 30.12,
       "projPts": 5.2,
       "opp": "@ DAL",
       "oppRank": 30
@@ -724,7 +680,7 @@
       "pos": "TE",
       "team": "LAR",
       "injury": null,
-      "ownedPct": 13.78,
+      "ownedPct": 12.53,
       "projPts": 5.2,
       "opp": "@ SEA",
       "oppRank": 10
@@ -746,7 +702,7 @@
       "pos": "WR",
       "team": "LV",
       "injury": null,
-      "ownedPct": 2.37,
+      "ownedPct": 2.36,
       "projPts": 4.95,
       "opp": "vs TEN",
       "oppRank": 32
@@ -757,7 +713,7 @@
       "pos": "WR",
       "team": "TB",
       "injury": null,
-      "ownedPct": 32.77,
+      "ownedPct": 32.54,
       "projPts": 4.92,
       "opp": "@ ATL",
       "oppRank": 23
@@ -768,7 +724,7 @@
       "pos": "WR",
       "team": "KC",
       "injury": null,
-      "ownedPct": 0.67,
+      "ownedPct": 0.66,
       "projPts": 4.92,
       "opp": "vs SF",
       "oppRank": 18
@@ -779,7 +735,7 @@
       "pos": "WR",
       "team": "DET",
       "injury": null,
-      "ownedPct": 1.33,
+      "ownedPct": 1.62,
       "projPts": 4.89,
       "opp": "vs NYG",
       "oppRank": 13
@@ -801,7 +757,7 @@
       "pos": "D/ST",
       "team": "CHI",
       "injury": null,
-      "ownedPct": 55.05,
+      "ownedPct": 53.03,
       "projPts": 4.8,
       "opp": "vs GB",
       "oppRank": 12
@@ -812,7 +768,7 @@
       "pos": "WR",
       "team": "CLE",
       "injury": null,
-      "ownedPct": 11.07,
+      "ownedPct": 10.9,
       "projPts": 4.74,
       "opp": "@ BAL",
       "oppRank": 22
@@ -823,7 +779,7 @@
       "pos": "TE",
       "team": "BAL",
       "injury": null,
-      "ownedPct": 43.93,
+      "ownedPct": 43.64,
       "projPts": 4.59,
       "opp": "vs CLE",
       "oppRank": 18
@@ -834,7 +790,7 @@
       "pos": "RB",
       "team": "CAR",
       "injury": null,
-      "ownedPct": 24.93,
+      "ownedPct": 24.62,
       "projPts": 4.58,
       "opp": "@ PIT",
       "oppRank": 17
@@ -856,7 +812,7 @@
       "pos": "TE",
       "team": "DAL",
       "injury": "Q",
-      "ownedPct": 25.68,
+      "ownedPct": 25.59,
       "projPts": 4.54,
       "opp": "vs JAX",
       "oppRank": 1
@@ -867,7 +823,7 @@
       "pos": "RB",
       "team": "PHI",
       "injury": "Q",
-      "ownedPct": 2.56,
+      "ownedPct": 2.53,
       "projPts": 4.46,
       "opp": "vs HOU",
       "oppRank": 13
@@ -889,7 +845,7 @@
       "pos": "WR",
       "team": "LV",
       "injury": "Q",
-      "ownedPct": 1.49,
+      "ownedPct": 1.44,
       "projPts": 4.44,
       "opp": "vs TEN",
       "oppRank": 32
@@ -904,6 +860,17 @@
       "projPts": 4.31,
       "opp": "vs CLE",
       "oppRank": 18
+    },
+    {
+      "id": -16002,
+      "name": "Bills D/ST",
+      "pos": "D/ST",
+      "team": "BUF",
+      "injury": null,
+      "ownedPct": 50.45,
+      "projPts": 4.24,
+      "opp": "@ DEN",
+      "oppRank": 13
     },
     {
       "id": 3916566,
@@ -922,7 +889,7 @@
       "pos": "TE",
       "team": "LAC",
       "injury": null,
-      "ownedPct": 0.07,
+      "ownedPct": 0.08,
       "projPts": 4.12,
       "opp": "@ MIA",
       "oppRank": 17
@@ -933,7 +900,7 @@
       "pos": "D/ST",
       "team": "IND",
       "injury": null,
-      "ownedPct": 4.87,
+      "ownedPct": 4.78,
       "projPts": 4.1,
       "opp": "vs CIN",
       "oppRank": 7
@@ -944,7 +911,7 @@
       "pos": "TE",
       "team": "DEN",
       "injury": null,
-      "ownedPct": 2.25,
+      "ownedPct": 2.23,
       "projPts": 4.1,
       "opp": "vs BUF",
       "oppRank": 16
@@ -966,7 +933,7 @@
       "pos": "D/ST",
       "team": "NE",
       "injury": null,
-      "ownedPct": 26.77,
+      "ownedPct": 26.72,
       "projPts": 3.97,
       "opp": "@ NYJ",
       "oppRank": 16
@@ -977,7 +944,7 @@
       "pos": "TE",
       "team": "PIT",
       "injury": null,
-      "ownedPct": 4.04,
+      "ownedPct": 4.01,
       "projPts": 3.97,
       "opp": "vs CAR",
       "oppRank": 11
@@ -988,7 +955,7 @@
       "pos": "WR",
       "team": "CAR",
       "injury": null,
-      "ownedPct": 0.09,
+      "ownedPct": 0.1,
       "projPts": 3.93,
       "opp": "@ PIT",
       "oppRank": 9
@@ -1021,7 +988,7 @@
       "pos": "TE",
       "team": "BUF",
       "injury": null,
-      "ownedPct": 2.5,
+      "ownedPct": 2.47,
       "projPts": 3.76,
       "opp": "@ DEN",
       "oppRank": 28
@@ -1032,7 +999,7 @@
       "pos": "WR",
       "team": "FA",
       "injury": null,
-      "ownedPct": 12.43,
+      "ownedPct": 11.39,
       "projPts": 3.75,
       "opp": null,
       "oppRank": null
@@ -1054,7 +1021,7 @@
       "pos": "RB",
       "team": "MIA",
       "injury": "Q",
-      "ownedPct": 19.94,
+      "ownedPct": 18.69,
       "projPts": 3.5,
       "opp": "vs LAC",
       "oppRank": 29
@@ -1065,7 +1032,7 @@
       "pos": "TE",
       "team": "DEN",
       "injury": null,
-      "ownedPct": 0.07,
+      "ownedPct": 0.08,
       "projPts": 3.36,
       "opp": "vs BUF",
       "oppRank": 16
@@ -1087,7 +1054,7 @@
       "pos": "WR",
       "team": "CIN",
       "injury": null,
-      "ownedPct": 2.1,
+      "ownedPct": 2.04,
       "projPts": 3.34,
       "opp": "@ IND",
       "oppRank": 15
@@ -1098,7 +1065,7 @@
       "pos": "D/ST",
       "team": "TEN",
       "injury": null,
-      "ownedPct": 1.86,
+      "ownedPct": 1.84,
       "projPts": 3.31,
       "opp": "@ LV",
       "oppRank": 17
@@ -1109,7 +1076,7 @@
       "pos": "WR",
       "team": "PIT",
       "injury": null,
-      "ownedPct": 28.9,
+      "ownedPct": 28.76,
       "projPts": 3.28,
       "opp": "vs CAR",
       "oppRank": 29
@@ -1120,7 +1087,7 @@
       "pos": "RB",
       "team": "TEN",
       "injury": null,
-      "ownedPct": 0.51,
+      "ownedPct": 0.48,
       "projPts": 3.27,
       "opp": "@ LV",
       "oppRank": 25
@@ -1131,7 +1098,7 @@
       "pos": "WR",
       "team": "TB",
       "injury": null,
-      "ownedPct": 1.29,
+      "ownedPct": 1.28,
       "projPts": 3.19,
       "opp": "@ ATL",
       "oppRank": 23
@@ -1142,7 +1109,7 @@
       "pos": "WR",
       "team": "CHI",
       "injury": null,
-      "ownedPct": 1,
+      "ownedPct": 0.99,
       "projPts": 3.15,
       "opp": "vs GB",
       "oppRank": 19
@@ -1164,7 +1131,7 @@
       "pos": "WR",
       "team": "CIN",
       "injury": null,
-      "ownedPct": 1.61,
+      "ownedPct": 1.59,
       "projPts": 3.12,
       "opp": "@ IND",
       "oppRank": 15
@@ -1175,7 +1142,7 @@
       "pos": "WR",
       "team": "DAL",
       "injury": null,
-      "ownedPct": 1.24,
+      "ownedPct": 1.27,
       "projPts": 3.1,
       "opp": "vs JAX",
       "oppRank": 26
@@ -1186,7 +1153,7 @@
       "pos": "D/ST",
       "team": "LV",
       "injury": null,
-      "ownedPct": 9.59,
+      "ownedPct": 9.12,
       "projPts": 3.03,
       "opp": "vs TEN",
       "oppRank": 15
@@ -1197,7 +1164,7 @@
       "pos": "WR",
       "team": "DEN",
       "injury": null,
-      "ownedPct": 0.25,
+      "ownedPct": 0.26,
       "projPts": 2.97,
       "opp": "vs BUF",
       "oppRank": 21
@@ -1219,7 +1186,7 @@
       "pos": "RB",
       "team": "NE",
       "injury": "IR",
-      "ownedPct": 39.05,
+      "ownedPct": 38.89,
       "projPts": 2.93,
       "opp": "@ NYJ",
       "oppRank": 23
@@ -1241,7 +1208,7 @@
       "pos": "RB",
       "team": "SF",
       "injury": null,
-      "ownedPct": 0.41,
+      "ownedPct": 0.43,
       "projPts": 2.77,
       "opp": "@ KC",
       "oppRank": 5
@@ -1252,7 +1219,7 @@
       "pos": "RB",
       "team": "LAC",
       "injury": null,
-      "ownedPct": 11.22,
+      "ownedPct": 11.03,
       "projPts": 2.76,
       "opp": "@ MIA",
       "oppRank": 27
@@ -1263,7 +1230,7 @@
       "pos": "TE",
       "team": "LAC",
       "injury": null,
-      "ownedPct": 0.98,
+      "ownedPct": 0.97,
       "projPts": 2.72,
       "opp": "@ MIA",
       "oppRank": 17
@@ -1274,7 +1241,7 @@
       "pos": "D/ST",
       "team": "DAL",
       "injury": null,
-      "ownedPct": 6.55,
+      "ownedPct": 6.54,
       "projPts": 2.71,
       "opp": "vs JAX",
       "oppRank": 5
@@ -1324,17 +1291,6 @@
       "oppRank": 1
     },
     {
-      "id": 4876132,
-      "name": "Josh Cuevas",
-      "pos": "TE",
-      "team": "BAL",
-      "injury": null,
-      "ownedPct": 0.08,
-      "projPts": 2.63,
-      "opp": "vs CLE",
-      "oppRank": 18
-    },
-    {
       "id": 5092508,
       "name": "Colbie Young",
       "pos": "WR",
@@ -1346,12 +1302,23 @@
       "oppRank": 15
     },
     {
+      "id": 4876132,
+      "name": "Josh Cuevas",
+      "pos": "TE",
+      "team": "BAL",
+      "injury": null,
+      "ownedPct": 0.07,
+      "projPts": 2.63,
+      "opp": "vs CLE",
+      "oppRank": 18
+    },
+    {
       "id": 4431431,
       "name": "Corey Kiner",
       "pos": "RB",
       "team": "NE",
       "injury": null,
-      "ownedPct": 7.92,
+      "ownedPct": 7.77,
       "projPts": 2.59,
       "opp": "@ NYJ",
       "oppRank": 23
@@ -1373,7 +1340,7 @@
       "pos": "RB",
       "team": "DET",
       "injury": null,
-      "ownedPct": 21.98,
+      "ownedPct": 20.24,
       "projPts": 2.52,
       "opp": "vs NYG",
       "oppRank": 11
@@ -1395,7 +1362,7 @@
       "pos": "WR",
       "team": "PIT",
       "injury": null,
-      "ownedPct": 2.98,
+      "ownedPct": 2.94,
       "projPts": 2.45,
       "opp": "vs CAR",
       "oppRank": 29
@@ -1406,7 +1373,7 @@
       "pos": "TE",
       "team": "JAX",
       "injury": null,
-      "ownedPct": 0.59,
+      "ownedPct": 0.58,
       "projPts": 2.41,
       "opp": "@ DAL",
       "oppRank": 15
@@ -1439,7 +1406,7 @@
       "pos": "TE",
       "team": "MIN",
       "injury": null,
-      "ownedPct": 0.2,
+      "ownedPct": 0.15,
       "projPts": 2.19,
       "opp": "vs WSH",
       "oppRank": 31
@@ -1472,7 +1439,7 @@
       "pos": "TE",
       "team": "TB",
       "injury": null,
-      "ownedPct": 0.01,
+      "ownedPct": 0.02,
       "projPts": 2.07,
       "opp": "@ ATL",
       "oppRank": 14
@@ -1483,7 +1450,7 @@
       "pos": "RB",
       "team": "PHI",
       "injury": null,
-      "ownedPct": 4.09,
+      "ownedPct": 4.48,
       "projPts": 2.04,
       "opp": "vs HOU",
       "oppRank": 13
@@ -1516,7 +1483,7 @@
       "pos": "WR",
       "team": "DEN",
       "injury": null,
-      "ownedPct": 0.52,
+      "ownedPct": 0.51,
       "projPts": 1.78,
       "opp": "vs BUF",
       "oppRank": 21
@@ -1527,7 +1494,7 @@
       "pos": "RB",
       "team": "BUF",
       "injury": null,
-      "ownedPct": 2.24,
+      "ownedPct": 2.2,
       "projPts": 1.76,
       "opp": "@ DEN",
       "oppRank": 21
@@ -1604,7 +1571,7 @@
       "pos": "TE",
       "team": "DEN",
       "injury": null,
-      "ownedPct": 0.05,
+      "ownedPct": 0.04,
       "projPts": 1.65,
       "opp": "vs BUF",
       "oppRank": 16
@@ -1637,7 +1604,7 @@
       "pos": "WR",
       "team": "LAR",
       "injury": null,
-      "ownedPct": 0.07,
+      "ownedPct": 0.06,
       "projPts": 1.62,
       "opp": "@ SEA",
       "oppRank": 2
@@ -1648,7 +1615,7 @@
       "pos": "WR",
       "team": "NYG",
       "injury": null,
-      "ownedPct": 0.41,
+      "ownedPct": 0.4,
       "projPts": 1.61,
       "opp": "@ DET",
       "oppRank": 27
@@ -1747,7 +1714,7 @@
       "pos": "WR",
       "team": "LAR",
       "injury": null,
-      "ownedPct": 3.15,
+      "ownedPct": 3.1,
       "projPts": 1.39,
       "opp": "@ SEA",
       "oppRank": 2
@@ -1813,7 +1780,7 @@
       "pos": "RB",
       "team": "MIA",
       "injury": null,
-      "ownedPct": 2.02,
+      "ownedPct": 1.74,
       "projPts": 1.29,
       "opp": "vs LAC",
       "oppRank": 29
@@ -1824,7 +1791,7 @@
       "pos": "WR",
       "team": "LAC",
       "injury": null,
-      "ownedPct": 0.05,
+      "ownedPct": 0.06,
       "projPts": 1.29,
       "opp": "@ MIA",
       "oppRank": 10
@@ -1890,7 +1857,7 @@
       "pos": "RB",
       "team": "GB",
       "injury": null,
-      "ownedPct": 2.48,
+      "ownedPct": 2.45,
       "projPts": 0.99,
       "opp": "@ CHI",
       "oppRank": 16
@@ -1945,7 +1912,7 @@
       "pos": "RB",
       "team": "MIN",
       "injury": null,
-      "ownedPct": 0.07,
+      "ownedPct": 0.08,
       "projPts": 0.96,
       "opp": "vs WSH",
       "oppRank": 9
@@ -2000,7 +1967,7 @@
       "pos": "RB",
       "team": "ARI",
       "injury": null,
-      "ownedPct": 4.22,
+      "ownedPct": 4.07,
       "projPts": 0.9,
       "opp": "@ NO",
       "oppRank": 31
@@ -2033,7 +2000,7 @@
       "pos": "RB",
       "team": "DEN",
       "injury": null,
-      "ownedPct": 0.15,
+      "ownedPct": 0.16,
       "projPts": 0.86,
       "opp": "vs BUF",
       "oppRank": 22
@@ -2242,7 +2209,7 @@
       "pos": "WR",
       "team": "CLE",
       "injury": null,
-      "ownedPct": 0.06,
+      "ownedPct": 0.05,
       "projPts": 0.44,
       "opp": "@ BAL",
       "oppRank": 22
@@ -2286,7 +2253,7 @@
       "pos": "WR",
       "team": "NYJ",
       "injury": null,
-      "ownedPct": 0.28,
+      "ownedPct": 0.27,
       "projPts": 0.34,
       "opp": "vs NE",
       "oppRank": 24
@@ -2297,7 +2264,7 @@
       "pos": "RB",
       "team": "LV",
       "injury": null,
-      "ownedPct": 0.42,
+      "ownedPct": 0.41,
       "projPts": 0.19,
       "opp": "vs TEN",
       "oppRank": 19
@@ -2473,7 +2440,7 @@
       "pos": "RB",
       "team": "CHI",
       "injury": null,
-      "ownedPct": 2.26,
+      "ownedPct": 2.25,
       "projPts": 0.01,
       "opp": "vs GB",
       "oppRank": 26
@@ -2495,7 +2462,7 @@
       "pos": "WR",
       "team": "LAR",
       "injury": "IR",
-      "ownedPct": 61.5,
+      "ownedPct": 61.35,
       "projPts": 0,
       "opp": "@ SEA",
       "oppRank": 2
@@ -2506,7 +2473,7 @@
       "pos": "WR",
       "team": "NE",
       "injury": "IR",
-      "ownedPct": 60.22,
+      "ownedPct": 59.83,
       "projPts": 0,
       "opp": "@ NYJ",
       "oppRank": 6
@@ -2517,7 +2484,7 @@
       "pos": "RB",
       "team": "HOU",
       "injury": "IR",
-      "ownedPct": 50.94,
+      "ownedPct": 50.49,
       "projPts": 0,
       "opp": "@ PHI",
       "oppRank": 15
@@ -2528,7 +2495,7 @@
       "pos": "RB",
       "team": "TB",
       "injury": "IR",
-      "ownedPct": 39.1,
+      "ownedPct": 38.95,
       "projPts": 0,
       "opp": "@ ATL",
       "oppRank": 28
@@ -2539,7 +2506,7 @@
       "pos": "RB",
       "team": "SEA",
       "injury": "IR",
-      "ownedPct": 37.18,
+      "ownedPct": 36.96,
       "projPts": 0,
       "opp": "vs LAR",
       "oppRank": 4
@@ -2550,10 +2517,21 @@
       "pos": "WR",
       "team": "IND",
       "injury": "IR",
-      "ownedPct": 32.27,
+      "ownedPct": 32.21,
       "projPts": 0,
       "opp": "vs CIN",
       "oppRank": 16
+    },
+    {
+      "id": 4360689,
+      "name": "Tyler Shough",
+      "pos": "QB",
+      "team": "NO",
+      "injury": "O",
+      "ownedPct": 30.11,
+      "projPts": 0,
+      "opp": "vs ARI",
+      "oppRank": 27
     },
     {
       "id": 3055899,
@@ -2561,7 +2539,7 @@
       "pos": "K",
       "team": "KC",
       "injury": null,
-      "ownedPct": 29.58,
+      "ownedPct": 29.38,
       "projPts": 0,
       "opp": "vs SF",
       "oppRank": 15
@@ -2572,7 +2550,7 @@
       "pos": "WR",
       "team": "TEN",
       "injury": "IR",
-      "ownedPct": 29.03,
+      "ownedPct": 28.97,
       "projPts": 0,
       "opp": "@ LV",
       "oppRank": 28
@@ -2583,7 +2561,7 @@
       "pos": "QB",
       "team": "PHI",
       "injury": "D",
-      "ownedPct": 27.76,
+      "ownedPct": 26.48,
       "projPts": 0,
       "opp": "vs HOU",
       "oppRank": 10
@@ -2594,7 +2572,7 @@
       "pos": "WR",
       "team": "WSH",
       "injury": "IR",
-      "ownedPct": 26.18,
+      "ownedPct": 26.15,
       "projPts": 0,
       "opp": "@ MIN",
       "oppRank": 3
@@ -2605,7 +2583,7 @@
       "pos": "K",
       "team": "NYG",
       "injury": null,
-      "ownedPct": 26.08,
+      "ownedPct": 25.17,
       "projPts": 0,
       "opp": "@ DET",
       "oppRank": 1
@@ -2616,32 +2594,10 @@
       "pos": "QB",
       "team": "PHI",
       "injury": "IR",
-      "ownedPct": 23.28,
+      "ownedPct": 23.26,
       "projPts": 0,
       "opp": "vs HOU",
       "oppRank": 10
-    },
-    {
-      "id": 4040761,
-      "name": "Devin Singletary",
-      "pos": "RB",
-      "team": "NYG",
-      "injury": null,
-      "ownedPct": 18.86,
-      "projPts": 0,
-      "opp": "@ DET",
-      "oppRank": 14
-    },
-    {
-      "id": 3917315,
-      "name": "Kyler Murray",
-      "pos": "QB",
-      "team": "MIN",
-      "injury": null,
-      "ownedPct": 18.71,
-      "projPts": 0,
-      "opp": "vs WSH",
-      "oppRank": 24
     },
     {
       "id": 4689114,
@@ -2649,10 +2605,32 @@
       "pos": "QB",
       "team": "NYG",
       "injury": "IR",
-      "ownedPct": 18.66,
+      "ownedPct": 18.65,
       "projPts": 0,
       "opp": "@ DET",
       "oppRank": 31
+    },
+    {
+      "id": 3917315,
+      "name": "Kyler Murray",
+      "pos": "QB",
+      "team": "MIN",
+      "injury": null,
+      "ownedPct": 18.62,
+      "projPts": 0,
+      "opp": "vs WSH",
+      "oppRank": 24
+    },
+    {
+      "id": 4040761,
+      "name": "Devin Singletary",
+      "pos": "RB",
+      "team": "NYG",
+      "injury": null,
+      "ownedPct": 18.49,
+      "projPts": 0,
+      "opp": "@ DET",
+      "oppRank": 14
     },
     {
       "id": 4362249,
@@ -2660,7 +2638,7 @@
       "pos": "WR",
       "team": "GB",
       "injury": "IR",
-      "ownedPct": 15.4,
+      "ownedPct": 15.38,
       "projPts": 0,
       "opp": "@ CHI",
       "oppRank": 20
@@ -2671,7 +2649,7 @@
       "pos": "K",
       "team": "FA",
       "injury": null,
-      "ownedPct": 14.48,
+      "ownedPct": 14.46,
       "projPts": 0,
       "opp": null,
       "oppRank": null
@@ -2682,7 +2660,7 @@
       "pos": "RB",
       "team": "TEN",
       "injury": "IR",
-      "ownedPct": 13.66,
+      "ownedPct": 13.63,
       "projPts": 0,
       "opp": "@ LV",
       "oppRank": 25
@@ -2693,7 +2671,7 @@
       "pos": "WR",
       "team": "MIA",
       "injury": "IR",
-      "ownedPct": 11.14,
+      "ownedPct": 11.07,
       "projPts": 0,
       "opp": "vs LAC",
       "oppRank": 16
@@ -2704,7 +2682,7 @@
       "pos": "QB",
       "team": "CLE",
       "injury": "IR",
-      "ownedPct": 8.38,
+      "ownedPct": 8.32,
       "projPts": 0,
       "opp": "@ BAL",
       "oppRank": 25
@@ -2715,7 +2693,7 @@
       "pos": "WR",
       "team": "PHI",
       "injury": "IR",
-      "ownedPct": 7.63,
+      "ownedPct": 7.6,
       "projPts": 0,
       "opp": "vs HOU",
       "oppRank": 12
@@ -2726,7 +2704,7 @@
       "pos": "QB",
       "team": "FA",
       "injury": null,
-      "ownedPct": 7.61,
+      "ownedPct": 7.53,
       "projPts": 0,
       "opp": null,
       "oppRank": null
@@ -2737,7 +2715,7 @@
       "pos": "TE",
       "team": "LAR",
       "injury": "IR",
-      "ownedPct": 6.06,
+      "ownedPct": 6.05,
       "projPts": 0,
       "opp": "@ SEA",
       "oppRank": 10
@@ -2748,7 +2726,7 @@
       "pos": "WR",
       "team": "WSH",
       "injury": "D",
-      "ownedPct": 5.79,
+      "ownedPct": 5.62,
       "projPts": 0,
       "opp": "@ MIN",
       "oppRank": 3
@@ -2759,7 +2737,7 @@
       "pos": "WR",
       "team": "BAL",
       "injury": "O",
-      "ownedPct": 5.46,
+      "ownedPct": 5.41,
       "projPts": 0,
       "opp": "vs CLE",
       "oppRank": 8
@@ -2770,7 +2748,7 @@
       "pos": "RB",
       "team": "PHI",
       "injury": null,
-      "ownedPct": 4.49,
+      "ownedPct": 4.46,
       "projPts": 0,
       "opp": "vs HOU",
       "oppRank": 13
@@ -2781,7 +2759,7 @@
       "pos": "WR",
       "team": "FA",
       "injury": "SSPD",
-      "ownedPct": 3.66,
+      "ownedPct": 3.62,
       "projPts": 0,
       "opp": null,
       "oppRank": null
@@ -2792,7 +2770,7 @@
       "pos": "RB",
       "team": "DAL",
       "injury": null,
-      "ownedPct": 3.43,
+      "ownedPct": 3.41,
       "projPts": 0,
       "opp": "vs JAX",
       "oppRank": 1
@@ -2803,7 +2781,7 @@
       "pos": "QB",
       "team": "PIT",
       "injury": "O",
-      "ownedPct": 3.33,
+      "ownedPct": 3.1,
       "projPts": 0,
       "opp": "vs CAR",
       "oppRank": 18
@@ -2814,7 +2792,7 @@
       "pos": "WR",
       "team": "HOU",
       "injury": null,
-      "ownedPct": 3.09,
+      "ownedPct": 3.04,
       "projPts": 0,
       "opp": "@ PHI",
       "oppRank": 31
@@ -2836,7 +2814,7 @@
       "pos": "QB",
       "team": "SEA",
       "injury": "IR",
-      "ownedPct": 2.67,
+      "ownedPct": 2.66,
       "projPts": 0,
       "opp": "vs LAR",
       "oppRank": 9
@@ -2847,7 +2825,7 @@
       "pos": "QB",
       "team": "SF",
       "injury": null,
-      "ownedPct": 2.32,
+      "ownedPct": 2.27,
       "projPts": 0,
       "opp": "@ KC",
       "oppRank": 3
@@ -2858,7 +2836,7 @@
       "pos": "WR",
       "team": "TEN",
       "injury": "IR",
-      "ownedPct": 2.19,
+      "ownedPct": 2.17,
       "projPts": 0,
       "opp": "@ LV",
       "oppRank": 28
@@ -2869,32 +2847,10 @@
       "pos": "RB",
       "team": "HOU",
       "injury": null,
-      "ownedPct": 2.15,
+      "ownedPct": 2.13,
       "projPts": 0,
       "opp": "@ PHI",
       "oppRank": 15
-    },
-    {
-      "id": 3123052,
-      "name": "Michael Badgley",
-      "pos": "K",
-      "team": "PIT",
-      "injury": null,
-      "ownedPct": 1.89,
-      "projPts": 0,
-      "opp": "vs CAR",
-      "oppRank": 11
-    },
-    {
-      "id": 3116385,
-      "name": "Joe Mixon",
-      "pos": "RB",
-      "team": "FA",
-      "injury": null,
-      "ownedPct": 1.81,
-      "projPts": 0,
-      "opp": null,
-      "oppRank": null
     },
     {
       "id": 4428209,
@@ -2913,21 +2869,32 @@
       "pos": "RB",
       "team": "ARI",
       "injury": "IR",
-      "ownedPct": 1.77,
+      "ownedPct": 1.76,
       "projPts": 0,
       "opp": "@ NO",
       "oppRank": 31
     },
     {
-      "id": 4428512,
-      "name": "Kedon Slovis",
-      "pos": "QB",
-      "team": "ARI",
-      "injury": "Q",
+      "id": 3116385,
+      "name": "Joe Mixon",
+      "pos": "RB",
+      "team": "FA",
+      "injury": null,
       "ownedPct": 1.7,
       "projPts": 0,
-      "opp": "@ NO",
-      "oppRank": 17
+      "opp": null,
+      "oppRank": null
+    },
+    {
+      "id": 3123052,
+      "name": "Michael Badgley",
+      "pos": "K",
+      "team": "PIT",
+      "injury": null,
+      "ownedPct": 1.63,
+      "projPts": 0,
+      "opp": "vs CAR",
+      "oppRank": 11
     },
     {
       "id": 4877706,
@@ -2941,12 +2908,23 @@
       "oppRank": 31
     },
     {
+      "id": 4428512,
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
+      "injury": "Q",
+      "ownedPct": 1.48,
+      "projPts": 0,
+      "opp": "@ NO",
+      "oppRank": 17
+    },
+    {
       "id": 10621,
       "name": "Nick Folk",
       "pos": "K",
       "team": "FA",
       "injury": null,
-      "ownedPct": 1.27,
+      "ownedPct": 1.26,
       "projPts": 0,
       "opp": null,
       "oppRank": null
@@ -2979,7 +2957,7 @@
       "pos": "QB",
       "team": "ATL",
       "injury": null,
-      "ownedPct": 0.85,
+      "ownedPct": 0.83,
       "projPts": 0,
       "opp": "vs TB",
       "oppRank": 5
@@ -3001,7 +2979,7 @@
       "pos": "RB",
       "team": "FA",
       "injury": null,
-      "ownedPct": 0.81,
+      "ownedPct": 0.8,
       "projPts": 0,
       "opp": null,
       "oppRank": null
@@ -3018,17 +2996,6 @@
       "oppRank": 1
     },
     {
-      "id": 4433971,
-      "name": "Kyle McCord",
-      "pos": "QB",
-      "team": "MIA",
-      "injury": null,
-      "ownedPct": 0.7,
-      "projPts": 0,
-      "opp": "vs LAC",
-      "oppRank": 14
-    },
-    {
       "id": 16733,
       "name": "Odell Beckham Jr.",
       "pos": "WR",
@@ -3038,6 +3005,17 @@
       "projPts": 0,
       "opp": "vs WSH",
       "oppRank": 25
+    },
+    {
+      "id": 4433971,
+      "name": "Kyle McCord",
+      "pos": "QB",
+      "team": "MIA",
+      "injury": null,
+      "ownedPct": 0.68,
+      "projPts": 0,
+      "opp": "vs LAC",
+      "oppRank": 14
     },
     {
       "id": 3045523,
@@ -3056,7 +3034,7 @@
       "pos": "RB",
       "team": "DET",
       "injury": null,
-      "ownedPct": 0.54,
+      "ownedPct": 0.49,
       "projPts": 0,
       "opp": "vs NYG",
       "oppRank": 11
@@ -3067,7 +3045,7 @@
       "pos": "K",
       "team": "LAR",
       "injury": "IR",
-      "ownedPct": 0.49,
+      "ownedPct": 0.48,
       "projPts": 0,
       "opp": "@ SEA",
       "oppRank": 2
@@ -3078,21 +3056,10 @@
       "pos": "WR",
       "team": "CAR",
       "injury": "IR",
-      "ownedPct": 0.47,
+      "ownedPct": 0.46,
       "projPts": 0,
       "opp": "@ PIT",
       "oppRank": 9
-    },
-    {
-      "id": 4889929,
-      "name": "Quinn Ewers",
-      "pos": "QB",
-      "team": "JAX",
-      "injury": null,
-      "ownedPct": 0.45,
-      "projPts": 0,
-      "opp": "@ DAL",
-      "oppRank": 29
     },
     {
       "id": 2573079,
@@ -3115,6 +3082,17 @@
       "projPts": 0,
       "opp": "vs WSH",
       "oppRank": 31
+    },
+    {
+      "id": 4889929,
+      "name": "Quinn Ewers",
+      "pos": "QB",
+      "team": "JAX",
+      "injury": null,
+      "ownedPct": 0.4,
+      "projPts": 0,
+      "opp": "@ DAL",
+      "oppRank": 29
     },
     {
       "id": 4596472,
@@ -3172,17 +3150,6 @@
       "oppRank": null
     },
     {
-      "id": 4243315,
-      "name": "Salvon Ahmed",
-      "pos": "RB",
-      "team": "CHI",
-      "injury": null,
-      "ownedPct": 0.32,
-      "projPts": 0,
-      "opp": "vs GB",
-      "oppRank": 26
-    },
-    {
       "id": 4258595,
       "name": "Cole Kmet",
       "pos": "TE",
@@ -3192,6 +3159,17 @@
       "projPts": 0,
       "opp": "vs GB",
       "oppRank": 3
+    },
+    {
+      "id": 4243315,
+      "name": "Salvon Ahmed",
+      "pos": "RB",
+      "team": "CHI",
+      "injury": null,
+      "ownedPct": 0.31,
+      "projPts": 0,
+      "opp": "vs GB",
+      "oppRank": 26
     },
     {
       "id": 4241479,
@@ -3243,7 +3221,7 @@
       "pos": "QB",
       "team": "KC",
       "injury": null,
-      "ownedPct": 0.25,
+      "ownedPct": 0.24,
       "projPts": 0,
       "opp": "vs SF",
       "oppRank": 12
@@ -3414,17 +3392,6 @@
       "oppRank": 29
     },
     {
-      "id": 4685489,
-      "name": "Jaydn Ott",
-      "pos": "RB",
-      "team": "KC",
-      "injury": null,
-      "ownedPct": 0.15,
-      "projPts": 0,
-      "opp": "vs SF",
-      "oppRank": 3
-    },
-    {
       "id": 4038524,
       "name": "Gardner Minshew II",
       "pos": "QB",
@@ -3434,6 +3401,17 @@
       "projPts": 0,
       "opp": "@ NO",
       "oppRank": 17
+    },
+    {
+      "id": 4714771,
+      "name": "Drew Allar",
+      "pos": "QB",
+      "team": "PIT",
+      "injury": null,
+      "ownedPct": 0.15,
+      "projPts": 0,
+      "opp": "vs CAR",
+      "oppRank": 18
     },
     {
       "id": 16731,
@@ -3447,15 +3425,26 @@
       "oppRank": 1
     },
     {
-      "id": 4879276,
-      "name": "Bryce Lance",
-      "pos": "WR",
-      "team": "NO",
+      "id": 3049899,
+      "name": "Younghoe Koo",
+      "pos": "K",
+      "team": "FA",
       "injury": null,
       "ownedPct": 0.15,
       "projPts": 0,
-      "opp": "vs ARI",
-      "oppRank": 14
+      "opp": null,
+      "oppRank": null
+    },
+    {
+      "id": 4685489,
+      "name": "Jaydn Ott",
+      "pos": "RB",
+      "team": "KC",
+      "injury": null,
+      "ownedPct": 0.14,
+      "projPts": 0,
+      "opp": "vs SF",
+      "oppRank": 3
     },
     {
       "id": 3051392,
@@ -3480,28 +3469,6 @@
       "oppRank": null
     },
     {
-      "id": 4714771,
-      "name": "Drew Allar",
-      "pos": "QB",
-      "team": "PIT",
-      "injury": null,
-      "ownedPct": 0.14,
-      "projPts": 0,
-      "opp": "vs CAR",
-      "oppRank": 18
-    },
-    {
-      "id": 3049899,
-      "name": "Younghoe Koo",
-      "pos": "K",
-      "team": "FA",
-      "injury": null,
-      "ownedPct": 0.14,
-      "projPts": 0,
-      "opp": null,
-      "oppRank": null
-    },
-    {
       "id": 4575665,
       "name": "Jacob Cowing",
       "pos": "WR",
@@ -3511,6 +3478,17 @@
       "projPts": 0,
       "opp": "@ KC",
       "oppRank": 1
+    },
+    {
+      "id": 4879276,
+      "name": "Bryce Lance",
+      "pos": "WR",
+      "team": "NO",
+      "injury": null,
+      "ownedPct": 0.14,
+      "projPts": 0,
+      "opp": "vs ARI",
+      "oppRank": 14
     },
     {
       "id": 4678006,
@@ -3799,17 +3777,6 @@
       "oppRank": 11
     },
     {
-      "id": 2983509,
-      "name": "Dare Ogunbowale",
-      "pos": "RB",
-      "team": "FA",
-      "injury": null,
-      "ownedPct": 0.07,
-      "projPts": 0,
-      "opp": null,
-      "oppRank": null
-    },
-    {
       "id": 14163,
       "name": "Tyrod Taylor",
       "pos": "QB",
@@ -3874,6 +3841,17 @@
       "projPts": 0,
       "opp": "vs TEN",
       "oppRank": 32
+    },
+    {
+      "id": 2983509,
+      "name": "Dare Ogunbowale",
+      "pos": "RB",
+      "team": "FA",
+      "injury": null,
+      "ownedPct": 0.06,
+      "projPts": 0,
+      "opp": null,
+      "oppRank": null
     },
     {
       "id": 3948283,
@@ -4085,17 +4063,6 @@
       "oppRank": 25
     },
     {
-      "id": 4569609,
-      "name": "Evan Hull",
-      "pos": "RB",
-      "team": "ARI",
-      "injury": null,
-      "ownedPct": 0.05,
-      "projPts": 0,
-      "opp": "@ NO",
-      "oppRank": 31
-    },
-    {
       "id": 3052096,
       "name": "Johnny Mundt",
       "pos": "TE",
@@ -4171,6 +4138,17 @@
       "projPts": 0,
       "opp": null,
       "oppRank": null
+    },
+    {
+      "id": 4036032,
+      "name": "Brittain Brown",
+      "pos": "RB",
+      "team": "CHI",
+      "injury": "IR",
+      "ownedPct": 0.04,
+      "projPts": 0,
+      "opp": "vs GB",
+      "oppRank": 26
     },
     {
       "id": 4427238,
@@ -4261,17 +4239,6 @@
       "oppRank": 27
     },
     {
-      "id": 5097554,
-      "name": "Kameron Johnson",
-      "pos": "WR",
-      "team": "TB",
-      "injury": "O",
-      "ownedPct": 0.04,
-      "projPts": 0,
-      "opp": "@ ATL",
-      "oppRank": 23
-    },
-    {
       "id": 4708486,
       "name": "Jimmy Horn Jr.",
       "pos": "WR",
@@ -4325,6 +4292,17 @@
       "projPts": 0,
       "opp": "@ CHI",
       "oppRank": 5
+    },
+    {
+      "id": 4569609,
+      "name": "Evan Hull",
+      "pos": "RB",
+      "team": "ARI",
+      "injury": null,
+      "ownedPct": 0.04,
+      "projPts": 0,
+      "opp": "@ NO",
+      "oppRank": 31
     },
     {
       "id": 3039707,
@@ -4426,17 +4404,6 @@
       "oppRank": 30
     },
     {
-      "id": 4036032,
-      "name": "Brittain Brown",
-      "pos": "RB",
-      "team": "CHI",
-      "injury": "IR",
-      "ownedPct": 0.03,
-      "projPts": 0,
-      "opp": "vs GB",
-      "oppRank": 26
-    },
-    {
       "id": 4431325,
       "name": "Taylen Green",
       "pos": "QB",
@@ -4534,6 +4501,17 @@
       "projPts": 0,
       "opp": "@ MIA",
       "oppRank": 27
+    },
+    {
+      "id": 5097554,
+      "name": "Kameron Johnson",
+      "pos": "WR",
+      "team": "TB",
+      "injury": "O",
+      "ownedPct": 0.03,
+      "projPts": 0,
+      "opp": "@ ATL",
+      "oppRank": 23
     },
     {
       "id": 2576581,
@@ -5768,6 +5746,17 @@
       "oppRank": 5
     },
     {
+      "id": 4572786,
+      "name": "Dennis Houston",
+      "pos": "WR",
+      "team": "TB",
+      "injury": "IR",
+      "ownedPct": 0.01,
+      "projPts": 0,
+      "opp": "@ ATL",
+      "oppRank": 23
+    },
+    {
       "id": 4427391,
       "name": "Kenny McIntosh",
       "pos": "RB",
@@ -5810,6 +5799,17 @@
       "projPts": 0,
       "opp": "@ CHI",
       "oppRank": 5
+    },
+    {
+      "id": 4243004,
+      "name": "Jordan Mims",
+      "pos": "RB",
+      "team": "FA",
+      "injury": null,
+      "ownedPct": 0.01,
+      "projPts": 0,
+      "opp": null,
+      "oppRank": null
     },
     {
       "id": 4243160,
@@ -5958,6 +5958,17 @@
       "id": 3886818,
       "name": "Myles Gaskin",
       "pos": "RB",
+      "team": "FA",
+      "injury": null,
+      "ownedPct": 0.01,
+      "projPts": 0,
+      "opp": null,
+      "oppRank": null
+    },
+    {
+      "id": 16140,
+      "name": "Ryan Griffin",
+      "pos": "QB",
       "team": "FA",
       "injury": null,
       "ownedPct": 0.01,
@@ -6738,6 +6749,17 @@
     {
       "id": 4045163,
       "name": "Miles Sanders",
+      "pos": "RB",
+      "team": "FA",
+      "injury": null,
+      "ownedPct": 0.01,
+      "projPts": 0,
+      "opp": null,
+      "oppRank": null
+    },
+    {
+      "id": 3115349,
+      "name": "Jakob Johnson",
       "pos": "RB",
       "team": "FA",
       "injury": null,
@@ -7737,17 +7759,6 @@
       "oppRank": 7
     },
     {
-      "id": 4367510,
-      "name": "Dante Miller",
-      "pos": "RB",
-      "team": "FA",
-      "injury": null,
-      "ownedPct": 0.01,
-      "projPts": 0,
-      "opp": null,
-      "oppRank": null
-    },
-    {
       "id": 5082269,
       "name": "Dean Connors",
       "pos": "RB",
@@ -7803,9 +7814,31 @@
       "oppRank": null
     },
     {
+      "id": 4429001,
+      "name": "Jase McClellan",
+      "pos": "RB",
+      "team": "FA",
+      "injury": null,
+      "ownedPct": 0.01,
+      "projPts": 0,
+      "opp": null,
+      "oppRank": null
+    },
+    {
       "id": 4248909,
       "name": "Elijah Dotson",
       "pos": "RB",
+      "team": "FA",
+      "injury": null,
+      "ownedPct": 0.01,
+      "projPts": 0,
+      "opp": null,
+      "oppRank": null
+    },
+    {
+      "id": 4250969,
+      "name": "Rodney Williams",
+      "pos": "TE",
       "team": "FA",
       "injury": null,
       "ownedPct": 0.01,
@@ -7856,17 +7889,6 @@
       "projPts": 0,
       "opp": "@ DAL",
       "oppRank": 30
-    },
-    {
-      "id": 3144991,
-      "name": "Parker Hesse",
-      "pos": "TE",
-      "team": "FA",
-      "injury": null,
-      "ownedPct": 0.01,
-      "projPts": 0,
-      "opp": null,
-      "oppRank": null
     },
     {
       "id": 4361604,
@@ -8067,17 +8089,6 @@
       "oppRank": null
     },
     {
-      "id": 4572786,
-      "name": "Dennis Houston",
-      "pos": "WR",
-      "team": "TB",
-      "injury": "IR",
-      "ownedPct": 0,
-      "projPts": 0,
-      "opp": "@ ATL",
-      "oppRank": 23
-    },
-    {
       "id": 4431479,
       "name": "Ricky White III",
       "pos": "WR",
@@ -8155,17 +8166,6 @@
       "oppRank": null
     },
     {
-      "id": 4243004,
-      "name": "Jordan Mims",
-      "pos": "RB",
-      "team": "FA",
-      "injury": null,
-      "ownedPct": 0,
-      "projPts": 0,
-      "opp": null,
-      "oppRank": null
-    },
-    {
       "id": 4036275,
       "name": "Sean McKeon",
       "pos": "TE",
@@ -8215,17 +8215,6 @@
       "pos": "WR",
       "team": "FA",
       "injury": "Q",
-      "ownedPct": 0,
-      "projPts": 0,
-      "opp": null,
-      "oppRank": null
-    },
-    {
-      "id": 16140,
-      "name": "Ryan Griffin",
-      "pos": "QB",
-      "team": "FA",
-      "injury": null,
       "ownedPct": 0,
       "projPts": 0,
       "opp": null,
@@ -8664,17 +8653,6 @@
       "id": 4372758,
       "name": "Kevin Austin Jr.",
       "pos": "WR",
-      "team": "FA",
-      "injury": null,
-      "ownedPct": 0,
-      "projPts": 0,
-      "opp": null,
-      "oppRank": null
-    },
-    {
-      "id": 3115349,
-      "name": "Jakob Johnson",
-      "pos": "RB",
       "team": "FA",
       "injury": null,
       "ownedPct": 0,
@@ -9200,9 +9178,9 @@
       "oppRank": null
     },
     {
-      "id": 3931391,
-      "name": "Trenton Irwin",
-      "pos": "WR",
+      "id": 4367510,
+      "name": "Dante Miller",
+      "pos": "RB",
       "team": "FA",
       "injury": null,
       "ownedPct": 0,
@@ -9211,9 +9189,9 @@
       "oppRank": null
     },
     {
-      "id": 4429001,
-      "name": "Jase McClellan",
-      "pos": "RB",
+      "id": 3931391,
+      "name": "Trenton Irwin",
+      "pos": "WR",
       "team": "FA",
       "injury": null,
       "ownedPct": 0,
@@ -9244,8 +9222,8 @@
       "oppRank": null
     },
     {
-      "id": 4250969,
-      "name": "Rodney Williams",
+      "id": 3144991,
+      "name": "Parker Hesse",
       "pos": "TE",
       "team": "FA",
       "injury": null,
