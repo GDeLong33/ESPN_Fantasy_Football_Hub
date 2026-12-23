@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-22T19:58:53.234Z",
+  "snapshotAt": "2026-12-23T03:29:39.213Z",
   "rosters": {
     "1": [
       {
@@ -148,7 +148,7 @@
         "pos": "QB",
         "nfl": "TB",
         "status": "ACTIVE",
-        "owned": 40,
+        "owned": 39,
         "seasonPts": 136.4,
         "starter": false
       },
@@ -401,7 +401,7 @@
         "name": "Antonio Williams",
         "pos": "WR",
         "nfl": "WSH",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 23,
         "seasonPts": 115.6,
         "starter": false
@@ -533,7 +533,7 @@
         "name": "T.J. Hockenson",
         "pos": "TE",
         "nfl": "MIN",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 92,
         "seasonPts": 151.4,
         "starter": true
@@ -564,7 +564,7 @@
         "pos": "WR",
         "nfl": "SF",
         "status": "ACTIVE",
-        "owned": 49,
+        "owned": 48,
         "seasonPts": 134.4,
         "starter": false
       },
@@ -696,7 +696,7 @@
         "pos": "TE",
         "nfl": "ATL",
         "status": "ACTIVE",
-        "owned": 72,
+        "owned": 71,
         "seasonPts": 114.8,
         "starter": false
       },
@@ -725,7 +725,7 @@
         "name": "Stefon Diggs",
         "pos": "WR",
         "nfl": "WSH",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 87,
         "seasonPts": 159.9,
         "starter": true
@@ -827,7 +827,7 @@
         "name": "Dallas Goedert",
         "pos": "TE",
         "nfl": "PHI",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 55,
         "seasonPts": 80.7,
         "starter": false
@@ -1120,7 +1120,7 @@
         "pos": "K",
         "nfl": "WSH",
         "status": "INJURY_RESERVE",
-        "owned": 46,
+        "owned": 45,
         "seasonPts": 128,
         "starter": false
       },
@@ -1130,7 +1130,7 @@
         "pos": "RB",
         "nfl": "DET",
         "status": "QUESTIONABLE",
-        "owned": 22,
+        "owned": 21,
         "seasonPts": 8.7,
         "starter": false
       },
@@ -1154,7 +1154,7 @@
         "status": "INJURY_RESERVE",
         "owned": 81,
         "seasonPts": 53.4,
-        "starter": false
+        "starter": true
       },
       {
         "id": 4870653,
@@ -1194,7 +1194,7 @@
         "status": "QUESTIONABLE",
         "owned": 51,
         "seasonPts": 123,
-        "starter": false
+        "starter": true
       },
       {
         "id": 4685278,
@@ -1214,7 +1214,7 @@
         "status": "ACTIVE",
         "owned": 77,
         "seasonPts": 124.5,
-        "starter": true
+        "starter": false
       },
       {
         "id": 3929645,
@@ -1264,7 +1264,7 @@
         "status": "ACTIVE",
         "owned": 4,
         "seasonPts": 88.3,
-        "starter": false
+        "starter": true
       },
       {
         "id": 4258620,
@@ -1274,7 +1274,7 @@
         "status": "ACTIVE",
         "owned": 11,
         "seasonPts": 124,
-        "starter": true
+        "starter": false
       },
       {
         "id": 4688380,
@@ -1292,9 +1292,9 @@
         "pos": "TE",
         "nfl": "TB",
         "status": "ACTIVE",
-        "owned": 51,
+        "owned": 50,
         "seasonPts": 93.4,
-        "starter": true
+        "starter": false
       },
       {
         "id": 4432762,
@@ -1323,7 +1323,7 @@
         "name": "DeVonta Smith",
         "pos": "WR",
         "nfl": "PHI",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 97,
         "seasonPts": 157,
         "starter": true
@@ -1545,7 +1545,7 @@
         "name": "Christian Watson",
         "pos": "WR",
         "nfl": "GB",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 98,
         "seasonPts": 254.8,
         "starter": true
@@ -1860,7 +1860,7 @@
         "pos": "D/ST",
         "nfl": "GB",
         "status": null,
-        "owned": 51,
+        "owned": 50,
         "seasonPts": 93,
         "starter": true
       },
@@ -2021,7 +2021,7 @@
         "name": "Aaron Jones Sr.",
         "pos": "RB",
         "nfl": "MIN",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 84,
         "seasonPts": 156.5,
         "starter": true
@@ -2224,7 +2224,7 @@
         "pos": "D/ST",
         "nfl": "KC",
         "status": null,
-        "owned": 78,
+        "owned": 77,
         "seasonPts": 96,
         "starter": true
       },
