@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:43:31.798Z",
+  "updatedAt": "2026-12-24T18:47:54.271Z",
   "week": 15,
   "teams": [
     {
@@ -47,7 +47,7 @@
       "name": "Pickle Runners",
       "owner": "Patience U.",
       "projTotal": 119.56,
-      "actualTotal": 98.78,
+      "actualTotal": 102.66,
       "isAustin": false
     },
     {
@@ -71,7 +71,7 @@
       "name": "JehOda's Witness",
       "owner": "Dylan E.",
       "projTotal": 116.53,
-      "actualTotal": 143.5,
+      "actualTotal": 154.9,
       "isAustin": false
     },
     {
@@ -79,7 +79,7 @@
       "name": "Antonio's Team",
       "owner": "Antonio G.",
       "projTotal": 115.84,
-      "actualTotal": 91.98,
+      "actualTotal": 96.38,
       "isAustin": false
     },
     {
