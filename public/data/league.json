@@ -1,20 +1,12 @@
 {
-  "updatedAt": "2026-12-23T19:06:09.488Z",
+  "updatedAt": "2026-12-24T01:33:06.493Z",
   "week": 16,
   "teams": [
     {
       "teamId": 10,
       "name": "Doug's coin eaters",
       "owner": "Gavin D.",
-      "projTotal": 127.84,
-      "actualTotal": 0,
-      "isAustin": false
-    },
-    {
-      "teamId": 11,
-      "name": "Professional Cowgirls",
-      "owner": "Jaycey M.",
-      "projTotal": 123.93,
+      "projTotal": 129.13,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -22,7 +14,15 @@
       "teamId": 6,
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
-      "projTotal": 123.4,
+      "projTotal": 123.41,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 11,
+      "name": "Professional Cowgirls",
+      "owner": "Jaycey M.",
+      "projTotal": 123.04,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -30,15 +30,7 @@
       "teamId": 1,
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
-      "projTotal": 122.64,
-      "actualTotal": 0,
-      "isAustin": false
-    },
-    {
-      "teamId": 8,
-      "name": "Any Given Sunday",
-      "owner": "Clayton T.",
-      "projTotal": 122.24,
+      "projTotal": 122.67,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -51,10 +43,18 @@
       "isAustin": false
     },
     {
+      "teamId": 8,
+      "name": "Any Given Sunday",
+      "owner": "Clayton T.",
+      "projTotal": 121.69,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
       "teamId": 3,
       "name": "JehOda's Witness",
       "owner": "Dylan E.",
-      "projTotal": 121.34,
+      "projTotal": 121.35,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -62,7 +62,7 @@
       "teamId": 5,
       "name": "Antonio's Team",
       "owner": "Antonio G.",
-      "projTotal": 117.37,
+      "projTotal": 117.33,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -73,14 +73,6 @@
       "projTotal": 114.72,
       "actualTotal": 0,
       "isAustin": false
-    },
-    {
-      "teamId": 9,
-      "name": "Gooners Guild of America",
-      "owner": "Austin G.",
-      "projTotal": 107.63,
-      "actualTotal": 0,
-      "isAustin": true
     },
     {
       "teamId": 15,
@@ -94,7 +86,7 @@
       "teamId": 14,
       "name": "Its gonna be Maye",
       "owner": "Jaxson C.",
-      "projTotal": 107.03,
+      "projTotal": 107.18,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -110,9 +102,17 @@
       "teamId": 13,
       "name": "No Diddy Giddy",
       "owner": "Jaiden A.",
-      "projTotal": 97.46,
+      "projTotal": 98.37,
       "actualTotal": 0,
       "isAustin": false
+    },
+    {
+      "teamId": 9,
+      "name": "Gooners Guild of America",
+      "owner": "Austin G.",
+      "projTotal": 91.88,
+      "actualTotal": 0,
+      "isAustin": true
     }
   ]
 }
