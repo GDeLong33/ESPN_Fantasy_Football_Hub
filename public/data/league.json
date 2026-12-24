@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:33:06.493Z",
+  "updatedAt": "2026-12-24T10:37:34.347Z",
   "week": 16,
   "teams": [
     {
@@ -75,6 +75,22 @@
       "isAustin": false
     },
     {
+      "teamId": 4,
+      "name": "Burrow it deeper",
+      "owner": "Max F.",
+      "projTotal": 110.58,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 13,
+      "name": "No Diddy Giddy",
+      "owner": "Jaiden A.",
+      "projTotal": 107.83,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
       "teamId": 15,
       "name": "The Juice",
       "owner": "Sam C.",
@@ -87,22 +103,6 @@
       "name": "Its gonna be Maye",
       "owner": "Jaxson C.",
       "projTotal": 107.18,
-      "actualTotal": 0,
-      "isAustin": false
-    },
-    {
-      "teamId": 4,
-      "name": "Burrow it deeper",
-      "owner": "Max F.",
-      "projTotal": 101.58,
-      "actualTotal": 0,
-      "isAustin": false
-    },
-    {
-      "teamId": 13,
-      "name": "No Diddy Giddy",
-      "owner": "Jaiden A.",
-      "projTotal": 98.37,
       "actualTotal": 0,
       "isAustin": false
     },
