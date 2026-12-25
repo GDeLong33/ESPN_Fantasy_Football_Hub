@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:26:00.335Z",
+  "updatedAt": "2026-12-25T10:45:33.311Z",
   "week": 16,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
@@ -15,20 +15,20 @@
     },
     {
       "slot": "RB",
+      "playerId": 4870808,
+      "name": "Jeremiyah Love",
+      "pos": "RB",
+      "team": "ARI",
+      "projPts": 9.65,
+      "actualPts": null
+    },
+    {
+      "slot": "RB",
       "playerId": 4379399,
       "name": "James Cook III",
       "pos": "RB",
       "team": "BUF",
       "projPts": 15.97,
-      "actualPts": null
-    },
-    {
-      "slot": "RB",
-      "playerId": 4426385,
-      "name": "Zach Charbonnet",
-      "pos": "RB",
-      "team": "SEA",
-      "projPts": 0,
       "actualPts": null
     },
     {
@@ -51,20 +51,20 @@
     },
     {
       "slot": "TE",
-      "playerId": 4808766,
-      "name": "Mason Taylor",
+      "playerId": 3929645,
+      "name": "Juwan Johnson",
       "pos": "TE",
-      "team": "NYJ",
-      "projPts": 7.18,
+      "team": "NO",
+      "projPts": 9.5,
       "actualPts": null
     },
     {
       "slot": "FLEX",
-      "playerId": 4870808,
-      "name": "Jeremiyah Love",
-      "pos": "RB",
-      "team": "ARI",
-      "projPts": 9.65,
+      "playerId": 4688813,
+      "name": "Josh Downs",
+      "pos": "WR",
+      "team": "KC",
+      "projPts": 8.45,
       "actualPts": null
     },
     {
@@ -86,6 +86,6 @@
       "actualPts": null
     }
   ],
-  "projTotal": 91.91,
+  "projTotal": 102.68,
   "actualTotal": 0
 }
