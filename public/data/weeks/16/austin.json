@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:45:33.311Z",
+  "updatedAt": "2026-12-25T18:48:24.919Z",
   "week": 16,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
@@ -47,7 +47,7 @@
       "pos": "WR",
       "team": "CHI",
       "projPts": 13.16,
-      "actualPts": null
+      "actualPts": 0
     },
     {
       "slot": "TE",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:45:33.311Z",
+  "updatedAt": "2026-12-25T18:48:24.919Z",
   "week": 16,
   "teams": [
     {
@@ -7,7 +7,7 @@
       "name": "Doug's coin eaters",
       "owner": "Gavin D.",
       "projTotal": 128.44,
-      "actualTotal": 7.4,
+      "actualTotal": 13.3,
       "isAustin": false
     },
     {
@@ -15,7 +15,7 @@
       "name": "Professional Cowgirls",
       "owner": "Jaycey M.",
       "projTotal": 124.77,
-      "actualTotal": 10,
+      "actualTotal": 23.3,
       "isAustin": false
     },
     {
@@ -24,6 +24,14 @@
       "owner": "Cole K.",
       "projTotal": 123.44,
       "actualTotal": 4.3,
+      "isAustin": false
+    },
+    {
+      "teamId": 2,
+      "name": "Pickle Runners",
+      "owner": "Patience U.",
+      "projTotal": 123,
+      "actualTotal": 4.1,
       "isAustin": false
     },
     {
@@ -39,15 +47,15 @@
       "name": "Zoey's Grand Canyon Hikers",
       "owner": "Jaylin M.",
       "projTotal": 121.72,
-      "actualTotal": 0,
+      "actualTotal": 0.7,
       "isAustin": false
     },
     {
       "teamId": 8,
       "name": "Any Given Sunday",
       "owner": "Clayton T.",
-      "projTotal": 121.68,
-      "actualTotal": 0,
+      "projTotal": 121.67,
+      "actualTotal": 5,
       "isAustin": false
     },
     {
@@ -67,14 +75,6 @@
       "isAustin": false
     },
     {
-      "teamId": 2,
-      "name": "Pickle Runners",
-      "owner": "Patience U.",
-      "projTotal": 114.74,
-      "actualTotal": 0,
-      "isAustin": false
-    },
-    {
       "teamId": 4,
       "name": "Burrow it deeper",
       "owner": "Max F.",
@@ -87,7 +87,7 @@
       "name": "Its gonna be Maye",
       "owner": "Jaxson C.",
       "projTotal": 110.09,
-      "actualTotal": 0,
+      "actualTotal": 4,
       "isAustin": false
     },
     {
@@ -103,7 +103,7 @@
       "name": "No Diddy Giddy",
       "owner": "Jaiden A.",
       "projTotal": 107,
-      "actualTotal": 14.06,
+      "actualTotal": 22.06,
       "isAustin": false
     },
     {
