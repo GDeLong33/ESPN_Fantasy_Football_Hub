@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:18:03.164Z",
+  "updatedAt": "2026-12-26T10:15:21.813Z",
   "week": 16,
   "teams": [
     {
@@ -7,7 +7,7 @@
       "name": "Doug's coin eaters",
       "owner": "Gavin D.",
       "projTotal": 128.7,
-      "actualTotal": 26.7,
+      "actualTotal": 41.3,
       "isAustin": false
     },
     {
@@ -16,6 +16,14 @@
       "owner": "Jaycey M.",
       "projTotal": 125.31,
       "actualTotal": 68.16,
+      "isAustin": false
+    },
+    {
+      "teamId": 3,
+      "name": "JehOda's Witness",
+      "owner": "Dylan E.",
+      "projTotal": 123.82,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
@@ -32,14 +40,6 @@
       "owner": "Jared G.",
       "projTotal": 122.71,
       "actualTotal": 25.4,
-      "isAustin": false
-    },
-    {
-      "teamId": 3,
-      "name": "JehOda's Witness",
-      "owner": "Dylan E.",
-      "projTotal": 122.14,
-      "actualTotal": 0,
       "isAustin": false
     },
     {
@@ -67,11 +67,19 @@
       "isAustin": false
     },
     {
+      "teamId": 8,
+      "name": "Any Given Sunday",
+      "owner": "Clayton T.",
+      "projTotal": 116.49,
+      "actualTotal": 52,
+      "isAustin": false
+    },
+    {
       "teamId": 14,
       "name": "Its gonna be Maye",
       "owner": "Jaxson C.",
       "projTotal": 110.9,
-      "actualTotal": 32,
+      "actualTotal": 41.6,
       "isAustin": false
     },
     {
@@ -79,7 +87,7 @@
       "name": "Burrow it deeper",
       "owner": "Max F.",
       "projTotal": 109.6,
-      "actualTotal": 24.6,
+      "actualTotal": 38.5,
       "isAustin": false
     },
     {
@@ -88,14 +96,6 @@
       "owner": "Sam C.",
       "projTotal": 109.5,
       "actualTotal": 57.94,
-      "isAustin": false
-    },
-    {
-      "teamId": 8,
-      "name": "Any Given Sunday",
-      "owner": "Clayton T.",
-      "projTotal": 109.17,
-      "actualTotal": 24.8,
       "isAustin": false
     },
     {
@@ -111,7 +111,7 @@
       "name": "No Diddy Giddy",
       "owner": "Jaiden A.",
       "projTotal": 88.83,
-      "actualTotal": 48.16,
+      "actualTotal": 55.16,
       "isAustin": false
     }
   ]
