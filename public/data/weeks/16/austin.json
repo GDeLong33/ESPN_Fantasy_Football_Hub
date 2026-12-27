@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:57:55.671Z",
+  "updatedAt": "2026-12-27T19:51:35.902Z",
   "week": 16,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
@@ -20,7 +20,7 @@
       "pos": "RB",
       "team": "ARI",
       "projPts": 8.37,
-      "actualPts": null
+      "actualPts": 10.4
     },
     {
       "slot": "RB",
@@ -37,8 +37,8 @@
       "name": "KC Concepcion",
       "pos": "WR",
       "team": "CLE",
-      "projPts": 11.21,
-      "actualPts": null
+      "projPts": 11.22,
+      "actualPts": 3.1
     },
     {
       "slot": "WR",
@@ -56,7 +56,7 @@
       "pos": "TE",
       "team": "NO",
       "projPts": 9.5,
-      "actualPts": null
+      "actualPts": 11.2
     },
     {
       "slot": "FLEX",
@@ -83,9 +83,9 @@
       "pos": "K",
       "team": "PIT",
       "projPts": 9.88,
-      "actualPts": null
+      "actualPts": -1
     }
   ],
-  "projTotal": 101.37,
-  "actualTotal": 25.8
+  "projTotal": 101.38,
+  "actualTotal": 49.5
 }
