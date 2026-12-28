@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:51:35.902Z",
+  "updatedAt": "2026-12-28T01:19:13.208Z",
   "week": 16,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
@@ -11,7 +11,7 @@
       "pos": "QB",
       "team": "TEN",
       "projPts": 20.79,
-      "actualPts": null
+      "actualPts": 8.5
     },
     {
       "slot": "RB",
@@ -20,7 +20,7 @@
       "pos": "RB",
       "team": "ARI",
       "projPts": 8.37,
-      "actualPts": 10.4
+      "actualPts": 13.8
     },
     {
       "slot": "RB",
@@ -38,7 +38,7 @@
       "pos": "WR",
       "team": "CLE",
       "projPts": 11.22,
-      "actualPts": 3.1
+      "actualPts": 5.5
     },
     {
       "slot": "WR",
@@ -65,7 +65,7 @@
       "pos": "WR",
       "team": "KC",
       "projPts": 8.45,
-      "actualPts": null
+      "actualPts": 6.2
     },
     {
       "slot": "D/ST",
@@ -87,5 +87,5 @@
     }
   ],
   "projTotal": 101.38,
-  "actualTotal": 49.5
+  "actualTotal": 70
 }
