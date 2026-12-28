@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-28T03:05:10.154Z",
+  "snapshotAt": "2026-12-28T23:28:51.065Z",
   "rosters": {
     "1": [
       {
@@ -19,7 +19,7 @@
         "nfl": "DAL",
         "status": "ACTIVE",
         "owned": 99,
-        "seasonPts": 245.1,
+        "seasonPts": 248,
         "starter": true
       },
       {
@@ -221,7 +221,7 @@
         "nfl": "JAX",
         "status": "ACTIVE",
         "owned": 91,
-        "seasonPts": 229.5,
+        "seasonPts": 234.5,
         "starter": true
       },
       {
@@ -777,7 +777,7 @@
         "nfl": "JAX",
         "status": null,
         "owned": 59,
-        "seasonPts": 108,
+        "seasonPts": 106,
         "starter": false
       },
       {
@@ -827,7 +827,7 @@
         "nfl": "JAX",
         "status": "ACTIVE",
         "owned": 6,
-        "seasonPts": 28.4,
+        "seasonPts": 36.1,
         "starter": false
       }
     ],
@@ -939,7 +939,7 @@
         "nfl": "JAX",
         "status": "ACTIVE",
         "owned": 96,
-        "seasonPts": 193.2,
+        "seasonPts": 195.1,
         "starter": true
       },
       {
@@ -988,7 +988,7 @@
         "pos": "D/ST",
         "nfl": "NO",
         "status": null,
-        "owned": 51,
+        "owned": 52,
         "seasonPts": 68,
         "starter": true
       },
@@ -1041,7 +1041,7 @@
         "nfl": "DAL",
         "status": "ACTIVE",
         "owned": 94,
-        "seasonPts": 310.6,
+        "seasonPts": 319,
         "starter": true
       },
       {
@@ -1140,7 +1140,7 @@
         "pos": "K",
         "nfl": "WSH",
         "status": "INJURY_RESERVE",
-        "owned": 22,
+        "owned": 21,
         "seasonPts": 128,
         "starter": false
       },
@@ -1385,7 +1385,7 @@
         "nfl": "DAL",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 225.5,
+        "seasonPts": 233.9,
         "starter": true
       },
       {
@@ -1455,7 +1455,7 @@
         "nfl": "JAX",
         "status": "ACTIVE",
         "owned": 81,
-        "seasonPts": 161.7,
+        "seasonPts": 163.2,
         "starter": false
       },
       {
@@ -1829,9 +1829,9 @@
         "name": "CeeDee Lamb",
         "pos": "WR",
         "nfl": "DAL",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 100,
-        "seasonPts": 307.1,
+        "seasonPts": 308.8,
         "starter": true
       },
       {
@@ -1919,7 +1919,7 @@
         "name": "Colby Parkinson",
         "pos": "TE",
         "nfl": "LAR",
-        "status": "ACTIVE",
+        "status": "QUESTIONABLE",
         "owned": 7,
         "seasonPts": 77.9,
         "starter": true
@@ -2205,7 +2205,7 @@
         "nfl": "JAX",
         "status": "ACTIVE",
         "owned": 95,
-        "seasonPts": 162,
+        "seasonPts": 168,
         "starter": true
       },
       {
