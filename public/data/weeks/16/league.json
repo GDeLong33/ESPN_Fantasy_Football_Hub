@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:19:13.208Z",
+  "updatedAt": "2026-12-28T11:49:24.483Z",
   "week": 16,
   "teams": [
     {
@@ -7,7 +7,7 @@
       "name": "Doug's coin eaters",
       "owner": "Gavin D.",
       "projTotal": 128.78,
-      "actualTotal": 66.2,
+      "actualTotal": 97.5,
       "isAustin": false
     },
     {
@@ -23,7 +23,7 @@
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
       "projTotal": 123.34,
-      "actualTotal": 69.24,
+      "actualTotal": 75.14,
       "isAustin": false
     },
     {
@@ -39,7 +39,7 @@
       "name": "Pickle Runners",
       "owner": "Patience U.",
       "projTotal": 122.84,
-      "actualTotal": 89.1,
+      "actualTotal": 102.74,
       "isAustin": false
     },
     {
@@ -47,7 +47,7 @@
       "name": "Zoey's Grand Canyon Hikers",
       "owner": "Jaylin M.",
       "projTotal": 118.6,
-      "actualTotal": 46.42,
+      "actualTotal": 47.82,
       "isAustin": false
     },
     {
@@ -55,7 +55,7 @@
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
       "projTotal": 117.29,
-      "actualTotal": 98.02,
+      "actualTotal": 109.52,
       "isAustin": false
     },
     {
@@ -63,7 +63,7 @@
       "name": "Any Given Sunday",
       "owner": "Clayton T.",
       "projTotal": 116.48,
-      "actualTotal": 93.2,
+      "actualTotal": 113.08,
       "isAustin": false
     },
     {
@@ -79,7 +79,7 @@
       "name": "The Juice",
       "owner": "Sam C.",
       "projTotal": 109.78,
-      "actualTotal": 137.84,
+      "actualTotal": 155.84,
       "isAustin": false
     },
     {
@@ -111,7 +111,7 @@
       "name": "No Diddy Giddy",
       "owner": "Jaiden A.",
       "projTotal": 88.84,
-      "actualTotal": 106.56,
+      "actualTotal": 117.76,
       "isAustin": false
     }
   ]
