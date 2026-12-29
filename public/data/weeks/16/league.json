@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:49:24.483Z",
+  "updatedAt": "2026-12-29T07:21:20.411Z",
   "week": 16,
   "teams": [
     {
@@ -23,7 +23,7 @@
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
       "projTotal": 123.34,
-      "actualTotal": 75.14,
+      "actualTotal": 81.74,
       "isAustin": false
     },
     {
@@ -31,7 +31,7 @@
       "name": "JehOda's Witness",
       "owner": "Dylan E.",
       "projTotal": 123.04,
-      "actualTotal": 99.14,
+      "actualTotal": 104.64,
       "isAustin": false
     },
     {
@@ -39,7 +39,7 @@
       "name": "Pickle Runners",
       "owner": "Patience U.",
       "projTotal": 122.84,
-      "actualTotal": 102.74,
+      "actualTotal": 127.14,
       "isAustin": false
     },
     {
@@ -47,7 +47,7 @@
       "name": "Zoey's Grand Canyon Hikers",
       "owner": "Jaylin M.",
       "projTotal": 118.6,
-      "actualTotal": 47.82,
+      "actualTotal": 97.12,
       "isAustin": false
     },
     {
@@ -95,7 +95,7 @@
       "name": "Antonio's Team",
       "owner": "Antonio G.",
       "projTotal": 104.13,
-      "actualTotal": 45.6,
+      "actualTotal": 78.6,
       "isAustin": false
     },
     {
