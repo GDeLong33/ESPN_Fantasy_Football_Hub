@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-28T23:28:51.065Z",
+  "snapshotAt": "2026-12-29T04:51:31.978Z",
   "rosters": {
     "1": [
       {
@@ -89,7 +89,7 @@
         "nfl": "NYG",
         "status": "ACTIVE",
         "owned": 99,
-        "seasonPts": 207.1,
+        "seasonPts": 213.7,
         "starter": true
       },
       {
@@ -171,7 +171,7 @@
         "nfl": "DET",
         "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 383.1,
+        "seasonPts": 407.5,
         "starter": true
       },
       {
@@ -353,7 +353,7 @@
         "nfl": "DET",
         "status": "ACTIVE",
         "owned": 95,
-        "seasonPts": 136.7,
+        "seasonPts": 142.2,
         "starter": true
       },
       {
@@ -403,7 +403,7 @@
         "nfl": "DET",
         "status": null,
         "owned": 60,
-        "seasonPts": 90,
+        "seasonPts": 97,
         "starter": false
       },
       {
@@ -675,7 +675,7 @@
         "name": "Chase Brown",
         "pos": "RB",
         "nfl": "CIN",
-        "status": "OUT",
+        "status": "ACTIVE",
         "owned": 96,
         "seasonPts": 184.7,
         "starter": true
@@ -697,7 +697,7 @@
         "nfl": "DET",
         "status": "ACTIVE",
         "owned": 94,
-        "seasonPts": 196.7,
+        "seasonPts": 212.7,
         "starter": true
       },
       {
@@ -757,7 +757,7 @@
         "nfl": "DET",
         "status": "ACTIVE",
         "owned": 91,
-        "seasonPts": 251.7,
+        "seasonPts": 264.7,
         "starter": true
       },
       {
@@ -767,7 +767,7 @@
         "nfl": "DET",
         "status": "ACTIVE",
         "owned": 74,
-        "seasonPts": 129,
+        "seasonPts": 133,
         "starter": true
       },
       {
@@ -1149,7 +1149,7 @@
         "name": "Isiah Pacheco",
         "pos": "RB",
         "nfl": "DET",
-        "status": "QUESTIONABLE",
+        "status": "OUT",
         "owned": 18,
         "seasonPts": 8.7,
         "starter": false
@@ -1160,8 +1160,8 @@
         "pos": "WR",
         "nfl": "NYG",
         "status": "ACTIVE",
-        "owned": 29,
-        "seasonPts": 97.4,
+        "owned": 30,
+        "seasonPts": 99.3,
         "starter": false
       }
     ],
@@ -1667,9 +1667,9 @@
         "name": "Amon-Ra St. Brown",
         "pos": "WR",
         "nfl": "DET",
-        "status": "QUESTIONABLE",
+        "status": "ACTIVE",
         "owned": 100,
-        "seasonPts": 263.4,
+        "seasonPts": 278.8,
         "starter": true
       },
       {
@@ -1699,7 +1699,7 @@
         "nfl": "NYG",
         "status": "ACTIVE",
         "owned": 90,
-        "seasonPts": 136.1,
+        "seasonPts": 140.4,
         "starter": true
       },
       {
@@ -1719,7 +1719,7 @@
         "nfl": "NYG",
         "status": "ACTIVE",
         "owned": 98,
-        "seasonPts": 207.3,
+        "seasonPts": 229.9,
         "starter": true
       },
       {
@@ -1789,7 +1789,7 @@
         "nfl": "NYG",
         "status": null,
         "owned": 12,
-        "seasonPts": 77,
+        "seasonPts": 84,
         "starter": true
       },
       {
