@@ -1,118 +1,118 @@
 {
-  "updatedAt": "2026-12-29T07:21:20.411Z",
-  "week": 16,
+  "updatedAt": "2026-12-29T17:22:55.514Z",
+  "week": 17,
   "teams": [
     {
       "teamId": 10,
       "name": "Doug's coin eaters",
       "owner": "Gavin D.",
-      "projTotal": 128.78,
-      "actualTotal": 97.5,
-      "isAustin": false
-    },
-    {
-      "teamId": 11,
-      "name": "Professional Cowgirls",
-      "owner": "Jaycey M.",
-      "projTotal": 124.73,
-      "actualTotal": 107.46,
+      "projTotal": 128.43,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
       "teamId": 1,
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
-      "projTotal": 123.34,
-      "actualTotal": 81.74,
+      "projTotal": 126.64,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
       "teamId": 3,
       "name": "JehOda's Witness",
       "owner": "Dylan E.",
-      "projTotal": 123.04,
-      "actualTotal": 104.64,
+      "projTotal": 121.39,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
-      "teamId": 2,
-      "name": "Pickle Runners",
-      "owner": "Patience U.",
-      "projTotal": 122.84,
-      "actualTotal": 127.14,
+      "teamId": 11,
+      "name": "Professional Cowgirls",
+      "owner": "Jaycey M.",
+      "projTotal": 119.05,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
       "teamId": 12,
       "name": "Zoey's Grand Canyon Hikers",
       "owner": "Jaylin M.",
-      "projTotal": 118.6,
-      "actualTotal": 97.12,
-      "isAustin": false
-    },
-    {
-      "teamId": 6,
-      "name": "North Atlantic 1912 Swim Team",
-      "owner": "Cole K.",
-      "projTotal": 117.29,
-      "actualTotal": 109.52,
-      "isAustin": false
-    },
-    {
-      "teamId": 8,
-      "name": "Any Given Sunday",
-      "owner": "Clayton T.",
-      "projTotal": 116.48,
-      "actualTotal": 113.08,
-      "isAustin": false
-    },
-    {
-      "teamId": 14,
-      "name": "Its gonna be Maye",
-      "owner": "Jaxson C.",
-      "projTotal": 110.57,
-      "actualTotal": 99.42,
+      "projTotal": 118.33,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
       "teamId": 15,
       "name": "The Juice",
       "owner": "Sam C.",
-      "projTotal": 109.78,
-      "actualTotal": 155.84,
+      "projTotal": 117.93,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
-      "teamId": 4,
-      "name": "Burrow it deeper",
-      "owner": "Max F.",
-      "projTotal": 109.35,
-      "actualTotal": 99.88,
+      "teamId": 2,
+      "name": "Pickle Runners",
+      "owner": "Patience U.",
+      "projTotal": 114.36,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 14,
+      "name": "Its gonna be Maye",
+      "owner": "Jaxson C.",
+      "projTotal": 113.22,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
       "teamId": 5,
       "name": "Antonio's Team",
       "owner": "Antonio G.",
-      "projTotal": 104.13,
-      "actualTotal": 78.6,
+      "projTotal": 110.15,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 6,
+      "name": "North Atlantic 1912 Swim Team",
+      "owner": "Cole K.",
+      "projTotal": 109.16,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 13,
+      "name": "No Diddy Giddy",
+      "owner": "Jaiden A.",
+      "projTotal": 108.74,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 8,
+      "name": "Any Given Sunday",
+      "owner": "Clayton T.",
+      "projTotal": 106.5,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 4,
+      "name": "Burrow it deeper",
+      "owner": "Max F.",
+      "projTotal": 105.72,
+      "actualTotal": 0,
       "isAustin": false
     },
     {
       "teamId": 9,
       "name": "Gooners Guild of America",
       "owner": "Austin G.",
-      "projTotal": 101.38,
-      "actualTotal": 70,
+      "projTotal": 99.18,
+      "actualTotal": 0,
       "isAustin": true
-    },
-    {
-      "teamId": 13,
-      "name": "No Diddy Giddy",
-      "owner": "Jaiden A.",
-      "projTotal": 88.84,
-      "actualTotal": 117.76,
-      "isAustin": false
     }
   ]
 }
