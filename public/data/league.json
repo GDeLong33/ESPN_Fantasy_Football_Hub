@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T23:45:19.412Z",
+  "updatedAt": "2026-12-30T06:46:10.949Z",
   "week": 17,
   "teams": [
-    {
-      "teamId": 10,
-      "name": "Doug's coin eaters",
-      "owner": "Gavin D.",
-      "projTotal": 127.41,
-      "actualTotal": 0,
-      "isAustin": false
-    },
     {
       "teamId": 1,
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
-      "projTotal": 126.4,
+      "projTotal": 127.11,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 10,
+      "name": "Doug's coin eaters",
+      "owner": "Gavin D.",
+      "projTotal": 126.91,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -27,18 +27,18 @@
       "isAustin": false
     },
     {
-      "teamId": 15,
-      "name": "The Juice",
-      "owner": "Sam C.",
-      "projTotal": 119.2,
+      "teamId": 11,
+      "name": "Professional Cowgirls",
+      "owner": "Jaycey M.",
+      "projTotal": 119.08,
       "actualTotal": 0,
       "isAustin": false
     },
     {
-      "teamId": 11,
-      "name": "Professional Cowgirls",
-      "owner": "Jaycey M.",
-      "projTotal": 119.05,
+      "teamId": 15,
+      "name": "The Juice",
+      "owner": "Sam C.",
+      "projTotal": 118.7,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -54,7 +54,7 @@
       "teamId": 2,
       "name": "Pickle Runners",
       "owner": "Patience U.",
-      "projTotal": 114.1,
+      "projTotal": 114.06,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -62,7 +62,7 @@
       "teamId": 14,
       "name": "Its gonna be Maye",
       "owner": "Jaxson C.",
-      "projTotal": 112.95,
+      "projTotal": 112.96,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -70,7 +70,7 @@
       "teamId": 5,
       "name": "Antonio's Team",
       "owner": "Antonio G.",
-      "projTotal": 109.55,
+      "projTotal": 109.56,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -102,7 +102,7 @@
       "teamId": 4,
       "name": "Burrow it deeper",
       "owner": "Max F.",
-      "projTotal": 105.83,
+      "projTotal": 105.82,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -110,7 +110,7 @@
       "teamId": 9,
       "name": "Gooners Guild of America",
       "owner": "Austin G.",
-      "projTotal": 99.07,
+      "projTotal": 99.08,
       "actualTotal": 0,
       "isAustin": true
     }
