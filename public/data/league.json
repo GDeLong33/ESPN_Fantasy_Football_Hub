@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:07:14.928Z",
+  "updatedAt": "2026-12-30T23:44:20.314Z",
   "week": 17,
   "teams": [
     {
@@ -75,18 +75,18 @@
       "isAustin": false
     },
     {
-      "teamId": 6,
-      "name": "North Atlantic 1912 Swim Team",
-      "owner": "Cole K.",
-      "projTotal": 109.18,
-      "actualTotal": 0,
-      "isAustin": false
-    },
-    {
       "teamId": 13,
       "name": "No Diddy Giddy",
       "owner": "Jaiden A.",
       "projTotal": 108.67,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 6,
+      "name": "North Atlantic 1912 Swim Team",
+      "owner": "Cole K.",
+      "projTotal": 108.18,
       "actualTotal": 0,
       "isAustin": false
     },
