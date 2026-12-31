@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:44:20.314Z",
+  "updatedAt": "2026-12-31T06:44:47.175Z",
   "week": 17,
   "teams": [
     {
@@ -67,6 +67,14 @@
       "isAustin": false
     },
     {
+      "teamId": 9,
+      "name": "Gooners Guild of America",
+      "owner": "Austin G.",
+      "projTotal": 110.66,
+      "actualTotal": 0,
+      "isAustin": true
+    },
+    {
       "teamId": 5,
       "name": "Antonio's Team",
       "owner": "Antonio G.",
@@ -105,14 +113,6 @@
       "projTotal": 104.37,
       "actualTotal": 0,
       "isAustin": false
-    },
-    {
-      "teamId": 9,
-      "name": "Gooners Guild of America",
-      "owner": "Austin G.",
-      "projTotal": 99.08,
-      "actualTotal": 0,
-      "isAustin": true
     }
   ]
 }

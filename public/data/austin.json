@@ -1,25 +1,16 @@
 {
-  "updatedAt": "2026-12-30T06:46:10.949Z",
+  "updatedAt": "2026-12-31T06:44:47.175Z",
   "week": 17,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
   "lineup": [
     {
       "slot": "QB",
-      "playerId": 4688380,
-      "name": "Cam Ward",
+      "playerId": 4432762,
+      "name": "Shedeur Sanders",
       "pos": "QB",
-      "team": "TEN",
-      "projPts": 13.55,
-      "actualPts": null
-    },
-    {
-      "slot": "RB",
-      "playerId": 4870808,
-      "name": "Jeremiyah Love",
-      "pos": "RB",
-      "team": "ARI",
-      "projPts": 13.18,
+      "team": "CLE",
+      "projPts": 16.36,
       "actualPts": null
     },
     {
@@ -29,6 +20,15 @@
       "pos": "RB",
       "team": "BUF",
       "projPts": 17.07,
+      "actualPts": null
+    },
+    {
+      "slot": "RB",
+      "playerId": 4426385,
+      "name": "Zach Charbonnet",
+      "pos": "RB",
+      "team": "SEA",
+      "projPts": 16.26,
       "actualPts": null
     },
     {
@@ -60,11 +60,11 @@
     },
     {
       "slot": "FLEX",
-      "playerId": 4688813,
-      "name": "Josh Downs",
-      "pos": "WR",
-      "team": "KC",
-      "projPts": 7.63,
+      "playerId": 4870808,
+      "name": "Jeremiyah Love",
+      "pos": "RB",
+      "team": "ARI",
+      "projPts": 13.18,
       "actualPts": null
     },
     {
@@ -78,14 +78,14 @@
     },
     {
       "slot": "K",
-      "playerId": 17372,
-      "name": "Chris Boswell",
+      "playerId": 4258620,
+      "name": "Andre Szmyt",
       "pos": "K",
-      "team": "PIT",
-      "projPts": 9.21,
+      "team": "CLE",
+      "projPts": 9.35,
       "actualPts": null
     }
   ],
-  "projTotal": 99.08,
+  "projTotal": 110.66,
   "actualTotal": 0
 }
