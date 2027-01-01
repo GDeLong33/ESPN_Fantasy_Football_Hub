@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:11:35.424Z",
+  "updatedAt": "2027-01-01T17:34:22.269Z",
   "week": 17,
   "teams": [
     {
@@ -19,14 +19,6 @@
       "isAustin": false
     },
     {
-      "teamId": 15,
-      "name": "The Juice",
-      "owner": "Sam C.",
-      "projTotal": 121.61,
-      "actualTotal": 0,
-      "isAustin": false
-    },
-    {
       "teamId": 11,
       "name": "Professional Cowgirls",
       "owner": "Jaycey M.",
@@ -39,6 +31,14 @@
       "name": "Doug's coin eaters",
       "owner": "Gavin D.",
       "projTotal": 118.64,
+      "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 15,
+      "name": "The Juice",
+      "owner": "Sam C.",
+      "projTotal": 118.23,
       "actualTotal": 0,
       "isAustin": false
     },
