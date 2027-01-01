@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:44:47.175Z",
+  "updatedAt": "2027-01-01T23:49:46.558Z",
   "week": 17,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
@@ -46,7 +46,7 @@
       "name": "Luther Burden III",
       "pos": "WR",
       "team": "CHI",
-      "projPts": 12.7,
+      "projPts": 12.68,
       "actualPts": null
     },
     {
@@ -86,6 +86,6 @@
       "actualPts": null
     }
   ],
-  "projTotal": 110.66,
+  "projTotal": 110.64,
   "actualTotal": 0
 }
