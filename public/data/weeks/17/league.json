@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T23:42:56.878Z",
+  "updatedAt": "2027-01-01T07:11:35.424Z",
   "week": 17,
   "teams": [
     {
       "teamId": 1,
       "name": "Skatt on My Dihggs",
       "owner": "Jared G.",
-      "projTotal": 127.4,
+      "projTotal": 130.97,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -15,7 +15,7 @@
       "name": "JehOda's Witness",
       "owner": "Dylan E.",
       "projTotal": 121.67,
-      "actualTotal": 0,
+      "actualTotal": 15,
       "isAustin": false
     },
     {
@@ -35,10 +35,10 @@
       "isAustin": false
     },
     {
-      "teamId": 12,
-      "name": "Zoey's Grand Canyon Hikers",
-      "owner": "Jaylin M.",
-      "projTotal": 116.59,
+      "teamId": 10,
+      "name": "Doug's coin eaters",
+      "owner": "Gavin D.",
+      "projTotal": 118.64,
       "actualTotal": 0,
       "isAustin": false
     },
@@ -46,8 +46,16 @@
       "teamId": 2,
       "name": "Pickle Runners",
       "owner": "Patience U.",
-      "projTotal": 114.02,
+      "projTotal": 117.45,
       "actualTotal": 0,
+      "isAustin": false
+    },
+    {
+      "teamId": 12,
+      "name": "Zoey's Grand Canyon Hikers",
+      "owner": "Jaylin M.",
+      "projTotal": 116.59,
+      "actualTotal": 22.9,
       "isAustin": false
     },
     {
@@ -55,7 +63,7 @@
       "name": "Its gonna be Maye",
       "owner": "Jaxson C.",
       "projTotal": 113.79,
-      "actualTotal": 0,
+      "actualTotal": 48.5,
       "isAustin": false
     },
     {
@@ -71,7 +79,7 @@
       "name": "No Diddy Giddy",
       "owner": "Jaiden A.",
       "projTotal": 109.76,
-      "actualTotal": 0,
+      "actualTotal": 17,
       "isAustin": false
     },
     {
@@ -79,7 +87,7 @@
       "name": "Antonio's Team",
       "owner": "Antonio G.",
       "projTotal": 109.69,
-      "actualTotal": 0,
+      "actualTotal": 9.2,
       "isAustin": false
     },
     {
@@ -87,15 +95,7 @@
       "name": "North Atlantic 1912 Swim Team",
       "owner": "Cole K.",
       "projTotal": 108.18,
-      "actualTotal": 0,
-      "isAustin": false
-    },
-    {
-      "teamId": 10,
-      "name": "Doug's coin eaters",
-      "owner": "Gavin D.",
-      "projTotal": 106.4,
-      "actualTotal": 0,
+      "actualTotal": 20.8,
       "isAustin": false
     },
     {
@@ -110,8 +110,8 @@
       "teamId": 4,
       "name": "Burrow it deeper",
       "owner": "Max F.",
-      "projTotal": 104.71,
-      "actualTotal": 0,
+      "projTotal": 99.5,
+      "actualTotal": 57.3,
       "isAustin": false
     }
   ]
