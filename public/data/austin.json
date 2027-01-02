@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:49:46.558Z",
+  "updatedAt": "2027-01-02T06:42:18.713Z",
   "week": 17,
   "teamId": 9,
   "teamName": "Gooners Guild of America",
@@ -19,7 +19,7 @@
       "name": "James Cook III",
       "pos": "RB",
       "team": "BUF",
-      "projPts": 17.07,
+      "projPts": 17.15,
       "actualPts": null
     },
     {
@@ -55,7 +55,7 @@
       "name": "Juwan Johnson",
       "pos": "TE",
       "team": "NO",
-      "projPts": 8.26,
+      "projPts": 8.25,
       "actualPts": null
     },
     {
@@ -86,6 +86,6 @@
       "actualPts": null
     }
   ],
-  "projTotal": 110.64,
+  "projTotal": 110.71,
   "actualTotal": 0
 }
